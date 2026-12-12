@@ -4,11 +4,15 @@ Retain the institutional records, credited creators, license links and condition
 
 ## Archive and contemporary images
 
-One entry per work. Local identifiers match the [main](content/art.json) and [additional](content/art-extra.json) manifests. The historical year of a journey is not a claim about when an illustration was made.
+Full creator and source credit for each work; the license applies to both local editions. Original names preserved where available. Dates describe photographs or works, not digitization. Derivatives: proportional sizing/format conversion and metadata removal; no generative fill. Satellite composites or scan trims are identified below. Thumbnails and previews may be framed by CSS. CC BY-SA contributions retain the indicated license.
 
-### The World’s Fair from a balloon, with the Eiffel Tower on the right · 1889
+### Paris from a balloon: the Eiffel Tower during the Exposition Universelle · 1889
+
+Tour Eiffel 3b40739.jpg
 
 [paris-1889-balloon](<public/art/paris-1889-balloon.webp>) · Alphonse Liébert · [Library of Congress · cph.3b40739 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Tour_Eiffel_3b40739.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/d/d4/Tour_Eiffel_3b40739.jpg>) · SHA-256 (WebP): 15d269a0a7cf811afde543853fa36ffa6c43c67749f79fafca1be0a727283b19
 
 ### Looking towards Auteuil through the arches of the Eiffel Tower · 1889
 
@@ -36,15 +40,27 @@ One entry per work. Local identifiers match the [main](content/art.json) and [ad
 
 ### The Bolshoi Theatre decorated for the coronation of Nicholas II · 1896
 
+Krátký, F. - Moskva - Velké divadlo (1896).jpg
+
 [moscow-1896-bolshoi](<public/art/moscow-1896-bolshoi.webp>) · František Krátký · [Scheufler Collection / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Kr%C3%A1tk%C3%BD,_F._-_Moskva_-_Velk%C3%A9_divadlo_(1896).jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
 
-### On the Berlin Wall by the Brandenburg Gate · 1989-11
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/6c/Kr%C3%A1tk%C3%BD,_F._-_Moskva_-_Velk%C3%A9_divadlo_(1896).jpg>) · SHA-256 (WebP): f912e08841fc50fbe829c6cfcbeca4a58bf064e8d4900320ea9402b36524c244
+
+### Two views of people atop the Berlin Wall at the Brandenburg Gate · 1989-11
+
+BerlinWall-BrandenburgGate.jpg
 
 [berlin-1989-gate](<public/art/berlin-1989-gate.webp>) · Sue Ream · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg>) · [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>)
 
-### At the Brandenburg Gate on 13 August · 1961-08-13
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/25/BerlinWall-BrandenburgGate.jpg>) · SHA-256 (WebP): 69e05888aed10d7d56a7bd0afdb168c3831212bbf6cb7210256f6aa4558f9eac
+
+### West of the Brandenburg Gate on the day the border was sealed · 1961-08-13
+
+Bundesarchiv Bild 183-85458-0002, Berlin, Mauerbau, Kampfgruppen am Brandenburger Tor.jpg
 
 [berlin-1961-gate](<public/art/berlin-1961-gate.webp>) · Bundesarchiv, Bild 183-85458-0002 / Junge, Peter Heinz / CC-BY-SA · [Bundesarchiv / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg>) · [CC BY-SA 3.0 de](<https://creativecommons.org/licenses/by-sa/3.0/de/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/56/Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg>) · SHA-256 (WebP): 00d26234ea15a7a978d3d6a5008a4c654b95cfb0863ca13dca39112f30c26a32
 
 ### Workers building the Berlin Wall · 1961-11-20
 
@@ -104,13 +120,21 @@ Savedhead / CC BY-SA 3.0. Original panorama resized and converted to WebP; distr
 
 [extra-cairo-citadel-1894](<public/art/extra-cairo-citadel-1894.webp>) · William Henry Jackson · [Library of Congress · 2004707270](<https://commons.wikimedia.org/wiki/File:Cairo_-_panorama_from_the_Citadel_-_right_half_LCCN2004707270.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
 
-### Acclamation of Pedro I: Debret’s later lithograph · 1839
+### 1839 lithograph: Pedro I proclaimed in Rio in 1822 · 1839
 
-[extra-rio-debret-acclamation](<public/art/extra-rio-debret-acclamation.webp>) · Jean Baptiste Debret · [Biblioteca Brasiliana Guita e José Mindlin · 3619](<https://commons.wikimedia.org/wiki/File:Acclamation_de_Don_P%C3%A9dro_1er_Empereur_du_Br%C3%A9sil_-_au_camp_de_Sta._Anna,_%C3%A0_Rio_de_Janeiro.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+Acclamation de Don Pédro 1er Empereur du Brésil - au camp de Sta. Anna, à Rio de Janeiro.jpg
+
+[extra-rio-debret-acclamation](<public/art/extra-rio-debret-acclamation.webp>) · Jean Baptiste Debret · [Biblioteca Brasiliana Guita e José Mindlin · 3619 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Acclamation_de_Don_P%C3%A9dro_1er_Empereur_du_Br%C3%A9sil_-_au_camp_de_Sta._Anna,_%C3%A0_Rio_de_Janeiro.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/e8/Acclamation_de_Don_P%C3%A9dro_1er_Empereur_du_Br%C3%A9sil_-_au_camp_de_Sta._Anna%2C_%C3%A0_Rio_de_Janeiro.jpg>) · SHA-256 (WebP): 4b331a53d38b09029946275176c75024b5bdba4ce334023fa1bbe2d2d72eb2d0
 
 ### Unveiling of the Pedro Álvares Cabral monument · 1900
 
-[extra-rio-cabral-1900](<public/art/extra-rio-cabral-1900.webp>) · Photographer unrecorded; digital scan by Núcleo de digitalização / IMS · [Instituto Moreira Salles · 0074050cx005-02](<https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_do_monumento_em_homenagem_a_Pedro_Alvares_Cabral_(0074050cx005-02).jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+Inauguração do monumento em homenagem a Pedro Alvares Cabral (0074050cx005-02).jpg
+
+[extra-rio-cabral-1900](<public/art/extra-rio-cabral-1900.webp>) · Unknown photographer; digital scan: Núcleo de digitalização / IMS · [Instituto Moreira Salles · 0074050cx005-02 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_do_monumento_em_homenagem_a_Pedro_Alvares_Cabral_(0074050cx005-02).jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/28/Inaugura%C3%A7%C3%A3o_do_monumento_em_homenagem_a_Pedro_Alvares_Cabral_%280074050cx005-02%29.jpg>) · SHA-256 (WebP): 1a36818f60100e5e8f3e4bfc85bbd7bcf312b3d3477d5e967859ff005ca96bf4
 
 ### Nevsky Prospekt and the Admiralty (photochrom) · 1890–1905
 
@@ -173,6 +197,1190 @@ Stefano Vigorelli / CC BY-SA 4.0; resized and converted to WebP. Same source lic
 [extra-shanghai-pudong-2010](<public/art/extra-shanghai-pudong-2010.webp>) · Mgmoscatello · [Wikimedia Commons · original photograph](<https://commons.wikimedia.org/wiki/File:Shanghai_pudong_as_seen_from_the_bund.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
 
 Mgmoscatello / CC BY-SA 3.0; resized and converted to WebP, source license retained.
+
+### The Moscow fire of September 1812 · 1813
+
+Fire of Moscow 1812.jpg
+
+[folio-moscow-1812](<public/art/folio-moscow-1812.webp>) · А. Ф. Смирнов / A. F. Smirnov · [Музей-панорама «Бородинская битва» / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Fire_of_Moscow_1812.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/51/Fire_of_Moscow_1812.jpg>) · SHA-256 (WebP): ce75d719867cd8e7084ec0b5facd940ad4f94528d187fbd25cfcdb1442fc30ed
+
+### Patriarch's Ponds and No. 32 Malaya Bronnaya Street · 1913
+
+Gautier-Dufayet 2284-7 Patriarshiye Ponds 1913.jpg
+
+[folio-moscow-1913](<public/art/folio-moscow-1913.webp>) · Эмилий Готье-Дюфайе / Émile Gautier-Dufayet · [Музей архитектуры им. А. В. Щусева / Shchusev Museum of Architecture / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Gautier-Dufayet_2284-7_Patriarshiye_Ponds_1913.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/5d/Gautier-Dufayet_2284-7_Patriarshiye_Ponds_1913.jpg>) · SHA-256 (WebP): b0e08a094c804944f34922ec08c37be3035645bb0be65a2c67837ba7ceedf419
+
+### Construction of the Novoarbatsky Bridge from the Hotel Ukraina · 1957
+
+Novoarbatszki híd. Fortepan 7608.jpg
+
+[folio-moscow-1957](<public/art/folio-moscow-1957.webp>) · FOTO:Fortepan / Szent-tamási Mihály · [Fortepan, 7608 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Novoarbatszki_h%C3%ADd._Fortepan_7608.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/9/9b/Novoarbatszki_h%C3%ADd._Fortepan_7608.jpg>) · SHA-256 (WebP): ca84e5a48155259a30a50efed90fc874837c5b27de081b6557c6d1b8f78a4e77
+
+### Red Square · 1985-11-01
+
+Red Square 1985.jpg
+
+[folio-moscow-1985](<public/art/folio-moscow-1985.webp>) · Bart Everson · [Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Red_Square_1985.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/8f/Red_Square_1985.jpg>) · SHA-256 (WebP): d671c9397151c6557bf378bf029a3d9e82d903ee799def2ee9fc255384905859
+
+### Sennaya Square · 1900
+
+Sennaia-1900.jpg
+
+[folio-saint-petersburg-1900](<public/art/folio-saint-petersburg-1900.webp>) · Автор не указан / Author uncredited · [Wikimedia Commons / al-spbphoto.narod.ru](<https://commons.wikimedia.org/wiki/File:Sennaia-1900.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/05/Sennaia-1900.jpg>) · SHA-256 (WebP): 8e2cd354204cd311f4d1af35a3b665adbbc2e845003ddb47bb18f393c8e5b911
+
+### Women's demonstration by Gostiny Dvor, Petrograd · 1917
+
+Women's manifestation inPetrograd, 1917.jpg
+
+[folio-saint-petersburg-1917](<public/art/folio-saint-petersburg-1917.webp>) · Ателье Буллы / Bulla's studio · [ЦГАКФФД СПб, Д 3704 / Saint Petersburg City Photo Archive / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Women's_manifestation_inPetrograd,_1917.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/d/d8/Women's_manifestation_inPetrograd,_1917.jpg>) · SHA-256 (WebP): 1dd48a51583609f497ffe4b830c95b869abfefa85c80f8fdbf639929c9de4394
+
+### November demonstration at the Field of Mars · 1960
+
+074-03 Ноябрьская демонстрация в Ленинграде, Марсово поле, 1960.jpg
+
+[folio-saint-petersburg-1960](<public/art/folio-saint-petersburg-1960.webp>) · Юрий Поликарпович Шакурин / Yuri Polikarpovich Shakurin · [Семейный архив Семёновых и Шакуриных / Semyonov and Shakurin Family Archive / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:074-03_%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BC%D0%BE%D0%BD%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B2_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5,_%D0%9C%D0%B0%D1%80%D1%81%D0%BE%D0%B2%D0%BE_%D0%BF%D0%BE%D0%BB%D0%B5,_1960.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/ef/074-03_%D0%9D%D0%BE%D1%8F%D0%B1%D1%80%D1%8C%D1%81%D0%BA%D0%B0%D1%8F_%D0%B4%D0%B5%D0%BC%D0%BE%D0%BD%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F_%D0%B2_%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5,_%D0%9C%D0%B0%D1%80%D1%81%D0%BE%D0%B2%D0%BE_%D0%BF%D0%BE%D0%BB%D0%B5,_1960.jpg>) · SHA-256 (WebP): 92a1e4110b433587fabbbb95cc01738da8b1463d25c47b49bb23dc6fc93bd2b6
+
+### Karavannaya Street · 1991
+
+Leningrad 1991 (4388478988).jpg
+
+[folio-saint-petersburg-1991](<public/art/folio-saint-petersburg-1991.webp>) · fdecomite · [Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Leningrad_1991_(4388478988).jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c4/Leningrad_1991_(4388478988).jpg>) · SHA-256 (WebP): 49dcc2c227b98533dd42a9ed3f17405b777b62a7cb57426fe5942eeb0291bcb4
+
+### A ceremony at Saint Petersburg State University · 2000-01-13
+
+Putin in SPSU (2000-01-13).jpg
+
+[folio-saint-petersburg-2000](<public/art/folio-saint-petersburg-2000.webp>) · Пресс-служба Президента России / www.kremlin.ru · [www.kremlin.ru / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Putin_in_SPSU_(2000-01-13).jpg>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/8e/Putin_in_SPSU_(2000-01-13).jpg>) · SHA-256 (WebP): 74b28b5e629c76a46f80a1e140e7e8a47ce2cdc54c8ea133e365e37bfaab6fcb
+
+### Erivan on a railway map of the Caucasus, near the foot of the sheet south of Tiflis · 1918
+
+Map of railways in Russia, Caucasus, 1918.gif
+
+[folio-yerevan-1918](<public/art/folio-yerevan-1918.webp>) · Картографическое заведение А. Ильина · [Атлас «Желѣзныя дороги Россiи», лист XVII / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Map_of_railways_in_Russia,_Caucasus,_1918.gif>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/bb/Map_of_railways_in_Russia%2C_Caucasus%2C_1918.gif>) · SHA-256 (WebP): 1ce155bf2f4509e6459fc759af3fdf57df4daa19de2ca047c8a5c4b057c39c0a
+
+### Meeting on Theatre Square · 1988
+
+Karabakh movement demonstration at Yerevan Opera square (1).jpg
+
+[folio-yerevan-1988](<public/art/folio-yerevan-1988.webp>) · Автор не указан; загрузка FHen / Author uncredited; uploaded by FHen · [Wikimedia Commons / FHen](<https://commons.wikimedia.org/wiki/File:Karabakh_movement_demonstration_at_Yerevan_Opera_square_(1).jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/3/3b/Karabakh_movement_demonstration_at_Yerevan_Opera_square_(1).jpg>) · SHA-256 (WebP): e571a4c0ec77d7b61253e6cbf260862ed8f7e6456fb06c586047b3ff3cf6c658
+
+### The chapel at the Yerablur Pantheon · 2000-01-02
+
+Yerablur Pantheon, the Martyrs' Chapel, Yerevan, Armenia.jpg
+
+[folio-yerevan-2000](<public/art/folio-yerevan-2000.webp>) · kev-alp · [Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Yerablur_Pantheon,_the_Martyrs'_Chapel,_Yerevan,_Armenia.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/41/Yerablur_Pantheon,_the_Martyrs'_Chapel,_Yerevan,_Armenia.jpg>) · SHA-256 (WebP): 4b5421855a1d91d0b189e346f04f6d0a27b5ffb485a41cd34dfaf081dfd06297
+
+### Square by the monument to Count Vorontsov in Tiflis · 1880
+
+Monument to Count M. Vorontsov. 1880.jpg
+
+[folio-tbilisi-1880](<public/art/folio-tbilisi-1880.webp>) · Dimitri Ermakov · [Georgian Photo Museum / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Monument_to_Count_M._Vorontsov._1880.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/40/Monument_to_Count_M._Vorontsov._1880.jpg>) · SHA-256 (WebP): 0cba7d888e77fcf16d8602ca6da65ac246b11b857aefae0485c4286fd8497909
+
+### Street scene in Tiflis · 1918
+
+Strassenbild in Tiflis. 1918.jpg
+
+[folio-tbilisi-1918](<public/art/folio-tbilisi-1918.webp>) · BUFA · [Dutch National Archives / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Strassenbild_in_Tiflis._1918.jpg>) · [CC BY-SA 3.0/nl](<https://creativecommons.org/licenses/by-sa/3.0/nl/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/2c/Strassenbild_in_Tiflis._1918.jpg>) · SHA-256 (WebP): 76067e58672c1b65352e422718a701192da43ca80d26c493a667e7a560408bb0
+
+### Central Tbilisi and the bend of the Kura from orbit · 1989-10-10
+
+Central Tbilisi and the bend of the Kura from orbit
+
+[folio-tbilisi-1989](<public/art/folio-tbilisi-1989.webp>) · U.S. Geological Survey / NASA Landsat 5 TM · [USGS Landsat 5 TM, Collection 2 Level-2 (scene LT05_L2SP_170031_19891010_02_T1)](<https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_170031_19891010_02_T1>) · [Public domain](<https://www.usgs.gov/media/images/landsat-product-citation-screenshot>)
+
+Landsat scene, cropped RGB composite with contrast enhancement.
+
+[Original](<https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LT05_L2SP_170031_19891010_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+14+0.53>) · SHA-256 (WebP): 39e2233b284153a8566656cfe9d6396eea3e2c913ffd308ac326fbef33646dfe
+
+### The Kura valley and Tbilisi Reservoir from orbit · 2000-09-22
+
+The Kura valley and Tbilisi Reservoir from orbit
+
+[folio-tbilisi-2000](<public/art/folio-tbilisi-2000.webp>) · U.S. Geological Survey / NASA Landsat 5 TM · [USGS Landsat 5 TM, Collection 2 Level-2 (scene LT05_L2SP_170031_20000922_02_T1)](<https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LT05_L2SP_170031_20000922_02_T1>) · [Public domain](<https://www.usgs.gov/media/images/landsat-product-citation-screenshot>)
+
+Landsat scene, cropped RGB composite with contrast enhancement.
+
+[Original](<https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png?collection=landsat-c2-l2&item=LT05_L2SP_170031_20000922_02_T1&assets=red&assets=green&assets=blue&color_formula=gamma+RGB+2.7%2C+saturation+1.5%2C+sigmoidal+RGB+15+0.55>) · SHA-256 (WebP): 41912e6e5b937b3eb00e50becf583de91a5f2dbcf12183ee7e7ade754178352b
+
+### The Seine in flood by Square du Vert-Galant, Île de la Cité · 1920-01
+
+Paris, crue de la Seine, le Vert galant (début janvier 1920) - btv1b530355893.jpg
+
+[folio-paris-1920](<public/art/folio-paris-1920.webp>) · Agence Rol · [Bibliothèque nationale de France · Gallica btv1b530355893 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Paris,_crue_de_la_Seine,_le_Vert_galant_(d%C3%A9but_janvier_1920)_-_btv1b530355893.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/26/Paris%2C_crue_de_la_Seine%2C_le_Vert_galant_%28d%C3%A9but_janvier_1920%29_-_btv1b530355893.jpg>) · SHA-256 (WebP): 9252554967346c64d103fa6e868881e83e7930036bd6b2c7becaa274ecd29c0b
+
+### The Champs-Élysées after the liberation of Paris · 1944-08-29
+
+Libération de Paris - 29 août 1944 - Défilé de militaires américains, G.I's de la 28e D.I.U.S, avenue des Champs-Elysées, PH33843.jpg
+
+[folio-paris-1944](<public/art/folio-paris-1944.webp>) · Unknown photographer; Préfecture de Police (Paris), printer and publisher · [Musée Carnavalet – Histoire de Paris · PH33843 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Lib%C3%A9ration_de_Paris_-_29_ao%C3%BBt_1944_-_D%C3%A9fil%C3%A9_de_militaires_am%C3%A9ricains,_G.I%27s_de_la_28e_D.I.U.S,_avenue_des_Champs-Elys%C3%A9es,_PH33843.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b4/Lib%C3%A9ration_de_Paris_-_29_ao%C3%BBt_1944_-_D%C3%A9fil%C3%A9_de_militaires_am%C3%A9ricains%2C_G.I%27s_de_la_28e_D.I.U.S%2C_avenue_des_Champs-Elys%C3%A9es%2C_PH33843.jpg>) · SHA-256 (WebP): 3aa3fedc70869a180f42f92e461d79aba1c432dede95b354a0076635332603ce
+
+### A Paris street during the strikes of May 1968 · 1968-05-28
+
+Frankrijk. Parijse straten vol huisvuil, Bestanddeelnr 921-3963.jpg
+
+[folio-paris-1968](<public/art/folio-paris-1968.webp>) · Eric Koch / Anefo · [Nationaal Archief, Fotocollectie Anefo · 921-3963 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Frankrijk._Parijse_straten_vol_huisvuil,_Bestanddeelnr_921-3963.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/3/33/Frankrijk._Parijse_straten_vol_huisvuil%2C_Bestanddeelnr_921-3963.jpg>) · SHA-256 (WebP): b9286f6c92d0987601faa68c64541ca47ff6d199bedc3ee4ecf179562da3e71f
+
+### SS Nomadic moored on the Seine · 2000-01-10
+
+SSNomadic2000.jpg
+
+[folio-paris-2000](<public/art/folio-paris-2000.webp>) · Anthony Atkielski (Agateller) · [Wikimedia Commons · Anthony Atkielski](<https://commons.wikimedia.org/wiki/File:SSNomadic2000.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b7/SSNomadic2000.jpg>) · SHA-256 (WebP): 169677ea25d39ac1d44cf42bb91ac2d1f7aff14dfa76708acb885baa33b4f681
+
+### West end of the Crystal Palace in Hyde Park · 1851
+
+View of west end of building LCCN2005685014.jpg
+
+[folio-london-1851](<public/art/folio-london-1851.webp>) · Claude-Marie Ferrier or Hugh Owen · [Library of Congress · cph.3b10644 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:View_of_west_end_of_building_LCCN2005685014.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/f1/View_of_west_end_of_building_LCCN2005685014.jpg>) · SHA-256 (WebP): fda1df9c399c516741558c23549caedb01abf5a260037e9962ef963fb4fe474c
+
+### Miller’s Court off Dorset Street, Whitechapel · 1888-11-09
+
+Miller's Court No.13.JPG
+
+[folio-london-1888](<public/art/folio-london-1888.webp>) · Unknown City of London Police photographer · [City of London Police photographic archive / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Miller%27s_Court_No.13.JPG>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/60/Miller%27s_Court_No.13.JPG>) · SHA-256 (WebP): 67bd3da73a5d3f69bf9a166f7a66d95e2f86601d1e38ab1efca040a2b1d9bd6c
+
+### The Strand: the Gaiety Theatre and St Mary-le-Strand · 1940
+
+London As USUAL- Everyday Life in London, England, 1940 D1796.jpg
+
+[folio-london-1940](<public/art/folio-london-1940.webp>) · Ministry of Information Photo Division Photographer · [Imperial War Museums · D 1796 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:London_As_USUAL-_Everyday_Life_in_London,_England,_1940_D1796.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b1/London_As_USUAL-_Everyday_Life_in_London%2C_England%2C_1940_D1796.jpg>) · SHA-256 (WebP): e2a234776d51c966328a88e18ea7bd90d215b64b9d268d6f5557373219dcfe1c
+
+### Oxford Street, London · 1966
+
+London, Oxford Street 1966 (51180052066).jpg
+
+[folio-london-1966](<public/art/folio-london-1966.webp>) · wilford peloquin · [Flickr · wilford peloquin / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:London,_Oxford_Street_1966_(51180052066).jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/16/London%2C_Oxford_Street_1966_%2851180052066%29.jpg>) · SHA-256 (WebP): 2385c04e7e4d20d6aa20d50939e2762efe81365656a266c7d1e2bd8ad0e9a08f
+
+### The east façade of Buckingham Palace · 2000-05-08
+
+London - 2000-May - IMG0530.JPG
+
+[folio-london-2000](<public/art/folio-london-2000.webp>) · Poudou99 · [Wikimedia Commons · Poudou99](<https://commons.wikimedia.org/wiki/File:London_-_2000-May_-_IMG0530.JPG>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/0a/London_-_2000-May_-_IMG0530.JPG>) · SHA-256 (WebP): 300b33ef1f05e059fb89dabc9433b2dd81915a5d51d926fb0dc50c67744e90ce
+
+### Parade in Berlin’s Lustgarten · 1871-06-16
+
+G Grebner - Berlin, Einzug der Truppen 16.6.1871.jpg
+
+[folio-berlin-1871](<public/art/folio-berlin-1871.webp>) · G. Grebner · Verlag Hermann Schaaff · [Kunsthandlung Johannes Müller · S18175 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:G_Grebner_-_Berlin,_Einzug_der_Truppen_16.6.1871.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/7/72/G_Grebner_-_Berlin%2C_Einzug_der_Truppen_16.6.1871.jpg>) · SHA-256 (WebP): 2b9d3f5228bc9e74d43e73b02a6735128e5b936644e670109a0c78b2f66f164a
+
+### Berlin residents queue for water at a public pump during the general strike · 1920-03
+
+Bundesarchiv Bild 183-R11931, Berlin, Kapp-Putsch, Anstehen nach Wasser.jpg
+
+[folio-berlin-1920](<public/art/folio-berlin-1920.webp>) · Bundesarchiv, Bild 183-R11931 / CC-BY-SA 3.0 · [Bundesarchiv / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R11931,_Berlin,_Kapp-Putsch,_Anstehen_nach_Wasser.jpg>) · [CC BY-SA 3.0 de](<https://creativecommons.org/licenses/by-sa/3.0/de/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/9/9c/Bundesarchiv_Bild_183-R11931,_Berlin,_Kapp-Putsch,_Anstehen_nach_Wasser.jpg>) · SHA-256 (WebP): 79a4984fe17982af6bf7047ab39ccefe4448b36465d725612f44ece90c58d31f
+
+### Inside Berlin’s Olympic Stadium · 1936
+
+Olimpiai Stadion. Fortepan 16312.jpg
+
+[folio-berlin-1936](<public/art/folio-berlin-1936.webp>) · FOTO:FORTEPAN / Vass Károly · [Fortepan · 16312 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Olimpiai_Stadion._Fortepan_16312.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/50/Olimpiai_Stadion._Fortepan_16312.jpg>) · SHA-256 (WebP): 92e9bc80260665b4d49ce2de4bb4c5c504b4e0e9f817d0736dcbba4e12dfe9b2
+
+### The DaimlerChrysler building on Potsdamer Platz · 2000-08-12
+
+Daimler-chrysler-headquarters-in-potsdamer-platz berlin-year-2000.jpg
+
+[folio-berlin-2000](<public/art/folio-berlin-2000.webp>) · Simone Cortesi · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Daimler-chrysler-headquarters-in-potsdamer-platz_berlin-year-2000.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c7/Daimler-chrysler-headquarters-in-potsdamer-platz_berlin-year-2000.jpg>) · SHA-256 (WebP): a8beb90167bdecb8df15bbc30c2ebab94fb4fa4a39ea0fd41d686bd8e58324ff
+
+### Silver denarius of Trajan, struck in Rome. Museum photograph of the obverse · 100
+
+Traianus · Denarius, RIC II 32 · Inv. 1913/496
+
+[folio-rome-100](<public/art/folio-rome-100.webp>) · Bernhard Weisser · [Münzkabinett, Staatliche Museen zu Berlin · 18273864](<https://ikmk.smb.museum/object?id=18273864&lang=en>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+Berlin, Münzkabinett der Staatlichen Museen, 18273864. Photograph by Bernhard Weisser.
+
+[Original](<https://ikmk.smb.museum/images/n77/77971/vs_org.jpg>) · SHA-256 (WebP): 91caa42c2bbc2d4d076a21c255fba3a488a7ba8f12532c7ae4cc6e5481cbb08d
+
+### View of Rome from the Nuremberg Chronicle · 1493
+
+Nuremberg chronicles - ROMA.png
+
+[folio-rome-1500](<public/art/folio-rome-1500.webp>) · Michel Wolgemut and Wilhelm Pleydenwurff; text by Hartmann Schedel · [Nuremberg Chronicle (1493) · Wikimedia Commons / Cornell University Library](<https://commons.wikimedia.org/wiki/File:Nuremberg_chronicles_-_ROMA.png>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/43/Nuremberg_chronicles_-_ROMA.png>) · SHA-256 (WebP): d19775c7913427c98edfeff91ff010d335445063c31f1b6e14693965e447db59
+
+### Porta Pia gate in Rome · 1870
+
+Gioacchino Altobelli - Fotografia della breccia di Porta Pia.jpg
+
+[folio-rome-1870](<public/art/folio-rome-1870.webp>) · Gioacchino Altobelli · [Rai Cultura / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Gioacchino_Altobelli_-_Fotografia_della_breccia_di_Porta_Pia.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/69/Gioacchino_Altobelli_-_Fotografia_della_breccia_di_Porta_Pia.jpg>) · SHA-256 (WebP): 3d6a24eb963ec2713eb9e94206759d8718e05eeca133d23edc6b5013c5aaa93e
+
+### The Olympic Village in Rome · 1960-08-23
+
+Olympische Spelen te Rome, overzicht Olympisch dorp, Bestanddeelnr 911-5258.jpg
+
+[folio-rome-1960](<public/art/folio-rome-1960.webp>) · Harry Pot / Anefo · [Nationaal Archief, Fotocollectie Anefo · 911-5258 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Olympische_Spelen_te_Rome,_overzicht_Olympisch_dorp,_Bestanddeelnr_911-5258.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/1d/Olympische_Spelen_te_Rome%2C_overzicht_Olympisch_dorp%2C_Bestanddeelnr_911-5258.jpg>) · SHA-256 (WebP): 77f676d53558a728d1bcfb5ccc3df3c6ead28abd8a96ac3bb9ae8354daa7af0a
+
+### The Colosseum from the west-northwest · 2000-09-04
+
+14 548e Flavisches Amphitheater.jpg
+
+[folio-rome-2000](<public/art/folio-rome-2000.webp>) · Falk2 · [Wikimedia Commons · Falk2](<https://commons.wikimedia.org/wiki/File:14_548e_Flavisches_Amphitheater.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/2e/14_548e_Flavisches_Amphitheater.jpg>) · SHA-256 (WebP): a7399acfc73cbc13c840a5414a9614e233cde54e4acf6f5ae9487aea93b13514
+
+### View from the Franzenskettenbrücke toward Praterstern and the Northern Railway Station · 1850
+
+View from the Franzenskettenbrücke toward Praterstern and the Northern Railway Station
+
+[folio-vienna-1850](<public/art/folio-vienna-1850.webp>) · Paul Pretsch · [ALBERTINA, Wien · Foto2001/3/4](<https://sammlungenonline.albertina.at/en/objects/99821/>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://sammlungenonline.albertina.at/internal/media/dispatcher/52445?download=>) · SHA-256 (WebP): 18eb4d06d3eccf0ad43295841b7588fb7ae3144318dd19e69133c40fa86d2399
+
+### A stall at the old Naschmarkt · 1900
+
+A stall at the old Naschmarkt
+
+[folio-vienna-1900](<public/art/folio-vienna-1900.webp>) · Josef Mutterer · [Josef Mutterer, Wien Museum · 28521/2](<https://sammlung.wienmuseum.at/objekt/103478-4-alter-naschmarkt-marktstand/>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://sammlung.wienmuseum.at/images/objects/103478/3306596_full.jpg>) · SHA-256 (WebP): 6b98c501a5c38ffb4f3d8c63cf60c4b33c751124aa9d77f57e36347b25c2d4be
+
+### Crowds on the Franzensring on proclamation day · 1918-11-12
+
+Ausrufung der Republik Deutschösterreich 1918 Blick auf Franzensring.jpg
+
+[folio-vienna-1918](<public/art/folio-vienna-1918.webp>) · Unknown photographer · [Sport und Salon · 17 November 1918, p. 9 / Austrian National Library / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Ausrufung_der_Republik_Deutsch%C3%B6sterreich_1918_Blick_auf_Franzensring.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/81/Ausrufung_der_Republik_Deutsch%C3%B6sterreich_1918_Blick_auf_Franzensring.jpg>) · SHA-256 (WebP): f00dd66289b2fd1288b8b00e6d07a06e3a00321d3f66e5db14b3791b6c43d2aa
+
+### Porrhaus at Resselgasse and Operngasse · 1955
+
+USIS - Porrhaus 1.jpg
+
+[folio-vienna-1955](<public/art/folio-vienna-1955.webp>) · United States Information Service (USIS) · [Österreichische Nationalbibliothek · US 25.815 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:USIS_-_Porrhaus_1.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/e0/USIS_-_Porrhaus_1.jpg>) · SHA-256 (WebP): 70010e2c7151067355128e7198ca50907d036fe06c8df5eba5955f53cf2ab27c
+
+### The Hofburg in Vienna · 2000
+
+Hofburg, Wien, 1.5.2000r.jpg
+
+[folio-vienna-2000](<public/art/folio-vienna-2000.webp>) · MOs810 · [MOs810 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Hofburg,_Wien,_1.5.2000r.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/8e/Hofburg%2C_Wien%2C_1.5.2000r.jpg>) · SHA-256 (WebP): cb0d1b6f2a939c5ab1a175572928a26fb263ac6a8617f17d501f90c729aea2c5
+
+### Print from the 1662 edition: the 1618 Defenestration of Prague · 1662
+
+Story of Prague (1920), Defenestration of Prague in 1618.jpg
+
+[folio-prague-1618](<public/art/folio-prague-1618.webp>) · Matthäus Merian · [Theatrum Europaeum, reproduced in The Story of Prague (1920) / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Story_of_Prague_(1920),_Defenestration_of_Prague_in_1618.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b5/Story_of_Prague_%281920%29%2C_Defenestration_of_Prague_in_1618.jpg>) · SHA-256 (WebP): 1793e5e88635f783291073ce57b220449e89ae1f4885893dbdabb3b06e03115d
+
+### 1849 lithograph: the 1848 mass at the St Wenceslas statue · 1849
+
+ÖNB 11466471, Svatodušní mše 1848.jpg
+
+[folio-prague-1850](<public/art/folio-prague-1850.webp>) · Anton Ziegler · [Österreichische Nationalbibliothek · 11466471 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:%C3%96NB_11466471,_Svatodu%C5%A1n%C3%AD_m%C5%A1e_1848.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/a/ad/%C3%96NB_11466471%2C_Svatodu%C5%A1n%C3%AD_m%C5%A1e_1848.jpg>) · SHA-256 (WebP): c570810f8f7437e01c9160e26aeb7052f46673b6aae2cefb3db776727882205a
+
+### Prague streets and the St Wenceslas monument. Four views of 28 October · 1918-10-28
+
+Overthrow of Austrian rule in Prague.jpg
+
+[folio-prague-1918](<public/art/folio-prague-1918.webp>) · Unknown photographer · [The Czechoslovak Review · vol. 3 (1919) / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Overthrow_of_Austrian_rule_in_Prague.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/3/3a/Overthrow_of_Austrian_rule_in_Prague.jpg>) · SHA-256 (WebP): f4be0c8cd5adf70dd1efbd9fe1a2850755551416efb9b52d274ef84cf1532c34
+
+### The Astronomical Clock at Old Town Square · 1968
+
+Praha Orloj 1.jpg
+
+[folio-prague-1968](<public/art/folio-prague-1968.webp>) · Архипова Людмила Григорьевна · [Архив семьи Архиповых / Wikimedia Czech Republic / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Praha_Orloj_1.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/86/Praha_Orloj_1.jpg>) · SHA-256 (WebP): 1e98f55c3ae2510c441b52be7bbe901f758d6ddea656bc21560cac30348e5c3c
+
+### The Velvet Revolution at Wenceslas Square · 1989
+
+1989 November Prague Velvet Revolution Wenceslas Square night time protest.jpg
+
+[folio-prague-1989](<public/art/folio-prague-1989.webp>) · Robbie Morrison · [RobbieIanMorrison / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:1989_November_Prague_Velvet_Revolution_Wenceslas_Square_night_time_protest.jpg>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/42/1989_November_Prague_Velvet_Revolution_Wenceslas_Square_night_time_protest.jpg>) · SHA-256 (WebP): 41e4e453a7bc4d65199d0f6e3a52b5aa2e3fec36d3433c9a82e6241efcef4627
+
+### Jan Hus memorial on Old Town Square · 2000
+
+Jan Hus, Praha, 3.5.2000r.jpg
+
+[folio-prague-2000](<public/art/folio-prague-2000.webp>) · MOs810 · [MOs810 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Jan_Hus,_Praha,_3.5.2000r.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c5/Jan_Hus%2C_Praha%2C_3.5.2000r.jpg>) · SHA-256 (WebP): b8feb8f0bfb270e4fecfa3d34e834d8699a41f81a9ba2d2c8edeeb296d78144e
+
+### Panorama of the Barcelona International Exposition at Montjuïc · 1929
+
+BarcelonaExpositionPanorama.1929.ws.jpg
+
+[folio-barcelona-1929](<public/art/folio-barcelona-1929.webp>) · Unknown photographer · [National Archives and Records Administration · 151-FC-106-67 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:BarcelonaExpositionPanorama.1929.ws.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/24/BarcelonaExpositionPanorama.1929.ws.jpg>) · SHA-256 (WebP): dad8ac50c7e5ab5ca1c244e664c897587827d8be765e254dba14e0b8c4e53eca
+
+### Voters queue in Barcelona · 1936-02-16
+
+Barcelona, elections Feb 1936.jpg
+
+[folio-barcelona-1936](<public/art/folio-barcelona-1936.webp>) · Unknown photographer · [Biblioteca Nacional de España · Hemeroteca Digital / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Barcelona,_elections_Feb_1936.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/07/Barcelona%2C_elections_Feb_1936.jpg>) · SHA-256 (WebP): 29f709dd1be32671b58192a5fe82ca7829f275188326f49ad13073983e986f4c
+
+### The Bosnian and Herzegovinian Olympic team in Barcelona · 1992
+
+BiH Olympic Team Barcelona 1992.jpeg
+
+[folio-barcelona-1992](<public/art/folio-barcelona-1992.webp>) · WalterBiH · [Wikimedia Commons · WalterBiH](<https://commons.wikimedia.org/wiki/File:BiH_Olympic_Team_Barcelona_1992.jpeg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/7/70/BiH_Olympic_Team_Barcelona_1992.jpeg>) · SHA-256 (WebP): 0b18ea6be4ae42cc139841d44df7102c979f72af5502efb8012f3465fc0c8bde
+
+### Palau Sant Jordi arena on Montjuïc · 2000-06
+
+Barcelona Palau San Jordi 001.jpg
+
+[folio-barcelona-2000](<public/art/folio-barcelona-2000.webp>) · German Ramos · [Wikimedia Commons · German Ramos](<https://commons.wikimedia.org/wiki/File:Barcelona_Palau_San_Jordi_001.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/eb/Barcelona_Palau_San_Jordi_001.jpg>) · SHA-256 (WebP): 102761a5d392f5b49ba4cb60166252c7864e57e3a61f5603934a3a08ed23bf0a
+
+### The new town hall under construction on Dam Square. Exact painting date unknown · 1636–1676
+
+SB 1175-De Dam met het Stadhuis in aanbouw-De Dam, naar het westen gezien, met het Stadhuis in aanbouw.jpg
+
+[folio-amsterdam-1650](<public/art/folio-amsterdam-1650.webp>) · Jacob van der Ulft (attrib.) · [Amsterdam Museum · SB 1175 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:SB_1175-De_Dam_met_het_Stadhuis_in_aanbouw-De_Dam,_naar_het_westen_gezien,_met_het_Stadhuis_in_aanbouw.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/61/SB_1175-De_Dam_met_het_Stadhuis_in_aanbouw-De_Dam,_naar_het_westen_gezien,_met_het_Stadhuis_in_aanbouw.jpg>) · SHA-256 (WebP): bdf9124c5f2269f464c467d4c54c2fea63924993ebfe84618fe553abe44bd7c0
+
+### Weesperpoort and the bridge over the Singelgracht in winter · 1850
+
+13Weesperpoort, 1850.jpg
+
+[folio-amsterdam-1850](<public/art/folio-amsterdam-1850.webp>) · Adrianus Eversen · [theopas.nl / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:13Weesperpoort,_1850.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/e0/13Weesperpoort,_1850.jpg>) · SHA-256 (WebP): b17d2d736bbd2818963ac7ac17cfbb5b9826f8dd4ac782cd6895429228851518
+
+### Damrak and the Royal Palace from the tower of the Oude Kerk · 1900-07-23
+
+Damrak 74 tm 101 (vrnl) Jacob Olie (max res).jpg
+
+[folio-amsterdam-1900](<public/art/folio-amsterdam-1900.webp>) · Jacob Olie · [Stadsarchief Amsterdam · 10019A000137 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Damrak_74_tm_101_(vrnl)_Jacob_Olie_(max_res).jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/ba/Damrak_74_tm_101_(vrnl)_Jacob_Olie_(max_res).jpg>) · SHA-256 (WebP): f422598638f67eb77d774768e5dfb33aedf7d8d7d594b968715d24b916b2661a
+
+### The Royal Palace on Dam Square · 1970-03-23
+
+Amsterdam - Royal Palace (3355559520).jpg
+
+[folio-amsterdam-1970](<public/art/folio-amsterdam-1970.webp>) · Roger W from Sarasota, Florida, U.S.A. · [Flickr · 3355559520 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Amsterdam_-_Royal_Palace_(3355559520).jpg>) · [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/4c/Amsterdam_-_Royal_Palace_(3355559520).jpg>) · SHA-256 (WebP): ac32c666bae5f14d7550e46bff08fab9fb9fce055a315d8db94f249d3fd1e2a0
+
+### Passage from the Nieuwe Suykerhof courtyard towards the Prinsengracht · 2000-02-03
+
+Exterieur, steeg met zicht naar Prinsengracht - Amsterdam - 20320651 - RCE.jpg
+
+[folio-amsterdam-2000](<public/art/folio-amsterdam-2000.webp>) · A. J. van der Wal · Rijksdienst voor het Cultureel Erfgoed · [RCE · 20320651 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Exterieur,_steeg_met_zicht_naar_Prinsengracht_-_Amsterdam_-_20320651_-_RCE.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/3/3a/Exterieur,_steeg_met_zicht_naar_Prinsengracht_-_Amsterdam_-_20320651_-_RCE.jpg>) · SHA-256 (WebP): fbcd7944bafccd5ee9ea2e7e3efc1f137d4cb06f2d9b05cc5fff01b13fe540fd
+
+### After the Battle of Ueno: damage at the temple grounds · 1868
+
+UenoSensoPhoto.jpg
+
+[folio-tokyo-1868](<public/art/folio-tokyo-1868.webp>) · Unknown photographer · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:UenoSensoPhoto.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/3/32/UenoSensoPhoto.jpg>) · SHA-256 (WebP): faa6cbb2a3244328291e74f462fd4520999d85a592b1231198d553d733410b1f
+
+### Tokyo in the aftermath of the Great Kantō earthquake · 1923
+
+Tokyo - tremblement de terre - btv1b90243768.jpg
+
+[folio-tokyo-1923](<public/art/folio-tokyo-1923.webp>) · Agence Meurisse · [Bibliothèque nationale de France · Gallica btv1b90243768 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Tokyo_-_tremblement_de_terre_-_btv1b90243768.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c0/Tokyo_-_tremblement_de_terre_-_btv1b90243768.jpg>) · SHA-256 (WebP): 4272dd010b6725e379f9694449e1692809dd420d574c0e312b90344897322397
+
+### A cameraman on the waterfront; Tokyo Tower in the distance · 1964
+
+Háttérben a TV torony. Fortepan 20187.jpg
+
+[folio-tokyo-1964](<public/art/folio-tokyo-1964.webp>) · FORTEPAN / Csőke József · [Fortepan · 20187 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:H%C3%A1tt%C3%A9rben_a_TV_torony._Fortepan_20187.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/f0/H%C3%A1tt%C3%A9rben_a_TV_torony._Fortepan_20187.jpg>) · SHA-256 (WebP): 880f1257c099e0cc2acefd48cf83621e9a7dfc51631e00a355a61e1b632abd49
+
+### The Forbidden City in Zhu Bang’s Ming-era scroll · 1522–1566
+
+北京宫城图轴.jpg
+
+[folio-beijing-1420](<public/art/folio-beijing-1420.webp>) · Zhu Bang (朱邦) · [National Museum of China · 北京宫城图 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%AE%AB%E5%9F%8E%E5%9B%BE%E8%BD%B4.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/1c/%E5%8C%97%E4%BA%AC%E5%AE%AB%E5%9F%8E%E5%9B%BE%E8%BD%B4.jpg>) · SHA-256 (WebP): 7519b084c991443ff67478d7405963da968bf90cfcab59513769064ac236753a
+
+### Memorial arch on Hata Men Street in Peking · 1900
+
+111-SC-75064 (17877626826).jpg
+
+[folio-beijing-1900](<public/art/folio-beijing-1900.webp>) · Capt. C. E. O’Keefe, U.S. Army · [National Archives / National Museum of the U.S. Navy · 111-SC-75064 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:111-SC-75064_%2817877626826%29.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c6/111-SC-75064_%2817877626826%29.jpg>) · SHA-256 (WebP): d49ce86fe94d42e6ffd714921d4e2f712bcf987f6669b7dbcb0396ceec4eb430
+
+### Cyclists on Qianmen Street. Zhengyangmen in the distance · 1978-03
+
+Pekín 1978 11.jpg
+
+[folio-beijing-1978](<public/art/folio-beijing-1978.webp>) · LBM1948 · [Wikimedia Commons · собственная фотография / own photograph](<https://commons.wikimedia.org/wiki/File:Pek%C3%ADn_1978_11.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b0/Pek%C3%ADn_1978_11.jpg>) · SHA-256 (WebP): 79922aa13989235915a3eae7eebd8c13c8145a95f36d93c33e35a3860a9d4738
+
+### Beijing National Stadium, the Bird’s Nest · 2008-07-27
+
+BirdsNestview27july2008.jpg
+
+[folio-beijing-2008](<public/art/folio-beijing-2008.webp>) · madiko83 · [Flickr · 2737390059 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:BirdsNestview27july2008.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/e3/BirdsNestview27july2008.jpg>) · SHA-256 (WebP): 13c0b99ee70ee9b7c498eeb9b3546302accd25b049393b0378e6e640398916d0
+
+### Shanghai. Entry of German troops, 6 September 1900 · 1900-09-06
+
+Einzug der deutschen Truppen in Shanghai am 6. September 1900 2.jpg
+
+[folio-shanghai-1900](<public/art/folio-shanghai-1900.webp>) · Alfons von Mumm · [Ein Tagebuch in Bildern (1902), plate IV / Toyo Bunko · La-161/V-1 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Einzug_der_deutschen_Truppen_in_Shanghai_am_6._September_1900_2.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/a/aa/Einzug_der_deutschen_Truppen_in_Shanghai_am_6._September_1900_2.jpg>) · SHA-256 (WebP): df56949301569e7a1272beee0bea8f5f807073cb0c348fb4902cda3cf58f6008
+
+### The 4th Marines baseball team in Shanghai · 1930
+
+4th Marines baseball team, Shanghai, 1930 (6871281580).jpg
+
+[folio-shanghai-1930](<public/art/folio-shanghai-1930.webp>) · Archives Branch, USMC History Division · [Marine Corps Archives & Special Collections · Charles D. Baylis Collection, COLL/1780 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:4th_Marines_baseball_team%2C_Shanghai%2C_1930_%286871281580%29.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/85/4th_Marines_baseball_team%2C_Shanghai%2C_1930_%286871281580%29.jpg>) · SHA-256 (WebP): 55532a50dadcfaf931b6fbd54d3d9499467b02f1dc9c88d3f22a40adbcc58ffc
+
+### Shanghai in autumn, seen from the Peace Hotel · 1980
+
+View from Peace Hotel, Autumn 1980.jpg
+
+[folio-shanghai-1980](<public/art/folio-shanghai-1980.webp>) · Szilas · [Wikimedia Commons · собственная фотография / own photograph](<https://commons.wikimedia.org/wiki/File:View_from_Peace_Hotel%2C_Autumn_1980.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c8/View_from_Peace_Hotel%2C_Autumn_1980.jpg>) · SHA-256 (WebP): ff25f4af3e0bf4758bce7a7f39d89a6d7108792827599d3e81fc3199c9262cf3
+
+### A Shanghai street by the Xianqiangfang restaurant · 2000-03-04
+
+Modern buildings and tudor resturant - panoramio.jpg
+
+[folio-shanghai-2000](<public/art/folio-shanghai-2000.webp>) · CyberCop · [Panoramio · 5443234 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Modern_buildings_and_tudor_resturant_-_panoramio.jpg>) · [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/3/37/Modern_buildings_and_tudor_resturant_-_panoramio.jpg>) · SHA-256 (WebP): 04920a63a17353d4bc69af209592698ccf27fce0d60c0b3548bac20e392c675d
+
+### Hong Kong seen from Kowloon · 1843
+
+Hong-kong, from Kow-loon.jpg
+
+[folio-hong-kong-1842](<public/art/folio-hong-kong-1842.webp>) · Thomas Allom after Capt. Stoddart, engraved by S. Fisher · [China, in a Series of Views · vol. 4, p. 45 / University of Hong Kong Library / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Hong-kong%2C_from_Kow-loon.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/55/Hong-kong%2C_from_Kow-loon.jpg>) · SHA-256 (WebP): e006a946bdfb06ecb647c9c2687b3e4e787c0babdb20ef4af19d29f4fc5a3a1d
+
+### Hong Kong waterfront, with Queen’s Building in the centre · 1950
+
+View of the Hong Kong waterfront, in 1950.jpg
+
+[folio-hong-kong-1950](<public/art/folio-hong-kong-1950.webp>) · U.S. Navy · [USS Toledo (CA-133) · 1950 cruise book / Navysite.de / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:View_of_the_Hong_Kong_waterfront%2C_in_1950.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/fe/View_of_the_Hong_Kong_waterfront%2C_in_1950.jpg>) · SHA-256 (WebP): 01ae0d5c99606955a7f0ee14f466ed3717d6e3c62109cef1c05ce628cfb58d9d
+
+### Boats in Victoria Harbour · 1970-12
+
+HongKongBoats.png
+
+[folio-hong-kong-1970](<public/art/folio-hong-kong-1970.webp>) · Thewellman · [Wikimedia Commons · собственная фотография / own photograph](<https://commons.wikimedia.org/wiki/File:HongKongBoats.png>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/7/71/HongKongBoats.png>) · SHA-256 (WebP): 2b7867ac363092b54d58fc2d0d324ef5e080be10c5c45a33aa0c19693e69dbc7
+
+### Tung Choi Street market in Mong Kok · 1997
+
+HongKong 1997. (11907375276).jpg
+
+[folio-hong-kong-1997](<public/art/folio-hong-kong-1997.webp>) · MIKI Yoshihito (#mikiyoshihito) · [Flickr · 11907375276 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:HongKong_1997._%2811907375276%29.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b8/HongKong_1997._%2811907375276%29.jpg>) · SHA-256 (WebP): 27c73d4a4a083319e08ff6d99639c53782af39160640d952e718a4fbc1338ee8
+
+### Double-decker trams on Hong Kong Island · 2000-10-09
+
+Hong Kong 2000
+
+[folio-hong-kong-2000](<public/art/folio-hong-kong-2000.webp>) · Christopher Bulle (In Memoriam: chrisbulle) · [Flickr · 4625487856](<https://www.flickr.com/photos/bulle_de/4625487856>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://live.staticflickr.com/4023/4625487856_a122cebf04_b.jpg>) · SHA-256 (WebP): 487ab4174945dd001547e2e266ebd50f8b072de36618d014e01dc67373703d9e
+
+### A star chart adjusted to the latitude of Hanyang. Stele of 1395, museum photograph of 2017 · 1395
+
+Cheonsang-yeolchabunya-jido (천상열차분야지도 각석; 天象列次分野之圖刻石)
+
+[folio-seoul-1394](<public/art/folio-seoul-1394.webp>) · Motoko C. K. (photograph, 2017) / Early Joseon court astronomers (engraving, 1395) · [National Palace Museum of Korea (국립고궁박물관 소장) · Changdeok12937, National Treasure No. 228 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Cheonsang.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/28/Cheonsang.jpg>) · SHA-256 (WebP): 2d766fd0a3842ef96ffcf61b3612680054370caab5f444bdafff0b252fa0282c
+
+### Yongsan Station in the railway’s early years · 1900
+
+용산역 (1900년).jpg
+
+[folio-seoul-1900](<public/art/folio-seoul-1900.webp>) · 朝鮮總督府鐵道局 (Railway Bureau, Government-General of Chōsen) · [朝鮮鐵道 四十年略史 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:%EC%9A%A9%EC%82%B0%EC%97%AD_%281900%EB%85%84%29.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/54/%EC%9A%A9%EC%82%B0%EC%97%AD_%281900%EB%85%84%29.jpg>) · SHA-256 (WebP): 2ec2e66ebd67132b562f4a83ce1681b8b9f1ea14c45e2ee463b9ec68436df134
+
+### Seoul around Yeongnak Church · 1953
+
+1953년 서울 영락교회 주변.jpg
+
+[folio-seoul-1953](<public/art/folio-seoul-1953.webp>) · 한국저작권위원회 (Korea Copyright Commission) · [Korea Copyright Commission · 13154696 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:1953%EB%85%84_%EC%84%9C%EC%9A%B8_%EC%98%81%EB%9D%BD%EA%B5%90%ED%9A%8C_%EC%A3%BC%EB%B3%80.jpg>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/26/1953%EB%85%84_%EC%84%9C%EC%9A%B8_%EC%98%81%EB%9D%BD%EA%B5%90%ED%9A%8C_%EC%A3%BC%EB%B3%80.jpg>) · SHA-256 (WebP): c60d3607f226fa7ea80ab5107d85096186dd137a750837949e193f9004ae59f4
+
+### Downtown Seoul from Namsan, with Namdaemun in the centre · 1970-07
+
+A panoramic view of downtown Seoul in 1970.pdf
+
+[folio-seoul-1970](<public/art/folio-seoul-1970.webp>) · SP5 Phillip R. Smith, U.S. Army · [National Institute of Korean History · AUS005_08_00V0000_143 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_downtown_Seoul_in_1970.pdf>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+Scan ruler and border trimmed; full print retained.
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/d/d4/A_panoramic_view_of_downtown_Seoul_in_1970.pdf>) · SHA-256 (WebP): 458bf889464a168ae6351495f8aa6254d333c8df58b8bcf5b8889c4b3b3ba887
+
+### Millennium celebrations along Sejong-ro from the City Hall roof · 2000-01-01
+
+세종로 밀레니엄 행사 1.jpg
+
+[folio-seoul-2000](<public/art/folio-seoul-2000.webp>) · 서울연구데이터서비스 (Seoul Research Data Service) · [Seoul Institute · Seoul Research Data Service / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:%EC%84%B8%EC%A2%85%EB%A1%9C_%EB%B0%80%EB%A0%88%EB%8B%88%EC%97%84_%ED%96%89%EC%82%AC_1.jpg>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/bd/%EC%84%B8%EC%A2%85%EB%A1%9C_%EB%B0%80%EB%A0%88%EB%8B%88%EC%97%84_%ED%96%89%EC%82%AC_1.jpg>) · SHA-256 (WebP): afe2bd41205d5e1c953e6a31c5a68b25898fc7c087304becbb7e4c6cbad2d4fc
+
+### The Japanese delegation leaves City Hall after the surrender ceremony · 1945-09-12
+
+Japanese surrender at Singapore, 1945.jpg
+
+[folio-singapore-1945](<public/art/folio-singapore-1945.webp>) · Lt C. Trusler, Royal Navy official photographer · [Imperial War Museums · A 30491 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Japanese_surrender_at_Singapore,_1945.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/9/9e/Japanese_surrender_at_Singapore%2C_1945.jpg>) · SHA-256 (WebP): 6eddee18a8a35d306dc188c29876cdf5ba5b9289a21e995f550e0f233ece2005
+
+### Chinatown in February 1965 · 1965-02
+
+Chinatown Singapore 1965 12.jpg
+
+[folio-singapore-1965](<public/art/folio-singapore-1965.webp>) · Don Christie · [Скан с оригинала / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Chinatown_Singapore_1965_12.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b4/Chinatown_Singapore_1965_12.jpg>) · SHA-256 (WebP): 6a136d0234d104cffef5f18970c0dae288ee43cf4db30a2f3e559cf64a5d9729
+
+### The Sri Duyong sailing pinas in Singapore · 1980
+
+The pinas Sri-Duyong, Singapore, 1980.jpg
+
+[folio-singapore-1980](<public/art/folio-singapore-1980.webp>) · Christoph Swoboda · [Скан из частной коллекции автора / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:The_pinas_Sri-Duyong,_Singapore,_1980.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/03/The_pinas_Sri-Duyong%2C_Singapore%2C_1980.jpg>) · SHA-256 (WebP): 58f315c3f704adfdd0e8c33b3f712b734a709403b4ed7a7e21704b31c7a57afd
+
+### National Day on the Padang: City Hall and the Supreme Court · 2000-08-09
+
+SAFPU NDP'00 02.jpg
+
+[folio-singapore-2000](<public/art/folio-singapore-2000.webp>) · Huaiwei · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:SAFPU_NDP%2700_02.jpg>) · [CC BY-SA 2.5](<https://creativecommons.org/licenses/by-sa/2.5/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/00/SAFPU_NDP%2700_02.jpg>) · SHA-256 (WebP): ce5de86baba5ca23ef813727d337e99ecd08bab0eb53f63da4d4941f607e0422
+
+### Follis of Justinian I, Constantinople mint · 527–537
+
+Follis of Justinian (FindID 151655).jpg
+
+[folio-istanbul-537](<public/art/folio-istanbul-537.webp>) · Kurt Adams · The Portable Antiquities Scheme / The Trustees of the British Museum · [Portable Antiquities Scheme · GLO-709856 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Follis_of_Justinian_(FindID_151655).jpg>) · [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/03/Follis_of_Justinian_%28FindID_151655%29.jpg>) · SHA-256 (WebP): ee4561308921a499e90607d8807e628adc30e42436b75ad4b72ba5426aaba013
+
+### Constantinople in Frederik de Wit’s engraving · 1670–1672
+
+1670s view of Istanbul by Frederik de Wit.jpg
+
+[folio-istanbul-1700](<public/art/folio-istanbul-1700.webp>) · Frederik de Wit · [Rijksmuseum · NG-20-H / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:1670s_view_of_Istanbul_by_Frederik_de_Wit.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/7/7f/1670s_view_of_Istanbul_by_Frederik_de_Wit.jpg>) · SHA-256 (WebP): 30d885d6706495d708446f8899cced29eaea9ed5c4fb507890b2a777fcad11de
+
+### Divan Yolu street, Constantinople · 1900
+
+Divanyolu1900.jpg
+
+[folio-istanbul-1900](<public/art/folio-istanbul-1900.webp>) · Unknown photographer · [Aziz İstanbul historical photography / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Divanyolu1900.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/0f/Divanyolu1900.jpg>) · SHA-256 (WebP): 48ea53377fb946e1ce92974d28a93236119eb769e9fc43d294e7fb300aa1cd7c
+
+### Turkish troops enter Istanbul · 1923-10-06
+
+Liberation of Istanbul on October 6, 1923.jpg
+
+[folio-istanbul-1923](<public/art/folio-istanbul-1923.webp>) · Unknown photographer · [Cumhuriyetin 75 Yılı, vol. 1, p. 17 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Liberation_of_Istanbul_on_October_6,_1923.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/f9/Liberation_of_Istanbul_on_October_6%2C_1923.jpg>) · SHA-256 (WebP): 04e0b3f70c7fde2cb794883e96332027fd75dbcbd6fbb86f49236e8155a36946
+
+### Daily life in Taksim Square · 2000-06-24
+
+Taksim 0900.jpg
+
+[folio-istanbul-2000](<public/art/folio-istanbul-2000.webp>) · Nevit Dilmen · [Авторский снимок / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Taksim_0900.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/4e/Taksim_0900.jpg>) · SHA-256 (WebP): 36d9156dc06ee324ac24431fe8615d200199c6a9ba8f84abe7500982ef7dd562
+
+### Gold dinar of al-Muʿizz, Miṣr (Fustat), c. 969 · c. 969
+
+Calif al Muizz Misr Cairo 969 CE.jpg
+
+[folio-cairo-969](<public/art/folio-cairo-969.webp>) · PHGCOM · [British Museum (object) / Wikimedia Commons (photograph)](<https://commons.wikimedia.org/wiki/File:Calif_al_Muizz_Misr_Cairo_969_CE.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/6f/Calif_al_Muizz_Misr_Cairo_969_CE.jpg>) · SHA-256 (WebP): 6dd64373012dd8299fb6e1258780a6fb231e8f753c10fbc7d16e6353c90f1fbb
+
+### The principal square of Cairo with Murad Bey’s palace (aquatint) · 1801
+
+Principal-Square-In-Grand-Cairo-With-Murad-Beys-Palace.jpg
+
+[folio-cairo-1800](<public/art/folio-cairo-1800.webp>) · Thomas Milton after Luigi Mayer · [Views in Egypt, plate 27 (1801) / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Principal-Square-In-Grand-Cairo-With-Murad-Beys-Palace.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/9/96/Principal-Square-In-Grand-Cairo-With-Murad-Beys-Palace.jpg>) · SHA-256 (WebP): b2f4d692cbdbc2cf0bad61d027511b5e7bd6fd89d10123145315274804db8203
+
+### Sulayman al-Hafez, Muhammad Naguib and Gamal Abdel Nasser in Cairo · 1952-11-08
+
+Nasser, Naguib and Hafez, 1952.jpg
+
+[folio-cairo-1952](<public/art/folio-cairo-1952.webp>) · Photographer not credited · [Bibliotheca Alexandrina · Nasser Archive / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Nasser,_Naguib_and_Hafez,_1952.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/82/Nasser%2C_Naguib_and_Hafez%2C_1952.jpg>) · SHA-256 (WebP): 59478b6161f9301c06a41c8886cb6b6d100eb51c0a545dad96ec6ddabc350923
+
+### Façade of the Museum of Islamic Art in Cairo · 2000-02-25
+
+CairoIslamicMuseum.jpg
+
+[folio-cairo-2000](<public/art/folio-cairo-2000.webp>) · Roland Unger · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:CairoIslamicMuseum.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/66/CairoIslamicMuseum.jpg>) · SHA-256 (WebP): 829d54f94ba9ccac180244aa9fb44503fa5a2594be03485bcc06d16a0759d314
+
+### Dubai Harbour and Dubai Creek in an 1822 survey · 1822
+
+Dubai Harbour and Dubai Creek in an 1822 survey
+
+[folio-dubai-1833](<public/art/folio-dubai-1833.webp>) · Robert Cogan, J. M. Guy and M. Houghton · Bombay Marine · [British Library / Qatar Digital Library · IOR/X/3690; faithful reproduction in Chidiac, fig. 44](<https://www.qdl.qa/download/pdf/81055_vdc_100023278074.0x000001_en.pdf#page=2>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://www.qdl.qa/download/pdf/81055_vdc_100023278074.0x000001_en.pdf#page=2>) · SHA-256 (WebP): 1fb02a774ce585e5c647c540bf94b9dda374fbf3bcd52eb8f117f404826f7b12
+
+### Dubai on a U.S. aeronautical chart (revised through February 1950) · 1948–1950
+
+Dubai on a U.S. aeronautical chart (revised through February 1950)
+
+[folio-dubai-1950](<public/art/folio-dubai-1950.webp>) · Aeronautical Chart Service, U.S. Air Force · [USAF Pilotage Chart 548 D · Ash Sharigah / Antiquariaat FORUM](<https://www.forumrarebooks.com/item/_united_arab_emirates__usaf_pilotage_chart_ash_sharigah_548_d_trucial_oman_washington_.html>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+Detail of the original chart.
+
+[Original](<https://www.forumrarebooks.com/uploads/item/ABC_47123/47123_usaf1.jpg>) · SHA-256 (WebP): 2e2140c0b9b6707eb85c490a4e824eec269caff9f1f009867baf36ecfb0c3823
+
+### Dubai on a map of the Trucial States · 1971-06
+
+Dubai on a map of the Trucial States
+
+[folio-dubai-1971](<public/art/folio-dubai-1971.webp>) · Central Intelligence Agency · [Деклассифицированный бюллетень CIA · карта 551537 6-71 / Declassified CIA bulletin · map 551537 6-71](<https://www.governmentattic.org/23docs/CIA-CIB-PDB_7-17-Jun-1971.pdf#page=110>) · [Public Domain (U.S. federal government work)](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://www.governmentattic.org/23docs/CIA-CIB-PDB_7-17-Jun-1971.pdf#page=110>) · SHA-256 (WebP): 32c2c67af7fd1619c546013b139ede42bca2616777b888c3e6688809944ea2f1
+
+### Dubai’s shoreline from Landsat 4. False-colour infrared composite · 1990-08-28
+
+Dubai’s shoreline from Landsat 4. False-colour infrared composite
+
+[folio-dubai-1990](<public/art/folio-dubai-1990.webp>) · Jesse Allen, NASA Earth Observatory; Laura Rocchio, Landsat Project Science Office · [NASA Earth Observatory · Landsat 4 TM](<https://science.nasa.gov/earth/earth-observatory/urbanization-of-dubai-united-arab-emirates-7153/>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+False-colour image as published by NASA.
+
+[Original](<https://eoimages.gsfc.nasa.gov/images/imagerecords/7000/7153/dubai_l4_1990240_lrg.jpg>) · SHA-256 (WebP): 6b4a4f847b964d183fb65713f02c8e9088a275a5abc7893b56a04898ac84b20b
+
+### Abras on Dubai Creek · 2010-01-31
+
+Dubai Creek, UAE (4325886562).jpg
+
+[folio-dubai-2010](<public/art/folio-dubai-2010.webp>) · yeowatzup · [Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Dubai_Creek,_UAE_(4325886562).jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/6f/Dubai_Creek%2C_UAE_%284325886562%29.jpg>) · SHA-256 (WebP): cc9f18a507cc70f6e5c3182df4c49803388683a45803c298a9b9a59a6f051705
+
+### Down Broadway from the post office · 1880
+
+Down Broadway from post office, New York LCCN2010648522.jpg
+
+[folio-new-york-1880](<public/art/folio-new-york-1880.webp>) · Charles Pollock (copyright credit) · [Library of Congress · 2010648522 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Down_Broadway_from_post_office,_New_York_LCCN2010648522.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/41/Down_Broadway_from_post_office%2C_New_York_LCCN2010648522.jpg>) · SHA-256 (WebP): 0b91536cb6bfbb85149bab5c76f789765d2459f3bdbaee5918548d21b631344d
+
+### Curb brokers on Wall Street · 1920-10-02
+
+Curb brokers in Wall Street, New York City LCCN92519195.jpg
+
+[folio-new-york-1920](<public/art/folio-new-york-1920.webp>) · Bain News Service · [Library of Congress · George Grantham Bain Collection · 92519195 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Curb_brokers_in_Wall_Street,_New_York_City_LCCN92519195.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/bd/Curb_brokers_in_Wall_Street%2C_New_York_City_LCCN92519195.jpg>) · SHA-256 (WebP): 903fe255335234e429f884a8bff4cd56f1ed90c88625381f7b5077736e045e77
+
+### Opening of the Brooklyn–Battery Tunnel on the Manhattan side · 1950-05-25
+
+Hugh L. Carey Tunnel 70th Anniversary (49927553672).jpg
+
+[folio-new-york-1950](<public/art/folio-new-york-1950.webp>) · MTA Bridges and Tunnels Special Archive · [Metropolitan Transportation Authority of the State of New York / Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Hugh_L._Carey_Tunnel_70th_Anniversary_(49927553672).jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/55/Hugh_L._Carey_Tunnel_70th_Anniversary_%2849927553672%29.jpg>) · SHA-256 (WebP): a218747b4bc53bfab54da6a96e9b18f2bc147d32776fccfc2ef108cea4e749ef
+
+### Manhattan from a Circle Line sightseeing boat · 1985-06-22
+
+New York - New York City from Circle Line - 22 June 1985.jpg
+
+[folio-new-york-1985](<public/art/folio-new-york-1985.webp>) · Barbara Ann Spengler · [Barbara Ann Spengler / Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:New_York_-_New_York_City_from_Circle_Line_-_22_June_1985.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/7/7b/New_York_-_New_York_City_from_Circle_Line_-_22_June_1985.jpg>) · SHA-256 (WebP): d1ead4567229d4e0f2111dd88b4f4fdfbde7af47ca8a901eb340bc35fa0a111e
+
+### Times Square in July 2000 · 2000-07-26
+
+Times Square in 2000.jpg
+
+[folio-new-york-2000](<public/art/folio-new-york-2000.webp>) · Joseolgon · [Joseolgon / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Times_Square_in_2000.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/45/Times_Square_in_2000.jpg>) · SHA-256 (WebP): 7afab77071b9ce7a23727545475df9e48833ac486fa8ce8fa5f9dac9ebd95db4
+
+### San Pedro harbor (now part of Los Angeles) · 1850
+
+SanPedro-1850daguerreotype.jpg
+
+[folio-los-angeles-1850](<public/art/folio-los-angeles-1850.webp>) · William Godfrey · [Los Angeles Public Library · 00033343 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:SanPedro-1850daguerreotype.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/6a/SanPedro-1850daguerreotype.jpg>) · SHA-256 (WebP): 1f6997a2c9c29c5c546f84c0f3cf1b65b5ff005290dbed8fe4b910b5e2238cd8
+
+### H. Newmark Building on Broadway south of Second Street · 1910
+
+View of the H. Newmark Building, on Broadway south of 2nd Street, 1910 (CHS-5104).jpg
+
+[folio-los-angeles-1910](<public/art/folio-los-angeles-1910.webp>) · Unknown photographer · [California Historical Society / USC Libraries · CHS-5104 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:View_of_the_H._Newmark_Building,_on_Broadway_south_of_2nd_Street,_1910_(CHS-5104).jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/89/View_of_the_H._Newmark_Building%2C_on_Broadway_south_of_2nd_Street%2C_1910_%28CHS-5104%29.jpg>) · SHA-256 (WebP): d0c6c1f2efe9d128c0e74c6f1b356c08164e082dc385854ebc30cb825004955f
+
+### Carl Laemmle holding an Oscar · 1930-11-06
+
+Carl Laemmle holding an Oscar trophy, 1930.jpg
+
+[folio-los-angeles-1930](<public/art/folio-los-angeles-1930.webp>) · Los Angeles Times · [Los Angeles Times Photographic Collection · UCLA Library · zz0002p34n / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Carl_Laemmle_holding_an_Oscar_trophy,_1930.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/8c/Carl_Laemmle_holding_an_Oscar_trophy%2C_1930.jpg>) · SHA-256 (WebP): 63c783d7989200fe5e82527edbdc4a43bdf14edbc77ee9be22fab4ea37af3c9f
+
+### Joseph Cooper operating the Angels Flight funicular · 1960-05-28
+
+Joseph M. Cooper operates Angels Flight in Los Angeles, Calif., 1960.jpg
+
+[folio-los-angeles-1960](<public/art/folio-los-angeles-1960.webp>) · Los Angeles Times · [Los Angeles Times Photographic Collection · UCLA Library / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Joseph_M._Cooper_operates_Angels_Flight_in_Los_Angeles,_Calif.,_1960.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/7/70/Joseph_M._Cooper_operates_Angels_Flight_in_Los_Angeles%2C_Calif.%2C_1960.jpg>) · SHA-256 (WebP): f1558c9a98a7fee5629948a6381f09f0a4a79b53e8e74531e80ed1b951e0957b
+
+### Olympic torch tower at the Los Angeles Memorial Coliseum · 1984-07-28
+
+Olympic Torch Tower of the Los Angeles Coliseum.jpg
+
+[folio-los-angeles-1984](<public/art/folio-los-angeles-1984.webp>) · Unidentified U.S. Air Force photographer · [U.S. Air Force · DD-SC-85-08929 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Olympic_Torch_Tower_of_the_Los_Angeles_Coliseum.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/f2/Olympic_Torch_Tower_of_the_Los_Angeles_Coliseum.jpg>) · SHA-256 (WebP): f80443a952800e23e45c47898e15dd773cee2862f0ac66107dd12ce5c08a96ab
+
+### The Hollywood sign on Mount Lee · 2000-12-27
+
+Hollywood Sign, Los Angeles, California (2483471572).jpg
+
+[folio-los-angeles-2000](<public/art/folio-los-angeles-2000.webp>) · Ken Lund · [Ken Lund / Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Hollywood_Sign,_Los_Angeles,_California_(2483471572).jpg>) · [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/f3/Hollywood_Sign%2C_Los_Angeles%2C_California_%282483471572%29.jpg>) · SHA-256 (WebP): 25f9d642a51339175c741969b5acb6ba54748b878892fe6ac40fb749d90daa9a
+
+### The Maracanã stands during the World Cup · 1950
+
+Geral do Maracanã na copa de 1950.jpg
+
+[folio-rio-de-janeiro-1950](<public/art/folio-rio-de-janeiro-1950.webp>) · Unknown photographer · [Public domain / Arquivo Nacional Collection / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Geral_do_Maracan%C3%A3_na_copa_de_1950.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/1a/Geral_do_Maracan%C3%A3_na_copa_de_1950.jpg>) · SHA-256 (WebP): f800801fb1fc9bc84558353af8c4d5ebcbd8dc286ce711503b4746c7569199f1
+
+### Construction of Flamengo Park · 1960
+
+Construção do Aterro do Flamengo, 1960.tif
+
+[folio-rio-de-janeiro-1960](<public/art/folio-rio-de-janeiro-1960.webp>) · Unknown photographer, Fundo Correio da Manhã · [Public domain / Arquivo Nacional Collection / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_do_Aterro_do_Flamengo,_1960.tif>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/8c/Constru%C3%A7%C3%A3o_do_Aterro_do_Flamengo%2C_1960.tif>) · SHA-256 (WebP): 9b93f6eaf407fc624a8ee0f46a66435d34de850700e068b95dc2740ef90b74b3
+
+### 3 Kopyovsky Lane, behind the Bolshoi Theatre · 2000
+
+Teatralnaya Ploshchad, 2000 01.JPG
+
+[street-moscow-2000](<public/art/street-moscow-2000.webp>) · Elisa.rolle · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Teatralnaya_Ploshchad,_2000_01.JPG>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/4/4c/Teatralnaya_Ploshchad,_2000_01.JPG>) · SHA-256 (WebP): fff36c316f76f3b7d7c42172738768e854fbd91b6be6ba6f906bdeda536e3fcf
+
+### Senate Square during the Decembrist revolt, 14 December 1825 (Old Style) · c. 1825–1826
+
+Peterburg, Senate Square, 1825, dec. 14.jpg
+
+[street-saint-petersburg-1825](<public/art/street-saint-petersburg-1825.webp>) · Карл Кольман / Karl Kollmann · [Всероссийский музей А. С. Пушкина / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Peterburg,_Senate_Square,_1825,_dec._14.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/ef/Peterburg,_Senate_Square,_1825,_dec._14.jpg>) · SHA-256 (WebP): 8c099912267ea5d8b36d6c66b8810642c7b5f01ba706a70217cb3e8ce535065b
+
+### Erivan Fortress in Karl Beggrov’s lithograph · 1827–1829
+
+Взятие штурмом крепости Эривань.jpg
+
+[street-yerevan-1828](<public/art/street-yerevan-1828.webp>) · Карл Беггров / Karl Beggrov · [Россия. Иллюстрированная энциклопедия, с. 454 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:%D0%92%D0%B7%D1%8F%D1%82%D0%B8%D0%B5_%D1%88%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%BC_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8_%D0%AD%D1%80%D0%B8%D0%B2%D0%B0%D0%BD%D1%8C.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/c4/%D0%92%D0%B7%D1%8F%D1%82%D0%B8%D0%B5_%D1%88%D1%82%D1%83%D1%80%D0%BC%D0%BE%D0%BC_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8_%D0%AD%D1%80%D0%B8%D0%B2%D0%B0%D0%BD%D1%8C.jpg>) · SHA-256 (WebP): 2ab8a105d62835fc39c787070dd7f90c7078c5ee7db83656d26aa74c90868a66
+
+### A cobbled street in Erivan, with a church behind the crowd · 1919-10-01
+
+Armenian soldiers bringing in a bunch of prisoners, these men were deserters from the Armenian army—Erivan, Armenia
+
+[street-yerevan-1918](<public/art/street-yerevan-1918.webp>) · U.S. Army (photographer uncredited) · [Library of Congress · LC-USZ62-132320](<https://www.loc.gov/item/2002722523/>) · [Public domain](<https://www.govinfo.gov/link/uscode/17/105>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/60/Armenian_soldiers_bringing_in_a_bunch_of_prisoners,_these_men_were_deserters_from_the_Armenian_army-Erivan,_Armenia_LCCN2002722523.tif>) · SHA-256 (WebP): 05bf2f80f4076ecfce49b4f82b121aaf43e05884bd698ca74e8a07927c39b9f5
+
+### Central Yerevan in the early 1920s, now Republic Square · 1920–1929
+
+Yerevan-Republic-Square-in-early-1920s.jpg
+
+[street-yerevan-1935](<public/art/street-yerevan-1935.webp>) · Unknown photographer · [Музей истории Еревана / Yerevan History Museum / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Yerevan-Republic-Square-in-early-1920s.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/b/b3/Yerevan-Republic-Square-in-early-1920s.jpg>) · SHA-256 (WebP): b73c9a92ab81f317cd069e42e2e658866cd7717d21842b4d9e966dbe37d2aad7
+
+### Yerevan with Mount Ararat. The exact year of exposure is unknown · 1960–1969
+
+Ереван
+
+[street-yerevan-1965](<public/art/street-yerevan-1965.webp>) · Всеволод Тарасевич / Vsevolod Tarasevich · [МАММ / МДФ · История России в фотографиях, № 23694](<https://russiainphoto.ru/photos/23694/>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+Всеволод Тарасевич. «Ереван». 1960-е. МАММ / МДФ. История России в фотографиях, № 23694. CC BY 4.0.
+
+[Original](<https://735606.selcdn.ru/thumbnails/photos/u/u/8/uu85354bfddc94c4_1024.jpg>) · SHA-256 (WebP): 4035a0c8aa0a62c6de2040feb7b93f81a78574273dc1914ea4a334662c9e4eae
+
+### View of Tiflis after Louis Firmin Le Camus · c. 1830
+
+View of Tiflis. c. 1840 01.jpg
+
+[street-tbilisi-1801](<public/art/street-tbilisi-1801.webp>) · Louis Firmin Le Camus · Engelmann · [Wikimedia Commons / Gene Shapiro Auctions](<https://commons.wikimedia.org/wiki/File:View_of_Tiflis._c._1840_01.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/0f/View_of_Tiflis._c._1840_01.jpg>) · SHA-256 (WebP): 6f36462de1c39c9449cf4eacae543cd3c4832750cd6126a2359bcf2735bbcd36
+
+### The bridge over the Kura now named after Galaktion Tabidze · 1960
+
+Tbiliszi, Galaktion híd, 1960
+
+[street-tbilisi-1955](<public/art/street-tbilisi-1955.webp>) · Fortepan / Gwen Jones · [Fortepan · #53527](<https://fortepan.hu/en/photos/?id=53527>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://fortepan.download/file/fortepan-eu/download/fortepan_53527.jpg>) · SHA-256 (WebP): 96b2cfd50d88864711b63ad8b41f48e9841ecf9b8ecf7cadd6212b2959f51c2c
+
+### View of Tbilisi from the Intourist Hotel · 1988-10-10
+
+Tbilisi from Hotel Intourist 1988.jpg
+
+[street-tbilisi-1989](<public/art/street-tbilisi-1989.webp>) · Till Niermann · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Tbilisi_from_Hotel_Intourist_1988.jpg>) · [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/fd/Tbilisi_from_Hotel_Intourist_1988.jpg>) · SHA-256 (WebP): d3a473949a45f38b6674bb5b7c1588e845e4b5e4fc77763e07e7578576f641d8
+
+### Orbeliani Baths and the street in Abanotubani · 2002
+
+Orbeliani Baths - 2002.jpg
+
+[street-tbilisi-2000](<public/art/street-tbilisi-2000.webp>) · lelebella · [Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Orbeliani_Baths_-_2002.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/e8/Orbeliani_Baths_-_2002.jpg>) · SHA-256 (WebP): 93984131a062cabc3ce3120c1e3f0fbc07a22ff4dac23437c6e8e3a685df7847
+
+### The Bastille from the entrance, Paris, 14 July 1789 · c. 1789
+
+La prise de la Bastille, le 14 juillet 1789
+
+[street-paris-1789](<public/art/street-paris-1789.webp>) · Jean-Baptiste Lallemand · [Musée Carnavalet – Histoire de Paris / Paris Musées, P1718](<https://www.parismuseescollections.paris.fr/en/musee-carnavalet/oeuvres/the-storming-of-the-bastille-july-14-1789>) · [CC0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://apicollections.parismusees.paris.fr/iiif/320027360/manifest>) · SHA-256 (WebP): 78aeaefc911e23c270ad7f3a323189b447ae7aef444a9fdfdf029780eaa89c71
+
+### The Great Fire of London viewed from the Thames · c. 1666
+
+The Great Fire of London
+
+[street-london-1666](<public/art/street-london-1666.webp>) · Anglo-Dutch school, unknown artist · [London Museum, 95.313 / Art UK / Wikimedia Commons](<https://artuk.org/discover/artworks/the-great-fire-of-london-50725>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/2/20/Anglo-Dutch_School_-_The_Great_Fire_of_London_-_95.313_-_London_Museum.jpg>) · SHA-256 (WebP): af64e1ad741545dcaf34dd295384311b49972f642c75ac13358257b4b92c0ca5
+
+### Film crew vehicles outside the Cines studios in Rome · 1930
+
+Photo Some transport vehicles for film shoots outside the studios of the Roman film production company Cines 1930 - Touring Club Italiano 04 0683.jpg
+
+[street-rome-1930](<public/art/street-rome-1930.webp>) · Touring Club Italiano · [Archivio Storico del Touring Club Italiano · 04_0683 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Photo_Some_transport_vehicles_for_film_shoots_outside_the_studios_of_the_Roman_film_production_company_Cines_1930_-_Touring_Club_Italiano_04_0683.jpg>) · [CC BY-SA 4.0](<https://creativecommons.org/licenses/by-sa/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/84/Photo_Some_transport_vehicles_for_film_shoots_outside_the_studios_of_the_Roman_film_production_company_Cines_1930_-_Touring_Club_Italiano_04_0683.jpg>) · SHA-256 (WebP): 926e1b14ed9eb8e9ced8cf79d70a6d5fd9900d75fee5903e03131519bf2ae082
+
+### Heumarkt and the banks of the Wien River · 1780
+
+Heumarkt, Vienna (1780).jpg
+
+[street-vienna-1780](<public/art/street-vienna-1780.webp>) · Johann Ziegler · [Wien Museum · 64302 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Heumarkt,_Vienna_(1780).jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/a/a0/Heumarkt,_Vienna_(1780).jpg>) · SHA-256 (WebP): 55b0ab4fe75f1444c6911388fe4f5e4e4ae1367e273d05534d12377c665fe122
+
+### Barcelona from the sea, 1702–1703 · 1702–1703
+
+Veue ou Profil de Barcelone Capitale de Catalogne
+
+[street-barcelona-1714](<public/art/street-barcelona-1714.webp>) · Anonymous; published by Pieter Mortier I · [Rijksmuseum, RP-P-OB-83.034-261](<https://id.rijksmuseum.nl/200507167>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+Part of the print border was cropped.
+
+[Original](<https://iiif.micr.io/JXtVw/full/max/0/default.jpg>) · SHA-256 (WebP): 4def33ea7288e4b0d7dedec1a4f1c52a93191e98ef1289a6a7a03f7926f691df
+
+### Entrance to the Palace of Sciences at the Barcelona Universal Exposition · 1888
+
+Falques-PalauCiencies1888-Audouard.jpg
+
+[street-barcelona-1888](<public/art/street-barcelona-1888.webp>) · Pau Audouard Deglaire · [La Ilustración Artística · 347, 20.08.1888 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Falques-PalauCiencies1888-Audouard.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/9/97/Falques-PalauCiencies1888-Audouard.jpg>) · SHA-256 (WebP): ee2ba893d243cba33aba08e8a07dd0ee62a1a9d8149ca01ace6501a80cffb073
+
+### The front steps of Han van Meegeren’s home on the Keizersgracht · 1945-10
+
+Amsterdam. Keizersgracht woonhuis van Han van Meegeren (1889-1947), Bestanddeelnr 133-1153.jpg
+
+[street-amsterdam-1945](<public/art/street-amsterdam-1945.webp>) · Koos Raucamp / Anefo · [Nationaal Archief · 2.24.10.02, 133-1153 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Amsterdam._Keizersgracht_woonhuis_van_Han_van_Meegeren_(1889-1947),_Bestanddeelnr_133-1153.jpg>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/c/ce/Amsterdam._Keizersgracht_woonhuis_van_Han_van_Meegeren_(1889-1947),_Bestanddeelnr_133-1153.jpg>) · SHA-256 (WebP): 7e2878d98a3a9d4321f75d595429fc997b1bb691e4746e12ac6ebc37a2c3b3e1
+
+### Panorama of early Edo: city, canals and castle (17th century) · XVII век / 17th century
+
+Edo P
+
+[street-tokyo-1603](<public/art/street-tokyo-1603.webp>) · Unknown artist · digital assembly by Marku1988 · [National Museum of Japanese History · Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Edo_P.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/53/Edo_P.jpg>) · SHA-256 (WebP): afd47ad49dd87970c18aab8e977a15fe7b04bdae2378c6843ae44da2eb857a29
+
+### Sangokuichi restaurant window in Nishi-Shinjuku · 1985
+
+Japan, Tokyo New Year, closed eatery
+
+[street-tokyo-1985](<public/art/street-tokyo-1985.webp>) · Marie-Sophie Mejan · [Author’s film scan · Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Japan%2C_Tokyo_New_Year%2C_closed_eatery.jpg>) · [CC BY 4.0](<https://creativecommons.org/licenses/by/4.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/5/54/Japan%2C_Tokyo_New_Year%2C_closed_eatery.jpg>) · SHA-256 (WebP): 9af026b75c97cf7433c1128aff84504b6ca04e81c47ee5d80b7fb678cc8694e6
+
+### Akihabara shopping street with stores and cars · 1995
+
+Akihabara station south street, 1995, (by Danny Choo)
+
+[street-tokyo-1995](<public/art/street-tokyo-1995.webp>) · Danny Choo · [Danny Choo · History of Akihabara / Flickr · Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Akihabara_station_south_street%2C_1995%2C_%28by_Danny_Choo%29.jpg>) · [CC BY-SA 2.0](<https://creativecommons.org/licenses/by-sa/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/07/Akihabara_station_south_street%2C_1995%2C_%28by_Danny_Choo%29.jpg>) · SHA-256 (WebP): 5ec5aac2a0a6b0af7ad8a46adde2a6731b675ccbee23d0784adf417d7cb45d63
+
+### Pavilions of the Yuanmingyuan imperial garden near Beijing · 1744
+
+上下天光 / Shangxia tianguang (Island of Heavenly Light)
+
+[street-beijing-1750](<public/art/street-beijing-1750.webp>) · Тан Дай, Шэнь Юань / Tang Dai, Shen Yuan · [Bibliothèque nationale de France · Wikimedia Commons / MIT Visualizing Cultures](<https://catalogue.bnf.fr/ark:/12148/cb43815205z>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/0/09/Island_of_Heavenly_Light.jpg>) · SHA-256 (WebP): 1ee5e2a23f6c523fdf83e3a1f85afe0026f8b0a027d1be274a9a0eb5151d0d30
+
+### Rickshaws and pedestrians on a snowy Beijing street · 1946
+
+Peiping Funeral
+
+[street-beijing-1949](<public/art/street-beijing-1949.webp>) · Allied Reparations Committee · Edwin W. Pauley Papers · [Harry S. Truman Library & Museum · 2009-261 · NARA 348548332](<https://www.trumanlibrary.gov/photograph-records/2009-261>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/2009/2009-261.jpg>) · SHA-256 (WebP): 6864496cc9f3ecb352dc68794941f93abf1c6b77b97cb651ea9958b9c1d26660
+
+### Boats and early waterfront buildings along the Huangpu River in Shanghai · 1846–1847
+
+Panorama of the Huangpu River, Shanghai, China, 1846–1847 (panel four)
+
+[street-shanghai-1843](<public/art/street-shanghai-1843.webp>) · Джон Фредерик Уорр / John Frederick Warre · [The Mariners’ Museum and Park · QW717d · Wikimedia Commons](<https://www.marinersmuseum.org/2017/12/lt-warres-huangpu-river-pt-3/>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/ea/John_Frederick_Warre_-_Panorama_of_the_Huangpu_River_QW717d.jpg>) · SHA-256 (WebP): bab4f1be2cb76505ca3022840a2302cea21ddd973af98d63e19e649d8879dca2
+
+### The Glen Line Building and street on Shanghai’s Bund · 1945-10-19
+
+U.S. Naval Forces China Headquarters in Shanghai, China, 19 October 1945
+
+[street-shanghai-1949](<public/art/street-shanghai-1949.webp>) · U.S. Navy · [U.S. Naval History and Heritage Command / National Archives · 80-G-495874 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:80-G-495874.jpg>) · [Public domain](<https://www.govinfo.gov/link/uscode/17/105>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/f/fe/80-G-495874.jpg>) · SHA-256 (WebP): 0b75f41f90658f3003a495c25645e76e2cfe034a71fe162473ebc03f2c758e96
+
+### Hong Kong from the harbor: the city beyond the waterfront · 1900
+
+Britain’s rich mart of the Orient – Hong Kong, from the harbor
+
+[street-hong-kong-1900](<public/art/street-hong-kong-1900.webp>) · Джеймс Рикалтон / James Ricalton · [Library of Congress · LC-DIG-stereo-1s19144](<https://www.loc.gov/item/98507529/>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+One half of the stereograph, cropped to show the city panorama.
+
+[Original](<https://tile.loc.gov/storage-services/master/pnp/stereo/1s10000/1s19000/1s19100/1s19144u.tif>) · SHA-256 (WebP): 0114ea3294f2f9f94aafc1a0bdcc14538a4a4148f308031cb55adb640c1300cc
+
+### Street in front of Gwanghwamun Gate: photograph published in 1900 · by 1900
+
+Courant - Souvenir de Séoul, Corée-13b
+
+[street-seoul-1900](<public/art/street-seoul-1900.webp>) · Unknown photographer · Album by Maurice Courant · [Souvenir de Séoul, Corée (1900), plate 13b · Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Courant_-_Souvenir_de_S%C3%A9oul%2C_Cor%C3%A9e-13b.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/d/da/Courant_-_Souvenir_de_S%C3%A9oul%2C_Cor%C3%A9e-13b.jpg>) · SHA-256 (WebP): 0d1bd7db3f214212838ad30afc5aff7a5aba704e83044c5548794c4270b7b7d9
+
+### Neon signs on a Seoul street during the Paralympics · 1988-10
+
+Xx1088 - Seoul city nightscape during 1988 Paralympics - 3b - Scan
+
+[street-seoul-1988](<public/art/street-seoul-1988.webp>) · Unknown photographer · Australian Paralympic Committee · [Australian Paralympic Committee archive · Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Xx1088_-_Seoul_city_nightscape_during_1988_Paralympics_-_3b_-_Scan.jpg>) · [CC BY-SA 3.0](<https://creativecommons.org/licenses/by-sa/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/19/Xx1088_-_Seoul_city_nightscape_during_1988_Paralympics_-_3b_-_Scan.jpg>) · SHA-256 (WebP): e4cb40a4e1d9568b63cf2e18fda3686f21cd69f23a9d7b7da37ea673de7c6511
+
+### Singapore from the Rocky Point: shore and settlement · 1819
+
+John Michael Houghton, Drawing from the Houghton Album titled 'Singapore from the Rocky Point, 1819', 13 x 18 cm, Collection of National Museum of Singapore
+
+[street-singapore-1819](<public/art/street-singapore-1819.webp>) · John Michael Houghton · [National Museum of Singapore · Houghton Album / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:John_Michael_Houghton%2C_Drawing_from_the_Houghton_Album_titled_%27Singapore_from_the_Rocky_Point%2C_1819%27%2C_13_x_18_cm%2C_Collection_of_National_Museum_of_Singapore.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/1f/John_Michael_Houghton%2C_Drawing_from_the_Houghton_Album_titled_%27Singapore_from_the_Rocky_Point%2C_1819%27%2C_13_x_18_cm%2C_Collection_of_National_Museum_of_Singapore.jpg>) · SHA-256 (WebP): 893e45a003f1e88c9fe3cffeacfd1d315175de86bcb30a4e759aea5371a96710
+
+### A Singapore street circa 1900: shophouses and pedestrians · c. 1900
+
+KITLV - 50213 - Lambert & Co., G.R. - Singapore - A street in a slum in Singapore - circa 1900
+
+[street-singapore-1900](<public/art/street-singapore-1900.webp>) · G. R. Lambert & Co. · [Leiden University Libraries · KITLV 50213 / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:KITLV_-_50213_-_Lambert_%26_Co.%2C_G.R._-_Singapore_-_A_street_in_a_slum_in_Singapore_-_circa_1900.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/1/15/KITLV_-_50213_-_Lambert_%26_Co.%2C_G.R._-_Singapore_-_A_street_in_a_slum_in_Singapore_-_circa_1900.jpg>) · SHA-256 (WebP): af4951fad02aa0c53161765afea1e0d326e548288c2ff0ea1fb07b7eee4edeae
+
+### The siege of Constantinople in 1453, as imagined by a Flemish artist · 1455
+
+Siege of Constantinople BnF MS Fr 9087.jpg
+
+[street-istanbul-1453](<public/art/street-istanbul-1453.webp>) · Jean Le Tavernier · [Bibliothèque nationale de France · Français 9087, f. 207v / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Siege_of_Constantinople_BnF_MS_Fr_9087.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/d/d5/Siege_of_Constantinople_BnF_MS_Fr_9087.jpg>) · SHA-256 (WebP): c636bd870b13ffc2297211c61e307e91351c2f990883e4a9662644d6cc34e23e
+
+### Cairo from the west: the Nile, city quarters and citadel (woodcut) · c. 1549
+
+Cairo from the west: the Nile, city quarters and citadel (woodcut)
+
+[street-cairo-1517](<public/art/street-cairo-1517.webp>) · Giovanni Domenico Zorzi · Matteo Pagani · [Kupferstichkabinett, Staatliche Museen zu Berlin (924-100) / Jörg P. Anders](<https://search.smb.museum/object/obj-987806>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://search.smb.museum/media/images/originals/129/005/5129128.00028548-fr.jpg>) · SHA-256 (WebP): 3e6bcd54fe3aace287cde07d40fdd8165d086c4128291a361b05cacf9a09f538
+
+### A street scene in Cairo · by 1900
+
+A street scene in Cairo
+
+[street-cairo-1900](<public/art/street-cairo-1900.webp>) · Whiting Bros. / The Whiting View Company (publisher) · [Library of Congress · LC-DIG-stereo-1s21012, no. 2402](<https://www.loc.gov/item/2019636365/>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+One image of the stereo pair without its mount.
+
+[Original](<https://cdn.loc.gov/master/pnp/stereo/1s20000/1s21000/1s21000/1s21012u.tif>) · SHA-256 (WebP): d0ec57154f90a2d524bef9146076a349b005e93bd529733de01f52bb748facd1
+
+### Dubai: the market square in Townsend’s album · c. 1908–1911
+
+Dubai: the market square in Townsend’s album
+
+[street-dubai-1900](<public/art/street-dubai-1900.webp>) · Frederick William Townsend · [The Asala Collection, vol. I, item 4, pp. 42–45 / Daniel Crouch Rare Books](<https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_Asala_Collection.pdf#page=22>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+One historical print isolated from its catalogue page.
+
+[Original](<https://crouchrarebooks.com/wp-content/uploads/2025/03/DCRB_Asala_Collection.pdf#page=23>) · SHA-256 (WebP): 17db21c5a7878def96674a7a4fd5f993361b0ba1a7012ca1fa7d8f4663f69fcb
+
+### National Bank and boats on Dubai Creek (postage stamp) · 1970-12-14
+
+National-Bank-of-Dubai.jpg
+
+[street-dubai-1971](<public/art/street-dubai-1971.webp>) · Government of Dubai · [Dubai Post · Buildings and Engineering · Scott 138 / StampWorld no. 400, type JM / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:National-Bank-of-Dubai.jpg>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/6b/National-Bank-of-Dubai.jpg>) · SHA-256 (WebP): 4124465e1e1f9054f877373f3ecb714bb3a320213b4d27865d1d767978b3db08
+
+### Abras at a Dubai Creek landing, across from Deira · c. 1991
+
+Abras at a Dubai Creek landing, across from Deira
+
+[street-dubai-1990](<public/art/street-dubai-1990.webp>) · Dennis Sylvester Hurd · [Dennis Sylvester Hurd / Flickr](<https://www.flickr.com/photos/dennissylvesterhurd/25830186365/>) · [CC0 1.0](<https://creativecommons.org/publicdomain/zero/1.0/>)
+
+[Original](<https://live.staticflickr.com/1489/25830186365_2ca7718b8b_o.jpg>) · SHA-256 (WebP): 9416197ddcb15a029df122ea094cad48e834afccf3439bf70e42546e436e992b
+
+### New York Harbor and Governors Island from Long Island · 1776
+
+A view of New York, Governors Island, the river &c. from Long Island
+
+[street-new-york-1776](<public/art/street-new-york-1776.webp>) · Pierre Charles Canot · [Library of Congress, 2004670009 / Wikimedia Commons](<https://www.loc.gov/pictures/item/2004670009/>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/6/61/A_view_of_New_York%2C_Governors_Island%2C_the_river_etc._from_Long_Island_LCCN2004670009.jpg>) · SHA-256 (WebP): f47cfc5abe52659c280fa52edc4ec7f4e1526f381523aa6ffe00803c90a19909
+
+### Rio de Janeiro from Ilha das Cobras, panorama detail · c. 1760–1762
+
+Prospectiva da Cidade do Rio de Janeiro vista da parte do norte, na Ilha das Cobras
+
+[street-rio-de-janeiro-1763](<public/art/street-rio-de-janeiro-1763.webp>) · Miguel Ângelo Blasco (attributed) · [Arquivo Histórico do Exército / Atlas Digital da América Lusa, Universidade de Brasília](<https://lhs.unb.br/atlas/index.php?title=Cidade_de_S%C3%A3o_Sebasti%C3%A3o_do_Rio_de_Janeiro>) · [Public domain](<https://creativecommons.org/publicdomain/mark/1.0/>)
+
+Detail from the full panorama.
+
+[Original](<https://lhs.unb.br/atlas/images/1/19/RJ_11b.jpg>) · SHA-256 (WebP): a4a172984e2ed45e199840851fb41d98aedc0d9f3bb78d83d217d784483e6f19
+
+### Marquês de Sapucaí Sambadrome during the 2000 carnival · 2000
+
+Beija-flor 2000
+
+[street-rio-de-janeiro-2000](<public/art/street-rio-de-janeiro-2000.webp>) · Henrique Matos · [Flickr / Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Beija-flor_2000.jpg>) · [CC BY 2.0](<https://creativecommons.org/licenses/by/2.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/8/85/Beija-flor_2000.jpg>) · SHA-256 (WebP): 8e61c634e7637454d182df0549a96f251fda2c054802e6dc900549336bca2667
+
+### Red Square at night in March 2000 · 2000-03
+
+Moskva Krasnaja ploscad 2000.JPG
+
+[street-moscow-2000-night](<public/art/street-moscow-2000-night.webp>) · Hynek Moravec · [Wikimedia Commons](<https://commons.wikimedia.org/wiki/File:Moskva_Krasnaja_ploscad_2000.JPG>) · [CC BY 3.0](<https://creativecommons.org/licenses/by/3.0/>)
+
+[Original](<https://upload.wikimedia.org/wikipedia/commons/e/e0/Moskva_Krasnaja_ploscad_2000.JPG>) · SHA-256 (WebP): 4dd4d1d2a6a647641d26e78307c5a5585884040d76df14eff4e10af70922f8ae
 
 ## Text and cartography
 
