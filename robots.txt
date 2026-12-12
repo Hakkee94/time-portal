@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hakkee94.github.io/time-portal/sitemap.xml
