@@ -1,0 +1,491 @@
+{
+  "items": [
+    {
+      "id": "extra-rome-colosseum-1748",
+      "city": "rome",
+      "years": [
+        100
+      ],
+      "title": {
+        "ru": "Колизей: гравюра 1748 года, не вид Рима 100 года",
+        "en": "Colosseum: a 1748 engraving, not a view from the year 100"
+      },
+      "date": "1748",
+      "artist": "Giovanni Battista Piranesi",
+      "license": "Public domain",
+      "licenseUrl": "https://www.nga.gov/terms-and-notices",
+      "source": "National Gallery of Art, Washington · 2002.66.1.12",
+      "url": "https://www.nga.gov/artworks/125670-anfiteatro-flavio-detto-il-colosseo",
+      "path": "/art/extra-rome-colosseum-1748.webp",
+      "thumb": "/art/extra-rome-colosseum-1748-sm.webp",
+      "kind": "art",
+      "width": 800,
+      "height": 396
+    },
+    {
+      "id": "extra-rome-trajan-woman",
+      "city": "rome",
+      "years": [
+        100
+      ],
+      "title": {
+        "ru": "Мраморный портрет молодой женщины (римское искусство эпохи Траяна)",
+        "en": "Marble portrait of a young woman (Roman art of the Trajanic period)"
+      },
+      "date": "ca. 98–117 CE",
+      "artist": "Unrecorded Roman maker",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://www.metmuseum.org/hubs/open-access",
+      "source": "The Metropolitan Museum of Art · 27.122.4",
+      "url": "https://www.metmuseum.org/art/collection/search/252919",
+      "path": "/art/extra-rome-trajan-woman.webp",
+      "thumb": "/art/extra-rome-trajan-woman-sm.webp",
+      "kind": "art",
+      "width": 468,
+      "height": 624
+    },
+    {
+      "id": "extra-rome-trajan-coin",
+      "city": "rome",
+      "years": [
+        100
+      ],
+      "title": {
+        "ru": "Бронзовый сестерций Траяна (выпущен после 100 года)",
+        "en": "Bronze sestertius of Trajan (minted after the year 100)"
+      },
+      "date": "103–111 CE",
+      "artist": "Unrecorded Roman maker",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://www.metmuseum.org/hubs/open-access",
+      "source": "The Metropolitan Museum of Art · 08.170.120",
+      "url": "https://www.metmuseum.org/art/collection/search/248042",
+      "path": "/art/extra-rome-trajan-coin.webp",
+      "thumb": "/art/extra-rome-trajan-coin-sm.webp",
+      "kind": "art",
+      "width": 600,
+      "height": 450
+    },
+    {
+      "id": "extra-amsterdam-dam",
+      "city": "amsterdam",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Площадь Дам (фотохром, 1890–1905)",
+        "en": "Dam Square (photochrom, 1890–1905)"
+      },
+      "date": "1890–1905",
+      "artist": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · Photochrom Prints Collection",
+      "url": "https://commons.wikimedia.org/wiki/File:Amsterdam_-_Dam_1900.jpg",
+      "path": "/art/extra-amsterdam-dam.webp",
+      "thumb": "/art/extra-amsterdam-dam-sm.webp",
+      "kind": "photo",
+      "width": 1600,
+      "height": 1157
+    },
+    {
+      "id": "extra-istanbul-hagia-sophia",
+      "city": "istanbul",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Айя-София, Константинополь (фотохром)",
+        "en": "Hagia Sophia, Constantinople (photochrom)"
+      },
+      "date": "1890–1905",
+      "artist": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · Detroit Publishing Company",
+      "url": "https://commons.wikimedia.org/wiki/File:Hagia_Sophia,_Constantinople,_Turkey,_ca._1897.jpg",
+      "path": "/art/extra-istanbul-hagia-sophia.webp",
+      "thumb": "/art/extra-istanbul-hagia-sophia-sm.webp",
+      "kind": "photo",
+      "width": 1600,
+      "height": 1165
+    },
+    {
+      "id": "extra-yerevan-republic-square",
+      "city": "yerevan",
+      "years": [],
+      "title": {
+        "ru": "Площадь Республики. Современная панорама",
+        "en": "Republic Square. A modern panorama"
+      },
+      "date": "2010-01-23",
+      "artist": "Savedhead",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "Wikimedia Commons · original photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Republic_Square_in_Yerevan.jpg",
+      "path": "/art/extra-yerevan-republic-square.webp",
+      "thumb": "/art/extra-yerevan-republic-square-sm.webp",
+      "kind": "photo",
+      "width": 1600,
+      "height": 224,
+      "attribution": "Savedhead / CC BY-SA 3.0. Original panorama resized and converted to WebP; distributed under the same license."
+    },
+    {
+      "id": "extra-cairo-citadel-1894",
+      "city": "cairo",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Часть панорамы Каира с цитадели",
+        "en": "Part of the Cairo panorama from the Citadel"
+      },
+      "date": "1894",
+      "artist": "William Henry Jackson",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · 2004707270",
+      "url": "https://commons.wikimedia.org/wiki/File:Cairo_-_panorama_from_the_Citadel_-_right_half_LCCN2004707270.jpg",
+      "path": "/art/extra-cairo-citadel-1894.webp",
+      "thumb": "/art/extra-cairo-citadel-1894-sm.webp",
+      "kind": "photo",
+      "width": 530,
+      "height": 420
+    },
+    {
+      "id": "extra-rio-debret-acclamation",
+      "city": "rio-de-janeiro",
+      "years": [
+        1822
+      ],
+      "title": {
+        "ru": "Провозглашение Педру I: поздняя литография Дебре",
+        "en": "Acclamation of Pedro I: Debret’s later lithograph"
+      },
+      "date": "1839",
+      "artist": "Jean Baptiste Debret",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Biblioteca Brasiliana Guita e José Mindlin · 3619",
+      "url": "https://commons.wikimedia.org/wiki/File:Acclamation_de_Don_P%C3%A9dro_1er_Empereur_du_Br%C3%A9sil_-_au_camp_de_Sta._Anna,_%C3%A0_Rio_de_Janeiro.jpg",
+      "path": "/art/extra-rio-debret-acclamation.webp",
+      "thumb": "/art/extra-rio-debret-acclamation-sm.webp",
+      "kind": "art",
+      "width": 1600,
+      "height": 1065
+    },
+    {
+      "id": "extra-rio-cabral-1900",
+      "city": "rio-de-janeiro",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Открытие памятника Педру Алваришу Кабралу",
+        "en": "Unveiling of the Pedro Álvares Cabral monument"
+      },
+      "date": "1900",
+      "artist": "Photographer unrecorded; digital scan by Núcleo de digitalização / IMS",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Instituto Moreira Salles · 0074050cx005-02",
+      "url": "https://commons.wikimedia.org/wiki/File:Inaugura%C3%A7%C3%A3o_do_monumento_em_homenagem_a_Pedro_Alvares_Cabral_(0074050cx005-02).jpg",
+      "path": "/art/extra-rio-cabral-1900.webp",
+      "thumb": "/art/extra-rio-cabral-1900-sm.webp",
+      "kind": "photo",
+      "width": 1600,
+      "height": 1290
+    },
+    {
+      "id": "extra-petersburg-nevsky",
+      "city": "saint-petersburg",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Невский проспект и Адмиралтейство (фотохром)",
+        "en": "Nevsky Prospekt and the Admiralty (photochrom)"
+      },
+      "date": "1890–1905",
+      "artist": "Unknown photographer",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · ppmsc.03885",
+      "url": "https://commons.wikimedia.org/wiki/File:SPB_Nevsky_Prospekt_and_Admiralty_1890-1900.jpg",
+      "path": "/art/extra-petersburg-nevsky.webp",
+      "thumb": "/art/extra-petersburg-nevsky-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 951
+    },
+    {
+      "id": "extra-prague-eckert",
+      "city": "prague",
+      "years": [],
+      "title": {
+        "ru": "Дом «У золотого единорога» на углу На Пршикопе",
+        "en": "The Golden Unicorn House at the corner of Na Příkopě"
+      },
+      "date": "1900",
+      "artist": "Jindřich Eckert",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Klub Za starou Prahu photo gallery / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Eckert12.jpg",
+      "path": "/art/extra-prague-eckert.webp",
+      "thumb": "/art/extra-prague-eckert-sm.webp",
+      "kind": "photo",
+      "width": 640,
+      "height": 470
+    },
+    {
+      "id": "extra-barcelona-exhibition-1888",
+      "city": "barcelona",
+      "years": [
+        1888
+      ],
+      "title": {
+        "ru": "Открытие Всемирной выставки в Барселоне",
+        "en": "Opening of the Barcelona Universal Exhibition"
+      },
+      "date": "1888",
+      "artist": "Author unrecorded",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Wikimedia Commons · historical reproduction",
+      "url": "https://commons.wikimedia.org/wiki/File:Exposicion_barcelona1888.jpg",
+      "path": "/art/extra-barcelona-exhibition-1888.webp",
+      "thumb": "/art/extra-barcelona-exhibition-1888-sm.webp",
+      "kind": "photo",
+      "width": 1196,
+      "height": 901
+    },
+    {
+      "id": "extra-tbilisi-engraving-1881",
+      "city": "tbilisi",
+      "years": [
+        1880
+      ],
+      "title": {
+        "ru": "Вид Тифлиса, раскрашенная гравюра",
+        "en": "View of Tiflis, hand-coloured wood engraving"
+      },
+      "date": "1881",
+      "artist": "Ronjat (drawing) / Hildibrand (engraving)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Wikimedia Commons · historical reproduction",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Tiflis_(1881).jpg",
+      "path": "/art/extra-tbilisi-engraving-1881.webp",
+      "thumb": "/art/extra-tbilisi-engraving-1881-sm.webp",
+      "kind": "art",
+      "width": 897,
+      "height": 607
+    },
+    {
+      "id": "extra-vienna-graben",
+      "city": "vienna",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Грабен, Вена, Австро-Венгрия (фотохром)",
+        "en": "The Graben, Vienna, Austria-Hungary (photochrom)"
+      },
+      "date": "1890–1900",
+      "artist": "Photographer unrecorded; Detroit Publishing Co. collection",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · 2002708406",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Graben,_Vienna,_Austro-Hungary-LCCN2002708406.jpg",
+      "path": "/art/extra-vienna-graben.webp",
+      "thumb": "/art/extra-vienna-graben-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 956
+    },
+    {
+      "id": "extra-beijing-gate-1900",
+      "city": "beijing",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Стена и ворота Пекина",
+        "en": "A wall and gate in Peking"
+      },
+      "date": "1900",
+      "artist": "Bain News Service (publisher)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · ggbain.09002",
+      "url": "https://commons.wikimedia.org/wiki/File:Wall_and_Gate,_Peking,_China_LCCN2014688993.jpg",
+      "path": "/art/extra-beijing-gate-1900.webp",
+      "thumb": "/art/extra-beijing-gate-1900-sm.webp",
+      "kind": "photo",
+      "width": 1035,
+      "height": 1450
+    },
+    {
+      "id": "extra-la-from-eighth",
+      "city": "los-angeles",
+      "years": [
+        1910
+      ],
+      "title": {
+        "ru": "Центр Лос-Анджелеса от Восьмой улицы и Олив",
+        "en": "Downtown Los Angeles from Eighth and Olive"
+      },
+      "date": "c. 1910–1913",
+      "artist": "Bailey",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "California Historical Society · USC Libraries Special Collections · CHS-5663",
+      "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_downtown_Los_Angeles,_8th_and_Olive-2,_(CHS-5663)_ca.1910-13.jpg",
+      "path": "/art/extra-la-from-eighth.webp",
+      "thumb": "/art/extra-la-from-eighth-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 1029
+    },
+    {
+      "id": "extra-hong-kong-thomson",
+      "city": "hong-kong",
+      "years": [],
+      "title": {
+        "ru": "Гавань Гонконга. Фотография Джона Томсона",
+        "en": "Hong Kong harbour. Photograph by John Thomson"
+      },
+      "date": "1868–1871",
+      "artist": "John Thomson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "Wellcome Collection · L0055600 · 18680i",
+      "url": "https://commons.wikimedia.org/wiki/File:The_harbour,_Hong_Kong._Photograph_by_John_Thomson_Wellcome_L0055600.jpg",
+      "path": "/art/extra-hong-kong-thomson.webp",
+      "thumb": "/art/extra-hong-kong-thomson-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 1067,
+      "attribution": "John Thomson / CC BY 4.0; resized and converted to WebP. Same source license retained."
+    },
+    {
+      "id": "extra-singapore-port",
+      "city": "singapore",
+      "years": [
+        1900
+      ],
+      "title": {
+        "ru": "Сингапурский порт около 1900 года",
+        "en": "Port in Singapore around 1900"
+      },
+      "date": "c. 1900",
+      "artist": "G.R. Lambert & Co.",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Leiden University Library · KITLV · 50215",
+      "url": "https://commons.wikimedia.org/wiki/File:KITLV_-_50215_-_Lambert_%26_Co.,_G.R._-_Singapore_-_Port_in_Singapore_-_circa_1900.jpg",
+      "path": "/art/extra-singapore-port.webp",
+      "thumb": "/art/extra-singapore-port-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 835
+    },
+    {
+      "id": "extra-seoul-gwanghwamun",
+      "city": "seoul",
+      "years": [],
+      "title": {
+        "ru": "Ворота Кванхвамун. Современный вид",
+        "en": "Gwanghwamun Gate. Modern view"
+      },
+      "date": "2012-05-20",
+      "artist": "이창로",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "Wikimedia Commons · original photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Gwanghwamun_(Main_gate_of_Gyeongbokgung_Palace).jpg",
+      "path": "/art/extra-seoul-gwanghwamun.webp",
+      "thumb": "/art/extra-seoul-gwanghwamun-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 853,
+      "attribution": "이창로 / CC BY-SA 4.0; resized and converted to WebP. Same source license retained."
+    },
+    {
+      "id": "extra-paris-eiffel-underside-2014",
+      "city": "paris",
+      "years": [],
+      "title": {
+        "ru": "Под Эйфелевой башней. Современный ракурс",
+        "en": "Under the Eiffel Tower. Modern view"
+      },
+      "date": "2014-08-06",
+      "artist": "DiscoA340",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "Wikimedia Commons · original photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Underneath_of_the_Eiffel_Tower.jpg",
+      "path": "/art/extra-paris-eiffel-underside-2014.webp",
+      "thumb": "/art/extra-paris-eiffel-underside-2014-sm.webp",
+      "kind": "photo",
+      "width": 1125,
+      "height": 1500,
+      "attribution": "DiscoA340 / CC BY-SA 4.0; resized and converted to WebP. Same source license retained."
+    },
+    {
+      "id": "extra-dubai-creek-2010",
+      "city": "dubai",
+      "years": [
+        2010
+      ],
+      "title": {
+        "ru": "Дубай-Крик в 2010 году",
+        "en": "Dubai Creek in 2010"
+      },
+      "date": "2010-02-25",
+      "artist": "Stefano Vigorelli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "Wikimedia Commons · original photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Dubai_Creek,_Dubai_UAE.jpg",
+      "path": "/art/extra-dubai-creek-2010.webp",
+      "thumb": "/art/extra-dubai-creek-2010-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 851,
+      "attribution": "Stefano Vigorelli / CC BY-SA 4.0; resized and converted to WebP. Same source license retained."
+    },
+    {
+      "id": "extra-shanghai-pudong-2010",
+      "city": "shanghai",
+      "years": [],
+      "title": {
+        "ru": "Вид на Пудун с набережной Вайтань. Современная панорама",
+        "en": "Pudong from the Bund. Modern panorama"
+      },
+      "date": "2010-09-21",
+      "artist": "Mgmoscatello",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "Wikimedia Commons · original photograph",
+      "url": "https://commons.wikimedia.org/wiki/File:Shanghai_pudong_as_seen_from_the_bund.jpg",
+      "path": "/art/extra-shanghai-pudong-2010.webp",
+      "thumb": "/art/extra-shanghai-pudong-2010-sm.webp",
+      "kind": "photo",
+      "width": 1280,
+      "height": 545,
+      "attribution": "Mgmoscatello / CC BY-SA 3.0; resized and converted to WebP, source license retained."
+    }
+  ],
+  "comparisons": [
+    {
+      "city": "paris",
+      "year": 1889,
+      "before": "paris-1889-promenade",
+      "after": "extra-paris-eiffel-underside-2014",
+      "aligned": false
+    }
+  ]
+}

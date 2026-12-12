@@ -1,0 +1,18 @@
+{
+  "city": "paris",
+  "cityName": {"ru":"Париж","en":"Paris"},
+  "year": 1889,
+  "editorTitle": {"ru":"Башня на выставке","en":"A tower at the exhibition"},
+  "editorSummary": {"ru":"Всемирная выставка сделала металлическую башню новым ориентиром Парижа. Архивный вид связывает башню с площадкой на Марсовом поле.","en":"The Universal Exhibition made the metal tower a new Paris landmark. An archival view connects the tower with the exhibition grounds on the Champ de Mars."},
+  "place": {"ru":"Марсово поле у Эйфелевой башни. С противоположного берега вид на выставку открывался со стороны Трокадеро.","en":"The Champ de Mars by the Eiffel Tower. Across the river, the Trocadéro side looked toward the exhibition grounds."},
+  "sources": [
+    {"id":"tower-museum","class":"institution","label":"Eiffel Tower · history","url":"https://www.toureiffel.paris/en/the-monument/history"},
+    {"id":"loc-expo","class":"primary","label":"Library of Congress · view from Trocadéro, 1889","url":"https://www.loc.gov/pictures/item/91722190/"}
+  ],
+  "evidence": [
+    {"id":"opened-for-expo","sourceId":"tower-museum","kind":"fact","locator":"The origins and construction of the Eiffel Tower","text":{"ru":"Башню возвели для Всемирной выставки 1889 года.","en":"The tower was built for the 1889 Universal Exhibition."},"eventScope":"city"},
+    {"id":"archive-view","sourceId":"loc-expo","kind":"fact","locator":"Catalogue title and exhibition-ground view","text":{"ru":"Архивный вид выставки показывает башню и выставочные сооружения со стороны Трокадеро.","en":"The archival exhibition view shows the tower and exhibition buildings from the Trocadéro side."}}
+  ],
+  "scene": {"ru":"Воображаемый посетитель старается сначала увидеть выставку целиком, а потом найти на Марсовом поле знакомый силуэт. Это реконструкция, не запись из дневника.","en":"An imagined visitor first tries to take in the whole exhibition, then looks for the familiar outline on the Champ de Mars. This is a reconstruction, not a diary entry."},
+  "sceneEvidenceIds": ["opened-for-expo", "archive-view"]
+}

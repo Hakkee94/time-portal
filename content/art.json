@@ -1,0 +1,392 @@
+{
+  "items": [
+    {
+      "id": "paris-1889-balloon",
+      "city": "paris",
+      "years": [
+        1889
+      ],
+      "title": {
+        "ru": "Всемирная выставка с воздушного шара. Справа Эйфелева башня",
+        "en": "The World’s Fair from a balloon, with the Eiffel Tower on the right"
+      },
+      "date": "1889",
+      "artist": "Alphonse Liébert",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · cph.3b40739 / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_3b40739.jpg",
+      "path": "/art/paris-1889-balloon.webp",
+      "thumb": "/art/paris-1889-balloon-sm.webp",
+      "kind": "photo",
+      "width": 1900,
+      "height": 1482
+    },
+    {
+      "id": "paris-1889-auteuil",
+      "city": "paris",
+      "years": [
+        1889
+      ],
+      "title": {
+        "ru": "Вид в сторону Отёя через арки Эйфелевой башни",
+        "en": "Looking towards Auteuil through the arches of the Eiffel Tower"
+      },
+      "date": "1889",
+      "artist": "Neurdein (ND Phot.)",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · Tissandier Collection / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Exposition_Universelle_from_Eiffel_Tower,_Paris,_1889.jpg",
+      "path": "/art/paris-1889-auteuil.webp",
+      "thumb": "/art/paris-1889-auteuil-sm.webp",
+      "kind": "photo",
+      "width": 1496,
+      "height": 1213
+    },
+    {
+      "id": "paris-1889-lights",
+      "city": "paris",
+      "years": [
+        1889
+      ],
+      "title": {
+        "ru": "Иллюминация Эйфелевой башни во время выставки",
+        "en": "Illumination of the Eiffel Tower during the exhibition"
+      },
+      "date": "1889",
+      "artist": "Georges Garen",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Georges_Garen_embrasement_tour_Eiffel.jpg",
+      "path": "/art/paris-1889-lights.webp",
+      "thumb": "/art/paris-1889-lights-sm.webp",
+      "kind": "art",
+      "width": 894,
+      "height": 1400
+    },
+    {
+      "id": "paris-1889-promenade",
+      "city": "paris",
+      "years": [
+        1889
+      ],
+      "title": {
+        "ru": "Прогулка под Эйфелевой башней. Вдали центральный купол",
+        "en": "A promenade beneath the Eiffel Tower, looking towards the central dome"
+      },
+      "date": "1889",
+      "artist": "…trialsanderrors (digital reproduction)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "Library of Congress · Tissandier Collection / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_%E2%80%A6trialsanderrors_-_Paris_Exposition,_view_from_ground_level_of_the_Eiffel_tower_with_Parisians_promenading,_1889.jpg",
+      "path": "/art/paris-1889-promenade.webp",
+      "thumb": "/art/paris-1889-promenade-sm.webp",
+      "kind": "photo",
+      "width": 1515,
+      "height": 1162
+    },
+    {
+      "id": "london-1851-transept",
+      "city": "london",
+      "years": [
+        1851
+      ],
+      "title": {
+        "ru": "Хрустальный дворец. Иностранный отдел и поперечная галерея",
+        "en": "The Crystal Palace: the Foreign Department seen towards the transept"
+      },
+      "date": "1851",
+      "artist": "J. McNeven · Ackermann",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Victoria and Albert Museum / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Crystal_Palace_-_interior.jpg",
+      "path": "/art/london-1851-transept.webp",
+      "thumb": "/art/london-1851-transept-sm.webp",
+      "kind": "art",
+      "width": 1761,
+      "height": 1107
+    },
+    {
+      "id": "london-1851-hyde-park",
+      "city": "london",
+      "years": [
+        1851
+      ],
+      "title": {
+        "ru": "Хрустальный дворец в Гайд-парке со стороны Найтсбриджа",
+        "en": "The Crystal Palace in Hyde Park, seen from Knightsbridge Road"
+      },
+      "date": "1851",
+      "artist": "Read & Co. Engravers & Printers",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Crystal_Palace_in_Hyde_Park_for_Grand_International_Exhibition_of_1851.jpg",
+      "path": "/art/london-1851-hyde-park.webp",
+      "thumb": "/art/london-1851-hyde-park-sm.webp",
+      "kind": "art",
+      "width": 1900,
+      "height": 1258
+    },
+    {
+      "id": "london-1851-opening",
+      "city": "london",
+      "years": [
+        1851
+      ],
+      "title": {
+        "ru": "Королева Виктория открывает Всемирную выставку 1 мая 1851 года",
+        "en": "Queen Victoria opens the Great Exhibition on 1 May 1851"
+      },
+      "date": "1851–1852",
+      "artist": "Henry Courtney Selous",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "British Galleries / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Opening_of_the_Great_Exhibition_by_Queen_Victoria_on_1_May_1851.jpg",
+      "path": "/art/london-1851-opening.webp",
+      "thumb": "/art/london-1851-opening-sm.webp",
+      "kind": "art",
+      "width": 1200,
+      "height": 839
+    },
+    {
+      "id": "moscow-1896-bolshoi",
+      "city": "moscow",
+      "years": [
+        1896
+      ],
+      "title": {
+        "ru": "Большой театр украшен к коронации Николая II",
+        "en": "The Bolshoi Theatre decorated for the coronation of Nicholas II"
+      },
+      "date": "1896",
+      "artist": "František Krátký",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Scheufler Collection / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Kr%C3%A1tk%C3%BD,_F._-_Moskva_-_Velk%C3%A9_divadlo_(1896).jpg",
+      "path": "/art/moscow-1896-bolshoi.webp",
+      "thumb": "/art/moscow-1896-bolshoi-sm.webp",
+      "kind": "photo",
+      "width": 700,
+      "height": 626
+    },
+    {
+      "id": "berlin-1989-gate",
+      "city": "berlin",
+      "years": [
+        1989
+      ],
+      "title": {
+        "ru": "На Берлинской стене у Бранденбургских ворот",
+        "en": "On the Berlin Wall by the Brandenburg Gate"
+      },
+      "date": "1989-11",
+      "artist": "Sue Ream",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:BerlinWall-BrandenburgGate.jpg",
+      "path": "/art/berlin-1989-gate.webp",
+      "thumb": "/art/berlin-1989-gate-sm.webp",
+      "kind": "photo",
+      "width": 1119,
+      "height": 1663
+    },
+    {
+      "id": "berlin-1961-gate",
+      "city": "berlin",
+      "years": [
+        1961
+      ],
+      "title": {
+        "ru": "У Бранденбургских ворот 13 августа",
+        "en": "At the Brandenburg Gate on 13 August"
+      },
+      "date": "1961-08-13",
+      "artist": "Bundesarchiv, Bild 183-85458-0002 / Junge, Peter Heinz / CC-BY-SA",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+      "source": "Bundesarchiv / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg",
+      "path": "/art/berlin-1961-gate.webp",
+      "thumb": "/art/berlin-1961-gate-sm.webp",
+      "kind": "photo",
+      "width": 773,
+      "height": 800
+    },
+    {
+      "id": "berlin-1961-construction",
+      "city": "berlin",
+      "years": [
+        1961
+      ],
+      "title": {
+        "ru": "Рабочие возводят Берлинскую стену",
+        "en": "Workers building the Berlin Wall"
+      },
+      "date": "1961-11-20",
+      "artist": "National Archives",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "National Archives / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin_Wall_1961-11-20.jpg",
+      "path": "/art/berlin-1961-construction.webp",
+      "thumb": "/art/berlin-1961-construction-sm.webp",
+      "kind": "photo",
+      "width": 1255,
+      "height": 870
+    },
+    {
+      "id": "berlin-2008-gate",
+      "city": "berlin",
+      "years": [],
+      "title": {
+        "ru": "Бранденбургские ворота вечером",
+        "en": "Brandenburg Gate in the evening"
+      },
+      "date": "2008-05-03",
+      "artist": "Thomas Wolf, www.foto-tw.de",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg",
+      "path": "/art/berlin-2008-gate.webp",
+      "thumb": "/art/berlin-2008-gate-sm.webp",
+      "kind": "photo",
+      "width": 1900,
+      "height": 1267
+    },
+    {
+      "id": "new-york-1920-woolworth",
+      "city": "new-york",
+      "years": [
+        1920
+      ],
+      "title": {
+        "ru": "Манхэттен к югу от Вулворт-билдинг",
+        "en": "Lower Manhattan looking south from the Woolworth Building"
+      },
+      "date": "1920",
+      "artist": "Irving Underhill",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · cph.3b10882",
+      "url": "https://www.loc.gov/pictures/item/2005685093/",
+      "path": "/art/new-york-1920-woolworth.webp",
+      "thumb": "/art/new-york-1920-woolworth-sm.webp",
+      "kind": "photo",
+      "width": 1536,
+      "height": 1223
+    },
+    {
+      "id": "new-york-1920-wall-street",
+      "city": "new-york",
+      "years": [
+        1920
+      ],
+      "title": {
+        "ru": "Уличные биржевые брокеры на Уолл-стрит",
+        "en": "Curb brokers on Wall Street"
+      },
+      "date": "1920-10-02",
+      "artist": "Bain News Service",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · George Grantham Bain Collection · cph.3b40299",
+      "url": "https://www.loc.gov/pictures/item/92519195/",
+      "path": "/art/new-york-1920-wall-street.webp",
+      "thumb": "/art/new-york-1920-wall-street-sm.webp",
+      "kind": "photo",
+      "width": 1536,
+      "height": 959
+    },
+    {
+      "id": "new-york-1920-broadway",
+      "city": "new-york",
+      "years": [
+        1920
+      ],
+      "title": {
+        "ru": "Театры Бродвея. Вид на север от 38-й улицы",
+        "en": "Broadway theatres looking north from 38th Street"
+      },
+      "date": "1920",
+      "artist": "American Studio, N.Y.",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "Library of Congress · cph.3b14105",
+      "url": "https://www.loc.gov/pictures/item/2003689020/",
+      "path": "/art/new-york-1920-broadway.webp",
+      "thumb": "/art/new-york-1920-broadway-sm.webp",
+      "kind": "photo",
+      "width": 1223,
+      "height": 1536
+    },
+    {
+      "id": "tokyo-1964-camera",
+      "city": "tokyo",
+      "years": [
+        1964
+      ],
+      "title": {
+        "ru": "Кинооператор на набережной. Вдали Токийская телебашня",
+        "en": "A cameraman on the waterfront with Tokyo Tower in the distance"
+      },
+      "date": "1964",
+      "artist": "FORTEPAN / Csőke József",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "Fortepan · 20187",
+      "url": "https://fortepan.hu/en/photos/?id=20187",
+      "path": "/art/tokyo-1964-camera.webp",
+      "thumb": "/art/tokyo-1964-camera-sm.webp",
+      "kind": "photo",
+      "width": 1900,
+      "height": 1254
+    },
+    {
+      "id": "moscow-1957-bridge",
+      "city": "moscow",
+      "years": [
+        1957
+      ],
+      "title": {
+        "ru": "Строительство Новоарбатского моста с башни гостиницы «Украина»",
+        "en": "Construction of Novoarbatsky Bridge viewed from Hotel Ukraina"
+      },
+      "date": "1957",
+      "artist": "FORTEPAN / Szent-tamási Mihály",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "Fortepan · 7608",
+      "url": "https://fortepan.hu/en/photos/?id=7608",
+      "path": "/art/moscow-1957-bridge.webp",
+      "thumb": "/art/moscow-1957-bridge-sm.webp",
+      "kind": "photo",
+      "width": 1900,
+      "height": 1211
+    }
+  ],
+  "comparisons": [
+    {
+      "city": "berlin",
+      "year": 1989,
+      "before": "berlin-1989-gate",
+      "after": "berlin-2008-gate",
+      "aligned": false
+    },
+    {
+      "city": "berlin",
+      "year": 1961,
+      "before": "berlin-1961-gate",
+      "after": "berlin-2008-gate",
+      "aligned": false
+    }
+  ]
+}

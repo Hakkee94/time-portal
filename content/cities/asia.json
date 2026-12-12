@@ -1,0 +1,2255 @@
+{
+  "cities": [
+    {
+      "slug": "tokyo",
+      "name": {
+        "ru": "Токио",
+        "en": "Tokyo"
+      },
+      "country": {
+        "ru": "Япония",
+        "en": "Japan"
+      },
+      "lat": 35.6812,
+      "lon": 139.7671,
+      "summary": {
+        "ru": "Сначала расстояния отсчитывали от деревянного моста в Эдо. Позднее их стали измерять в часах между вокзалами. Историю Токио можно пройти по его переправам и рельсам.",
+        "en": "Distances once ran from a wooden bridge in Edo. Later they were measured in hours between stations. Trace Tokyo through its crossings and railways."
+      },
+      "journeys": [
+        {
+          "year": 1603,
+          "title": {
+            "ru": "Мост у начала дорог",
+            "en": "Where the roads begin"
+          },
+          "summary": {
+            "ru": "На берегу реки стоит деревянный мост Нихонбаси. До каменных арок и универмагов ещё века. По другую сторону воды растёт город сёгуна.",
+            "en": "A wooden bridge crosses the river at Nihonbashi. The stone arches and department stores are centuries away. Across the water, the shogun’s town is growing."
+          },
+          "daily": {
+            "ru": "Утром посыльный сверяет свёртки у моста. На обратном пути узнаёт переправу по очереди людей с поклажей и отдаёт хозяину расписку.",
+            "en": "A messenger counts parcels at the bridge in the morning. On the return trip a queue of laden travellers marks the crossing. He hands the receipt back to his employer."
+          },
+          "place": {
+            "ru": "Мост Нихонбаси",
+            "en": "Nihonbashi Bridge"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Токугава Иэясу учредил сёгунат в Эдо в 1603 году. Императорский двор оставался в Киото.",
+                "en": "Tokugawa Ieyasu established his shogunate in Edo in 1603. The imperial court remained in Kyoto."
+              },
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            },
+            {
+              "text": {
+                "ru": "Первый мост Нихонбаси построили в том же году. Он стал точкой отсчёта пяти главных дорог эпохи Эдо.",
+                "en": "The first Nihonbashi bridge was built that year. It became the starting point of the five great highways of the Edo period."
+              },
+              "url": "https://www.gotokyo.org/en/story/guide/retro-edo-scenery/index.html",
+              "label": "GO TOKYO · Edo landmarks"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            },
+            {
+              "url": "https://www.gotokyo.org/en/story/guide/retro-edo-scenery/index.html",
+              "label": "GO TOKYO · Edo landmarks"
+            }
+          ],
+          "historicalName": {
+            "ru": "Эдо",
+            "en": "Edo"
+          },
+          "artQuery": "Nihonbashi Edo bridge early Edo Japan screen"
+        },
+        {
+          "year": 1868,
+          "title": {
+            "ru": "Второе имя Эдо",
+            "en": "A new name for Edo"
+          },
+          "summary": {
+            "ru": "На письме теперь можно написать «Токио». На местности всё узнаваемо: вода во рвах и стены замка. По этому адресу меняется сама власть.",
+            "en": "An envelope can now say Tokyo. The moats and castle walls look familiar, but the seat of government behind them is changing hands."
+          },
+          "daily": {
+            "ru": "Писец выводит два знака нового названия на обложке тетради. Для посетителя издалека он всё равно рисует путь от старого моста до ворот.",
+            "en": "A clerk brushes the two characters of the new name onto a notebook. For a visitor he still sketches the route from the old bridge to the gate."
+          },
+          "place": {
+            "ru": "Бывший замок Эдо",
+            "en": "Former Edo Castle"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Переименование Эдо в Токио закрепил императорский указ 1868 года.",
+                "en": "An imperial edict of 1868 changed the name of Edo to Tokyo."
+              },
+              "url": "https://www.jacar.archives.go.jp/das/meta-en/A14110269300",
+              "label": "National Archives of Japan · Renaming Edo"
+            },
+            {
+              "text": {
+                "ru": "Прежняя резиденция сёгунов стала императорским дворцом.",
+                "en": "The former residence of the shoguns became the imperial palace."
+              },
+              "url": "https://www.kunaicho.go.jp/en/learn/institution/shisetsu/kokyo.html",
+              "label": "Imperial Household Agency · Imperial Palace"
+            },
+            {
+              "text": {
+                "ru": "Кирпичные дома и мощёные дороги были переменами всей эпохи Мэйдзи. Старый город не исчез в год переименования.",
+                "en": "Brick buildings and paved roads were changes of the wider Meiji era. The old city did not disappear in the year it was renamed."
+              },
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.jacar.archives.go.jp/das/meta-en/A14110269300",
+              "label": "National Archives of Japan · Renaming Edo"
+            },
+            {
+              "url": "https://www.kunaicho.go.jp/en/learn/institution/shisetsu/kokyo.html",
+              "label": "Imperial Household Agency · Imperial Palace"
+            },
+            {
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            },
+            {
+              "url": "https://www.env.go.jp/garden/kokyogaien/english/former_edo_castle.html",
+              "label": "Ministry of the Environment · Edo Castle"
+            }
+          ],
+          "historicalName": {
+            "ru": "Эдо → Токио",
+            "en": "Edo → Tokyo"
+          },
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Реставрация Мэйдзи возвращает верховную власть императору.",
+                "en": "The Meiji Restoration returns sovereign authority to the emperor."
+              },
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "Императорский дворец занимает участок замка Эдо.",
+                "en": "The imperial palace takes over the site of Edo Castle."
+              },
+              "url": "https://www.env.go.jp/garden/kokyogaien/english/former_edo_castle.html",
+              "label": "Ministry of the Environment · Edo Castle"
+            }
+          ],
+          "artQuery": "Edo Castle Tokyo 1868 Felice Beato photograph"
+        },
+        {
+          "year": 1923,
+          "title": {
+            "ru": "Улицы после землетрясения",
+            "en": "Streets after the earthquake"
+          },
+          "summary": {
+            "ru": "Привычные ориентиры исчезли в пожарах. Осенью жители ищут временное жильё, а на чертежах уже появляется другой город.",
+            "en": "Fires have erased familiar landmarks. That autumn, residents look for temporary homes while a different city begins to take shape on paper."
+          },
+          "daily": {
+            "ru": "На листке нарисован путь к временному жилью родственников. По дороге приходится уточнять, где можно пройти. Вечером семья передаёт свой адрес знакомым.",
+            "en": "A scrap of paper shows the way to relatives’ temporary lodgings. The route takes several enquiries. In the evening the family passes its address to friends."
+          },
+          "place": {
+            "ru": "Центральные кварталы Токио",
+            "en": "Central Tokyo"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "1 сентября 1923 года район Канто пережил сильное землетрясение. В центре Токио вспыхнули пожары.",
+                "en": "A major earthquake struck the Kantō region on 1 September 1923. Fires swept through central Tokyo."
+              },
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            },
+            {
+              "text": {
+                "ru": "Восстановление заняло годы. В программу вошли новые мосты, дороги и парки, а также переустройство участков земли.",
+                "en": "Reconstruction took years. It included new bridges, roads and parks as well as a reorganisation of land parcels."
+              },
+              "url": "https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/",
+              "label": "Tokyo Metropolitan Government · Kantō 1923"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-007591",
+              "label": "Tokyo Metropolitan Government · History"
+            },
+            {
+              "url": "https://tokyo-resilience.metro.tokyo.lg.jp/en/kanto-daishinsai/",
+              "label": "Tokyo Metropolitan Government · Kantō 1923"
+            }
+          ],
+          "artQuery": "Tokyo reconstruction earthquake 1923 relief temporary housing"
+        },
+        {
+          "year": 1964,
+          "title": {
+            "ru": "Четыре часа до Осаки",
+            "en": "Four hours to Osaka"
+          },
+          "summary": {
+            "ru": "Октябрь. На табло вокзала Токио новое название: «Хикари». Через девять дней после первого рейса откроются Олимпийские игры. У болельщиков появится свой общий язык: силуэты спортсменов на указателях.",
+            "en": "October. A new name appears on the Tokyo Station departure board: Hikari. Nine days after the first service, the Olympics will open. Visitors will share a language of their own: athletes in silhouette on signs."
+          },
+          "daily": {
+            "ru": "Утром служащая провожает брата на поезд до Син-Осаки. В обед она мысленно отсчитывает четыре часа: он уже на месте. После работы встречает подругу у стадиона. На билете они ищут знакомый по указателю рисунок пловца.",
+            "en": "An office worker sees her brother off to Shin-Osaka. Over lunch she counts four hours on her fingers: he must be there already. After work she meets a friend by the stadium. They look on their tickets for the swimmer they saw on a sign."
+          },
+          "place": {
+            "ru": "Вокзал Токио и линия Токайдо",
+            "en": "Tokyo Station and the Tōkaidō line"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "При открытии скоростной линии поезд шёл из Токио в Осаку четыре часа. Раньше на этот путь требовалось шесть с половиной.",
+                "en": "At launch the high-speed service took four hours from Tokyo to Osaka. The earlier journey took six and a half hours."
+              },
+              "url": "https://global.jr-central.co.jp/en/company/ir/annualreport/_pdf/annualreport2020.pdf#page=5",
+              "label": "JR Central · Annual Report 2020"
+            },
+            {
+              "text": {
+                "ru": "За несколько недель до Игр в Токио начал работать монорельс.",
+                "en": "Tokyo’s monorail entered service just weeks before the Games."
+              },
+              "url": "https://www.olympics.com/ioc/news/transport-enhancements",
+              "label": "IOC · Transport, Tokyo 1964"
+            },
+            {
+              "text": {
+                "ru": "Для Игр разработали набор спортивных пиктограмм. Изображения помогали ориентироваться без знания японского языка.",
+                "en": "The Games used a coordinated set of sports pictograms so visitors could find their way without reading Japanese."
+              },
+              "url": "https://www.olympics.com/ioc/news/the-olympic-pictograms-a-long-and-fascinating-story",
+              "label": "IOC · The story of pictograms"
+            },
+            {
+              "text": {
+                "ru": "Впервые Олимпийские игры проходили в Азии. В программу включили дзюдо и волейбол.",
+                "en": "These were the first Olympic Games in Asia. Judo and volleyball joined the programme."
+              },
+              "url": "https://www.mhlw.go.jp/houdou/2008/02/h0215-1a.html",
+              "label": "Shōwakan · Tokyo 1964 exhibition"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://global.jr-central.co.jp/en/company/ir/annualreport/_pdf/annualreport2020.pdf#page=5",
+              "label": "JR Central · Annual Report 2020"
+            },
+            {
+              "url": "https://www.olympics.com/ioc/news/transport-enhancements",
+              "label": "IOC · Transport, Tokyo 1964"
+            },
+            {
+              "url": "https://www.olympics.com/ioc/news/the-olympic-pictograms-a-long-and-fascinating-story",
+              "label": "IOC · The story of pictograms"
+            },
+            {
+              "url": "https://www.mhlw.go.jp/houdou/2008/02/h0215-1a.html",
+              "label": "Shōwakan · Tokyo 1964 exhibition"
+            },
+            {
+              "url": "https://jr-central.co.jp/news/release/_pdf/000023172.pdf#page=1",
+              "label": "JR Central · 50th anniversary fares"
+            },
+            {
+              "url": "https://www.paralympic.org/tokyo-1964/results/participants",
+              "label": "IPC · Tokyo 1964"
+            },
+            {
+              "url": "https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12761",
+              "label": "NYC Parks · Unisphere"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "1 октября: открывается линия Токайдо-синкансэн.",
+                "en": "1 October: the Tōkaidō Shinkansen begins service."
+              },
+              "url": "https://jr-central.co.jp/news/release/_pdf/000023172.pdf#page=1",
+              "label": "JR Central · 50th anniversary fares"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "10–24 октября: Токио принимает летние Олимпийские игры.",
+                "en": "10–24 October: Tokyo hosts the Summer Olympics."
+              },
+              "url": "https://www.mhlw.go.jp/houdou/2008/02/h0215-1a.html",
+              "label": "Shōwakan · Tokyo 1964 exhibition"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "8–12 ноября: в городе проходят Паралимпийские игры.",
+                "en": "8–12 November: the city hosts the Paralympic Games."
+              },
+              "url": "https://www.paralympic.org/tokyo-1964/results/participants",
+              "label": "IPC · Tokyo 1964"
+            },
+            {
+              "scope": "world",
+              "text": {
+                "ru": "В Нью-Йорке открывается Всемирная выставка. Её символом становится стальная «Унисфера».",
+                "en": "The World’s Fair opens in New York, with the steel Unisphere as its emblem."
+              },
+              "url": "https://nycgovparks.org/parks/flushing-meadows-corona-park/highlights/12761",
+              "label": "NYC Parks · Unisphere"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "«Хикари»: Токио → Син-Осака, первый класс при открытии линии",
+                "en": "Hikari: Tokyo → Shin-Osaka, first class at launch"
+              },
+              "amount": {
+                "ru": "5 030 иен",
+                "en": "¥5,030"
+              },
+              "url": "https://jr-central.co.jp/news/release/_pdf/000023172.pdf#page=1",
+              "label": "JR Central · 50th anniversary fares"
+            }
+          ],
+          "artQuery": "Bundesarchiv Bild 183-C1012-0001-026 Tokio XVIII Olympiade Gesamtdeutsche Mannschaft"
+        },
+        {
+          "year": 1985,
+          "title": {
+            "ru": "Серебро на кольцевой",
+            "en": "Silver on the loop"
+          },
+          "summary": {
+            "ru": "На кольцевой Яманотэ среди привычных вагонов появляются серебристые. В отражении на борту на секунду сливаются платформа и толпа.",
+            "en": "Silvery trains are appearing among the familiar carriages on the Yamanote loop. For a moment the platform and its crowd merge in the reflection."
+          },
+          "daily": {
+            "ru": "Студент замечает новый состав по блеску металла. Он пропускает один поезд, чтобы встретить товарища, и на следующем круге снова видит знакомую платформу.",
+            "en": "A student spots the new train by its sheen. He lets one pass to meet a friend, then sees the same platform again after a circuit of the line."
+          },
+          "place": {
+            "ru": "Кольцевая линия Яманотэ",
+            "en": "Yamanote Line"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1985 году на Яманотэ вышли первые пригородные электропоезда серии 205.",
+                "en": "The first Series 205 commuter trains entered service on the Yamanote Line in 1985."
+              },
+              "url": "https://media.jreast.co.jp/articles/1794",
+              "label": "JR East · Yamanote Line"
+            },
+            {
+              "text": {
+                "ru": "Лёгкий кузов из нержавеющей стали не требовал окраски, что упрощало обслуживание.",
+                "en": "The lightweight stainless-steel body needed no paint, making upkeep simpler."
+              },
+              "url": "https://www.jreast.co.jp/train/local/205.html",
+              "label": "JR East · 205系"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://media.jreast.co.jp/articles/1794",
+              "label": "JR East · Yamanote Line"
+            },
+            {
+              "url": "https://www.jreast.co.jp/train/local/205.html",
+              "label": "JR East · 205系"
+            }
+          ],
+          "artQuery": "Yamanote 205 series Tokyo 1985"
+        },
+        {
+          "year": 1995,
+          "title": {
+            "ru": "Вагон над заливом",
+            "en": "Above the bay"
+          },
+          "summary": {
+            "ru": "Из Симбаси к насыпным островам теперь можно добраться по эстакаде. За изгибом путей открываются вода и Радужный мост.",
+            "en": "An elevated line now runs from Shimbashi towards the reclaimed waterfront. Water and Rainbow Bridge come into view as the guideway curves."
+          },
+          "daily": {
+            "ru": "Пассажир выбирает место у переднего стекла. На обратной дороге он уже знает, где состав повернёт к мосту, и заранее достаёт фотоаппарат.",
+            "en": "A passenger takes a seat by the front window. On the way back he knows where the train will turn towards the bridge and reaches for his camera."
+          },
+          "place": {
+            "ru": "Симбаси → Ариакэ",
+            "en": "Shimbashi → Ariake"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Автоматизированная линия «Юрикамомэ» открылась 1 ноября 1995 года.",
+                "en": "The automated Yurikamome line opened on 1 November 1995."
+              },
+              "url": "https://form.yurikamome.co.jp/en/help/qa.html",
+              "label": "Yurikamome · Opening date"
+            },
+            {
+              "text": {
+                "ru": "Первый участок заканчивался в Ариакэ. Продолжение до Тоёсу появилось только в 2006 году.",
+                "en": "The original route ended at Ariake. The extension to Toyosu came only in 2006."
+              },
+              "url": "https://www.yurikamome.co.jp/en/feature/comfortable/",
+              "label": "Yurikamome · Route history"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://form.yurikamome.co.jp/en/help/qa.html",
+              "label": "Yurikamome · Opening date"
+            },
+            {
+              "url": "https://www.yurikamome.co.jp/en/feature/comfortable/",
+              "label": "Yurikamome · Route history"
+            }
+          ],
+          "artQuery": "Yurikamome Tokyo Rainbow Bridge 1995"
+        }
+      ],
+      "region": "asia"
+    },
+    {
+      "slug": "beijing",
+      "name": {
+        "ru": "Пекин",
+        "en": "Beijing"
+      },
+      "country": {
+        "ru": "Китай",
+        "en": "China"
+      },
+      "lat": 39.9042,
+      "lon": 116.4074,
+      "summary": {
+        "ru": "В Пекине можно провести линию через дворцовые ворота, парадные дворы и городские башни. Но часть истории столицы читается в стороне от этой оси: у озера Куньминху или на стене в Сидане.",
+        "en": "A line through Beijing links palace gates, ceremonial courts and city towers. Some of the capital’s most revealing stories lie off that axis, by Kunming Lake or on a wall in Xidan."
+      },
+      "journeys": [
+        {
+          "year": 1420,
+          "title": {
+            "ru": "Столица на чертеже",
+            "en": "A capital on the drawing board"
+          },
+          "summary": {
+            "ru": "Новые дворы и ворота встают один за другим. Императорский двор ещё только готовится к переезду из Нанкина, а главные здания Пекина уже задают ему путь.",
+            "en": "One courtyard and gateway follows another. The imperial court is still preparing to move from Nanjing, but Beijing’s new buildings already map out its route."
+          },
+          "daily": {
+            "ru": "Мастер проверяет стыки деревянной двери, складывает инструменты и уходит за стену. С улицы уже не разглядеть двор, где он провёл весь день. Видны только крыши.",
+            "en": "A craftsman checks the joints of a wooden door, packs his tools and walks outside the wall. The courtyard where he spent the day vanishes from view. Only the roofs remain."
+          },
+          "place": {
+            "ru": "Запретный город и центральная ось",
+            "en": "Forbidden City and Central Axis"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Дворец императора Чжу Ди строили с 1406 по 1420 год. Сегодня этот комплекс известен как Запретный город.",
+                "en": "Emperor Zhu Di’s palace was built from 1406 to 1420. The complex is now known as the Forbidden City."
+              },
+              "url": "https://whc.unesco.org/en/list/439",
+              "label": "UNESCO · Imperial Palaces"
+            },
+            {
+              "text": {
+                "ru": "В том же году появился храмовый комплекс, где императоры молились о хорошем урожае. Позднее он получил название Храм Неба.",
+                "en": "The year also saw the building of a ritual complex where emperors prayed for good harvests. It later became known as the Temple of Heaven."
+              },
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/parks/",
+              "label": "Beijing Municipality · Imperial parks"
+            },
+            {
+              "text": {
+                "ru": "Запретный город лежит на оси север–юг. Знакомый сегодня маршрут вдоль неё складывался на протяжении нескольких эпох.",
+                "en": "The Forbidden City lies along a north–south axis. The route familiar today took shape over successive eras."
+              },
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/citytours/202006/t20200608_1918916.html",
+              "label": "Beijing Municipality · Central Axis"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://whc.unesco.org/en/list/439",
+              "label": "UNESCO · Imperial Palaces"
+            },
+            {
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/parks/",
+              "label": "Beijing Municipality · Imperial parks"
+            },
+            {
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/citytours/202006/t20200608_1918916.html",
+              "label": "Beijing Municipality · Central Axis"
+            },
+            {
+              "url": "https://english.beijing.gov.cn/specials/beijingmagazine/list/202406/P020240626413901991825.pdf#page=8",
+              "label": "Beijing · From Nanjing to Beijing"
+            },
+            {
+              "url": "https://service.shanghai.gov.cn/sheninfo/specialdetail.aspx?Id=c4976af5-48d9-4c69-9e56-aad107a68831",
+              "label": "Shanghai Municipality · Ming capitals"
+            }
+          ],
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "Завершается строительство дворцового комплекса династии Мин.",
+                "en": "Construction of the Ming palace complex is completed."
+              },
+              "url": "https://whc.unesco.org/en/list/439",
+              "label": "UNESCO · Imperial Palaces"
+            },
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Указ о переносе столицы издан в 1420 году. Сам переезд из Нанкина относят к 1421 году.",
+                "en": "The order to move the capital is issued in 1420. The move from Nanjing is dated to 1421."
+              },
+              "url": "https://english.beijing.gov.cn/specials/beijingmagazine/list/202406/P020240626413901991825.pdf#page=8",
+              "label": "Beijing · From Nanjing to Beijing"
+            }
+          ],
+          "artQuery": "Ming dynasty Beijing Forbidden City painting palace gates"
+        },
+        {
+          "year": 1750,
+          "title": {
+            "ru": "Сад чистых волн",
+            "en": "Garden of Clear Ripples"
+          },
+          "summary": {
+            "ru": "За городом вода и холм становятся основой императорского сада. У него пока нет привычного сегодня имени Ихэюань.",
+            "en": "Outside the city, water and a hill form the framework for an imperial garden. The name Yiheyuan, familiar today, is still in its future."
+          },
+          "daily": {
+            "ru": "Утром лодочник забирает у берега людей с инструментами. Вечером, возвращаясь тем же путём, он видит в воде перевёрнутый силуэт холма.",
+            "en": "A boatman picks up workers carrying tools by the shore. Returning along the same route at dusk, he sees the hill reflected upside down in the lake."
+          },
+          "place": {
+            "ru": "Озеро Куньминху и холм Ваньшоушань",
+            "en": "Kunming Lake and Longevity Hill"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1750 году началась история сада Цинъиюань. Название Ихэюань появилось лишь в 1888 году, во время восстановления.",
+                "en": "The garden of Qingyi Yuan dates to 1750. The name Yiheyuan came only in 1888, during reconstruction."
+              },
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/focus/202005/t20200511_1894117.html",
+              "label": "Beijing Municipality · Summer Palace"
+            },
+            {
+              "text": {
+                "ru": "В основу планировки легли озеро Куньминху и холм Долголетия. Дворцовые здания, павильоны и мосты подчинены рельефу.",
+                "en": "Kunming Lake and Longevity Hill shaped the layout. Palace buildings, pavilions and bridges follow the contours of the landscape."
+              },
+              "url": "https://whc.unesco.org/en/list/880",
+              "label": "UNESCO · Summer Palace"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/focus/202005/t20200511_1894117.html",
+              "label": "Beijing Municipality · Summer Palace"
+            },
+            {
+              "url": "https://whc.unesco.org/en/list/880",
+              "label": "UNESCO · Summer Palace"
+            }
+          ],
+          "artQuery": "Qianlong Qingyi Yuan Kunming Lake imperial garden painting"
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "По обе стороны ворот",
+            "en": "On either side of the gate"
+          },
+          "summary": {
+            "ru": "Городские ворота всё ещё помогают узнать Пекин на снимках. Но за ними вместо знакомых кварталов местами видны руины. Это год восстания ихэтуаней и иностранной интервенции.",
+            "en": "The gates still identify Beijing in photographs. Behind them, ruins interrupt once familiar streets. This is the year of the Boxer uprising and foreign intervention."
+          },
+          "daily": {
+            "ru": "Семья возвращается в свой квартал. На углу узнают у соседей, кто где остановился. Новые адреса записывают рядом со старыми именами.",
+            "en": "A family returns to its neighbourhood. At the corner, neighbours exchange news of where people are staying. New addresses are written beside old names."
+          },
+          "place": {
+            "ru": "Южные ворота Пекина",
+            "en": "Beijing’s southern gate"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Стереофотография из Библиотеки Конгресса показывает разрушенные дома, видимые от южных ворот в 1900 году.",
+                "en": "A stereograph in the Library of Congress shows damaged buildings seen from the southern gate in 1900."
+              },
+              "url": "https://www.loc.gov/item/2023640262/",
+              "label": "Library of Congress · Peking, 1900"
+            },
+            {
+              "text": {
+                "ru": "За пределами центра пострадал и Летний дворец. Повреждения 1900 года там устранили в 1902 году.",
+                "en": "Outside the centre, the Summer Palace was also damaged. Repairs to the damage of 1900 were completed in 1902."
+              },
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/focus/202005/t20200511_1894117.html",
+              "label": "Beijing Municipality · Summer Palace"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.loc.gov/item/2023640262/",
+              "label": "Library of Congress · Peking, 1900"
+            },
+            {
+              "url": "https://english.beijing.gov.cn/travellinginbeijing/focus/202005/t20200511_1894117.html",
+              "label": "Beijing Municipality · Summer Palace"
+            },
+            {
+              "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-3/legal-basis-for-executive-agreements",
+              "label": "Cornell LII · Boxer uprising, 1900"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Во время восстания ихэтуаней в Китай вмешивается международная коалиция.",
+                "en": "An international coalition intervenes in China during the Boxer uprising."
+              },
+              "url": "https://www.law.cornell.edu/constitution-conan/article-2/section-2/clause-3/legal-basis-for-executive-agreements",
+              "label": "Cornell LII · Boxer uprising, 1900"
+            }
+          ],
+          "artQuery": "Peking south gate 1900 stereograph"
+        },
+        {
+          "year": 1949,
+          "title": {
+            "ru": "Возвращение имени",
+            "en": "A name returns"
+          },
+          "summary": {
+            "ru": "В сентябре у столицы снова меняется имя. На знакомых воротах Тяньаньмэнь через несколько дней объявят о создании нового государства.",
+            "en": "In September the capital changes its name again. Just days later, the familiar Tiananmen Gate will frame the proclamation of a new state."
+          },
+          "daily": {
+            "ru": "Работник лавки меняет название города на бланках. Старые конверты с надписью «Бэйпин» ещё лежат в ящике. Вечером он показывает домашним новую печать.",
+            "en": "A shop clerk changes the city name on order forms. Envelopes marked Beiping still lie in a drawer. In the evening he shows his family the new stamp."
+          },
+          "place": {
+            "ru": "Ворота Тяньаньмэнь",
+            "en": "Tiananmen Gate"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "27 сентября было решено разместить столицу КНР в Бэйпине и вернуть городу имя Пекин.",
+                "en": "On 27 September a resolution chose Beiping as the capital of the People’s Republic of China and restored the name Beijing."
+              },
+              "url": "https://www.hmo.gov.cn/2026/08/21/ARTIgGB90K33hesApsVlrXNO260821.shtml",
+              "label": "CPPCC · Resolution of 27 September 1949"
+            },
+            {
+              "text": {
+                "ru": "1 октября с трибуны на воротах Тяньаньмэнь Мао Цзэдун провозгласил образование центрального правительства КНР.",
+                "en": "On 1 October Mao Zedong proclaimed the establishment of the new central government from Tiananmen Gate."
+              },
+              "url": "https://www.mfa.gov.cn/mfa_eng/zy/jj/zggcddwjw100ggs/jszgddzg/202406/t20240606_11377939.html",
+              "label": "Ministry of Foreign Affairs of China · Founding ceremony"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.hmo.gov.cn/2026/08/21/ARTIgGB90K33hesApsVlrXNO260821.shtml",
+              "label": "CPPCC · Resolution of 27 September 1949"
+            },
+            {
+              "url": "https://www.mfa.gov.cn/mfa_eng/zy/jj/zggcddwjw100ggs/jszgddzg/202406/t20240606_11377939.html",
+              "label": "Ministry of Foreign Affairs of China · Founding ceremony"
+            }
+          ],
+          "historicalName": {
+            "ru": "Бэйпин → Пекин",
+            "en": "Beiping → Beijing"
+          },
+          "artQuery": "Beiping Beijing Tiananmen 1949 city photograph"
+        },
+        {
+          "year": 1978,
+          "title": {
+            "ru": "Стена, которую читают",
+            "en": "A wall to read"
+          },
+          "summary": {
+            "ru": "На улице Сидань появилась необычная точка притяжения. Прохожие останавливаются у кирпичной стены и читают рукописные тексты с заголовками в несколько строк.",
+            "en": "On Xidan Street a brick wall has become a meeting place. Passers-by pause to read handwritten sheets with headlines several lines deep."
+          },
+          "daily": {
+            "ru": "На пути домой работница замечает свежий лист. С переднего ряда кто-то читает вслух. Дома она пересказывает услышанное и пытается вспомнить точную формулировку.",
+            "en": "On the way home a worker notices a fresh sheet. Someone at the front reads it aloud. Later she retells what she heard, trying to remember the exact words."
+          },
+          "place": {
+            "ru": "Сидань, Стена демократии",
+            "en": "Xidan, Democracy Wall"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В конце 1978 года на стене в Сидане стали появляться дацзыбао, рукописные плакаты с общественными и политическими высказываниями.",
+                "en": "Late in 1978, large handwritten posters known as dazibao appeared on the wall at Xidan, airing social and political views."
+              },
+              "url": "https://journals.library.columbia.edu/index.php/cjal/article/download/3106/6724/37647#page=12",
+              "label": "Columbia University · Big Character Posters"
+            },
+            {
+              "text": {
+                "ru": "В декабре в Пекине прошёл третий пленум ЦК КПК 11-го созыва, связанный с поворотом к экономическим реформам.",
+                "en": "In December Beijing hosted the Third Plenum of the 11th Communist Party Central Committee, associated with a turn towards economic reform."
+              },
+              "url": "https://english.scio.gov.cn/featured/chinakeywords/2022-07/13/content_78321936.htm",
+              "label": "State Council Information Office · Third Plenum"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://journals.library.columbia.edu/index.php/cjal/article/download/3106/6724/37647#page=12",
+              "label": "Columbia University · Big Character Posters"
+            },
+            {
+              "url": "https://english.scio.gov.cn/featured/chinakeywords/2022-07/13/content_78321936.htm",
+              "label": "State Council Information Office · Third Plenum"
+            }
+          ],
+          "artQuery": "Xidan Democracy Wall Beijing 1978 posters"
+        },
+        {
+          "year": 2008,
+          "title": {
+            "ru": "От перрона к «Птичьему гнезду»",
+            "en": "From the platform to the Bird’s Nest"
+          },
+          "summary": {
+            "ru": "Летом на схеме метро появились новые линии. У олимпийского парка вместо названий зданий достаточно двух примет: переплетённая сталь и голубые ячейки.",
+            "en": "New lines appear on the subway map that summer. At the Olympic Park two clues suffice to identify the venues: interlaced steel and blue bubbles."
+          },
+          "daily": {
+            "ru": "Семья отмечает пересадку на бумажной схеме. Выйдя из метро, дети первыми узнают «Водный куб». Обратно билеты везут между страницами путеводителя.",
+            "en": "A family marks a transfer on a paper map. Outside the subway, the children spot the Water Cube first. The tickets ride home between the pages of a guidebook."
+          },
+          "place": {
+            "ru": "Олимпийский парк",
+            "en": "Olympic Park"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "19 июля открылись первая часть линии 10, олимпийская ветка и линия в аэропорт.",
+                "en": "The first section of Line 10, the Olympic branch and the airport line opened on 19 July."
+              },
+              "url": "https://jtw.beijing.gov.cn/xxgk/ndzdgz/201912/t20191210_1017444.html",
+              "label": "Beijing Municipal Commission of Transport · 2008"
+            },
+            {
+              "text": {
+                "ru": "Стадион «Птичье гнездо» принимал церемонии открытия и закрытия Игр, а также соревнования по лёгкой атлетике.",
+                "en": "The Bird’s Nest stadium hosted the opening and closing ceremonies as well as track and field events."
+              },
+              "url": "https://www.olympics.com/ioc/news/the-bird-s-nest",
+              "label": "IOC · The Bird’s Nest"
+            },
+            {
+              "text": {
+                "ru": "Национальный стадион и «Водный куб» вошли в число новых сооружений, построенных к Играм.",
+                "en": "The National Stadium and the Water Cube were among the new venues built for the Games."
+              },
+              "url": "https://www.olympics.com/ioc/news/beijing-2008-olympic-venues-overview",
+              "label": "IOC · Beijing venues"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://jtw.beijing.gov.cn/xxgk/ndzdgz/201912/t20191210_1017444.html",
+              "label": "Beijing Municipal Commission of Transport · 2008"
+            },
+            {
+              "url": "https://www.olympics.com/ioc/news/the-bird-s-nest",
+              "label": "IOC · The Bird’s Nest"
+            },
+            {
+              "url": "https://www.olympics.com/ioc/news/beijing-2008-olympic-venues-overview",
+              "label": "IOC · Beijing venues"
+            }
+          ],
+          "artQuery": "Beijing National Stadium water cube August 2008"
+        }
+      ],
+      "region": "asia"
+    },
+    {
+      "slug": "shanghai",
+      "name": {
+        "ru": "Шанхай",
+        "en": "Shanghai"
+      },
+      "country": {
+        "ru": "Китай",
+        "en": "China"
+      },
+      "lat": 31.2304,
+      "lon": 121.4737,
+      "summary": {
+        "ru": "Река Хуанпу делит город и связывает его. От Нанкинской улицы до небоскрёбов Пудуна всего одна переправа, но у берегов разная история.",
+        "en": "The Huangpu River divides Shanghai and ties it together. Nanjing Road and the skyscrapers of Pudong are just one crossing apart, yet each bank tells a different story."
+      },
+      "journeys": [
+        {
+          "year": 1843,
+          "title": {
+            "ru": "Порт по договору",
+            "en": "A treaty port"
+          },
+          "summary": {
+            "ru": "С воды видны причалы торгового города, существовавшего задолго до появления иностранных концессий. В 1843 году меняются условия, на которых сюда приходят суда.",
+            "en": "The wharves belong to a trading town much older than the foreign concessions. What changes in 1843 is the framework under which ships arrive."
+          },
+          "daily": {
+            "ru": "На пристани приказчик проверяет метки на тюках. Один груз надо отправить дальше по реке, другой отвезти в город. Вечером он сводит две колонки в книге.",
+            "en": "At the wharf a clerk checks the markings on bales. One shipment continues upriver and another goes into town. In the evening he totals two columns in a ledger."
+          },
+          "place": {
+            "ru": "Набережная Хуанпу",
+            "en": "Huangpu riverfront"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Нанкинский договор 1842 года включил Шанхай в число пяти портов, открываемых для британской торговли.",
+                "en": "The 1842 Treaty of Nanjing named Shanghai as one of five ports to be opened to British trade."
+              },
+              "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=28",
+              "label": "Shanghai Municipal Gazetteer · Treaty ports"
+            },
+            {
+              "text": {
+                "ru": "Шанхай открылся как договорный порт в 1843 году. Британская концессия появилась двумя годами позже.",
+                "en": "Shanghai opened as a treaty port in 1843. The British concession followed two years later."
+              },
+              "url": "https://english.shanghai.gov.cn/en-Overview/20231209/05cfb15755fe4cea80a0d3a1d69512e2.html",
+              "label": "Shanghai Municipality · Historical outline"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=28",
+              "label": "Shanghai Municipal Gazetteer · Treaty ports"
+            },
+            {
+              "url": "https://english.shanghai.gov.cn/en-Overview/20231209/05cfb15755fe4cea80a0d3a1d69512e2.html",
+              "label": "Shanghai Municipality · Historical outline"
+            }
+          ],
+          "artQuery": "Shanghai harbour Huangpu 1840s engraving"
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Вывески над Нанкинской улицей",
+            "en": "Signs above Nanking Road"
+          },
+          "summary": {
+            "ru": "У магазинов тесно: прохожие обгоняют повозки, разносчики останавливаются у входов. Так выглядит торговая улица на снимках рубежа веков.",
+            "en": "Pedestrians pass carriages and hawkers pause by shop entrances. This is the shopping street caught by cameras around the turn of the century."
+          },
+          "daily": {
+            "ru": "Мальчик из лавки развешивает товар у входа. За покупателем он несёт свёрток до рикши, а обратно идёт медленнее, разглядывая соседние витрины.",
+            "en": "A shop boy hangs goods by the door. He carries a customer’s parcel to a rickshaw, then walks back slowly, studying the shop windows."
+          },
+          "place": {
+            "ru": "Нанкинская улица, восточная часть",
+            "en": "Nanjing Road East"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Панорама из собрания Гарольда Пека показывает лавки, рикш и экипажи. Архив датирует её промежутком 1900–1910 годов.",
+                "en": "A panorama from the Harold Peck collection shows shops, rickshaws and carriages. The archive dates it to 1900–1910."
+              },
+              "url": "https://hpcbristol.net/visual/pe01-079",
+              "label": "University of Bristol · Pe01-079"
+            },
+            {
+              "text": {
+                "ru": "На другом снимке, около 1902 года, рядом с рикшей видны разносчики. Торговля шла и за пределами магазинов.",
+                "en": "Another photograph, dated around 1902, shows hawkers beside a rickshaw. Trade spilled beyond the shopfronts."
+              },
+              "url": "https://hpcbristol.net/visual/da01-06",
+              "label": "University of Bristol · Da01-06"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://hpcbristol.net/visual/pe01-079",
+              "label": "University of Bristol · Pe01-079"
+            },
+            {
+              "url": "https://hpcbristol.net/visual/da01-06",
+              "label": "University of Bristol · Da01-06"
+            }
+          ],
+          "artQuery": "Shanghai Nanking Road shops street panorama 1900"
+        },
+        {
+          "year": 1930,
+          "title": {
+            "ru": "Отель и переулок",
+            "en": "A hotel and a lane"
+          },
+          "summary": {
+            "ru": "У набережной уже принимает гостей отель «Кэтей». В глубине города похожее название вскоре засияет на фасаде нового кинотеатра.",
+            "en": "The Cathay Hotel is already welcoming guests near the Bund. Further inland, the same name will soon light up a cinema façade."
+          },
+          "daily": {
+            "ru": "Портье называет гостю дорогу от набережной. После смены он сам уходит от парадных фасадов в узкий переулок, где за каменными порталами слышны разговоры семей.",
+            "en": "A porter gives a guest directions from the Bund. After his shift he leaves the grand façades behind for a narrow lane where family voices drift through stone gateways."
+          },
+          "place": {
+            "ru": "Набережная Вайтань и отель «Кэтей»",
+            "en": "The Bund and Cathay Hotel"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Отель, который теперь называют Peace Hotel, открылся под именем Cathay 1 августа 1929 года.",
+                "en": "The hotel now known as the Peace Hotel opened as the Cathay on 1 August 1929."
+              },
+              "url": "https://english.shanghai.gov.cn/en-CityTour/20240111/ae1c56c2ab5a4da590686a63cf0c59ea.html",
+              "label": "Shanghai Municipality · Peace Hotel"
+            },
+            {
+              "text": {
+                "ru": "Кинотеатр Cathay в стиле ар-деко строили в 1930–1931 годах. В 1930-м началось и строительство квартала домов шикумэнь Цзяньели.",
+                "en": "The Art Deco Cathay Theatre was built in 1930–1931. Construction of the Jian-Ye Li neighbourhood of shikumen lane houses also began in 1930."
+              },
+              "url": "https://english.shanghai.gov.cn/en-CultureHeritage/20261111/014ad60f659d4ac1be87f096ee13355a.html",
+              "label": "Shanghai Municipality · A century of architecture"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://english.shanghai.gov.cn/en-CityTour/20240111/ae1c56c2ab5a4da590686a63cf0c59ea.html",
+              "label": "Shanghai Municipality · Peace Hotel"
+            },
+            {
+              "url": "https://english.shanghai.gov.cn/en-CultureHeritage/20261111/014ad60f659d4ac1be87f096ee13355a.html",
+              "label": "Shanghai Municipality · A century of architecture"
+            }
+          ],
+          "artQuery": "Shanghai Bund Sassoon House Cathay Hotel 1930"
+        },
+        {
+          "year": 1949,
+          "title": {
+            "ru": "По какому адресу теперь?",
+            "en": "Where do we file this now?"
+          },
+          "summary": {
+            "ru": "В мае у Шанхая меняется власть. За крупным политическим поворотом следуют мелкие вопросы на каждый день: к какому району относится дом и куда нести заявление?",
+            "en": "Power changes hands in Shanghai in May. Behind that political shift lie everyday questions: which district is this house in, and where does a form go now?"
+          },
+          "daily": {
+            "ru": "Житель переписывает заявление о ремонте дома. Перед выходом сверяет адрес у соседей, а к вечеру возвращается с названием нужного учреждения на клочке бумаги.",
+            "en": "A resident rewrites a request for repairs. He checks the address with neighbours and returns at dusk with the name of the right office on a scrap of paper."
+          },
+          "place": {
+            "ru": "Район Хуанпу",
+            "en": "Huangpu district"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "28 мая 1949 года было образовано Народное правительство Шанхая.",
+                "en": "The Shanghai Municipal People’s Government was established on 28 May 1949."
+              },
+              "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=67",
+              "label": "Shanghai Municipal Gazetteer · Administration"
+            },
+            {
+              "text": {
+                "ru": "После смены власти Шанхай делился на 20 городских и 10 пригородных районов. Среди городских был Хуанпу.",
+                "en": "Following the change of government, Shanghai had 20 urban and 10 suburban districts. Huangpu was one of the urban districts."
+              },
+              "url": "https://english.shanghai.gov.cn/en-Overview/20231209/05cfb15755fe4cea80a0d3a1d69512e2.html",
+              "label": "Shanghai Municipality · Historical outline"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=67",
+              "label": "Shanghai Municipal Gazetteer · Administration"
+            },
+            {
+              "url": "https://english.shanghai.gov.cn/en-Overview/20231209/05cfb15755fe4cea80a0d3a1d69512e2.html",
+              "label": "Shanghai Municipality · Historical outline"
+            }
+          ],
+          "artQuery": "Shanghai Huangpu 1949 street everyday life"
+        },
+        {
+          "year": 1980,
+          "title": {
+            "ru": "Когда переправа была дорогой",
+            "en": "When the ferry was the road"
+          },
+          "summary": {
+            "ru": "Для многих горожан путь на работу проходит по воде. Позднее мосты и тоннели изменят маршруты, но в начале десятилетия паром остаётся привычной частью поездки.",
+            "en": "For many, the journey to work crosses water. Bridges and tunnels will redraw commuting patterns, but at the start of the decade a ferry is still an ordinary leg of the trip."
+          },
+          "daily": {
+            "ru": "Рабочая ведёт велосипед к причалу. За время переправы она успевает поговорить со знакомой с соседнего предприятия. На другом берегу обе снова садятся в седло.",
+            "en": "A worker wheels her bicycle to the pier. The crossing gives her time to chat with a friend from a nearby factory. On the far bank both women get back on their bikes."
+          },
+          "place": {
+            "ru": "Переправа между Пуси и Пудуном",
+            "en": "Puxi–Pudong crossing"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "К 1980 году в Шанхае около 1 200 промышленных предприятий участвовали в эксперименте по расширению самостоятельности.",
+                "en": "By 1980 about 1,200 industrial enterprises in Shanghai were taking part in a trial of greater managerial autonomy."
+              },
+              "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=115",
+              "label": "Shanghai Municipal Gazetteer · Industry"
+            },
+            {
+              "text": {
+                "ru": "Пик пассажирских перевозок через Хуанпу пришёлся на 1980-е годы. Паромы перевозили также грузовые машины.",
+                "en": "Huangpu passenger ferries reached their busiest years in the 1980s. Vehicle ferries also carried goods traffic."
+              },
+              "url": "https://www.shanghai.gov.cn/nw4411/20240718/13501d14b6064922bc1f0b88b204f694.html",
+              "label": "Shanghai Municipality · Huangpu ferries"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.shanghai.gov.cn/shanghai/newshanghai/%E4%B8%8A%E6%B5%B7%E9%80%9A%E5%BF%97.pdf#page=115",
+              "label": "Shanghai Municipal Gazetteer · Industry"
+            },
+            {
+              "url": "https://www.shanghai.gov.cn/nw4411/20240718/13501d14b6064922bc1f0b88b204f694.html",
+              "label": "Shanghai Municipality · Huangpu ferries"
+            }
+          ],
+          "artQuery": "Shanghai Huangpu ferry bicycles Pudong 1980s"
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Проспект нового века",
+            "en": "A boulevard for a new century"
+          },
+          "summary": {
+            "ru": "На восточном берегу Хуанпу открылся проспект, по которому можно проследить превращение Пудуна. Телебашня у воды остаётся ориентиром и вдали от реки.",
+            "en": "On the east bank of the Huangpu, a new avenue traces Pudong’s transformation. The television tower by the water remains a landmark well away from the river."
+          },
+          "daily": {
+            "ru": "Утром водитель впервые едет по новому проспекту до парка. Обратный путь оказывается проще: направление подсказывают шары телебашни над крышами.",
+            "en": "A driver tries the new avenue to the park in the morning. The way back is easier: the spheres of the television tower stand out above the roofs."
+          },
+          "place": {
+            "ru": "Проспект Века, Пудун",
+            "en": "Century Avenue, Pudong"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Проспект Века открыли для движения 18 апреля 2000 года. Он связал район телебашни с парком Века.",
+                "en": "Century Avenue opened to traffic on 18 April 2000. It linked the area around the television tower to Century Park."
+              },
+              "url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=20241229184818935",
+              "label": "Shanghai Information Office · Century Avenue"
+            },
+            {
+              "text": {
+                "ru": "Башня «Восточная жемчужина» стоит напротив набережной Вайтань. Её открыли ещё в 1994 году.",
+                "en": "The Oriental Pearl Tower stands across the river from the Bund. It had opened in 1994."
+              },
+              "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240930/57966196af434811aec2d86ba75fc7a6.html",
+              "label": "Shanghai Municipality · Oriental Pearl Tower"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://touch.shio.gov.cn/jsp/jrsh_detail_en.jsp?id=20241229184818935",
+              "label": "Shanghai Information Office · Century Avenue"
+            },
+            {
+              "url": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20240930/57966196af434811aec2d86ba75fc7a6.html",
+              "label": "Shanghai Municipality · Oriental Pearl Tower"
+            }
+          ],
+          "artQuery": "Shanghai Pudong 2000 Century Avenue Oriental Pearl Tower"
+        }
+      ],
+      "region": "asia"
+    },
+    {
+      "slug": "hong-kong",
+      "name": {
+        "ru": "Гонконг",
+        "en": "Hong Kong"
+      },
+      "country": {
+        "ru": "Китай",
+        "en": "China"
+      },
+      "lat": 22.286,
+      "lon": 114.158,
+      "summary": {
+        "ru": "Выбери на карте два берега гавани Виктория. В разные годы путь между ними проходит по палубе парома, под водой и через турникет с бесконтактной картой.",
+        "en": "Choose two shores of Victoria Harbour. In different years the journey involves a ferry deck, a tunnel under the water or a tap of a travel card."
+      },
+      "journeys": [
+        {
+          "year": 1842,
+          "title": {
+            "ru": "Берег у самой дороги",
+            "en": "A road at the water’s edge"
+          },
+          "summary": {
+            "ru": "У северного берега острова Гонконг растёт новое поселение. В Ваньчае вода подходит почти к самой дороге. Знакомая нам линия берега сложится позже.",
+            "en": "A new settlement is growing along the north shore of Hong Kong Island. In Wan Chai the water comes almost up to the road. Today’s shoreline lies in the future."
+          },
+          "daily": {
+            "ru": "Лодочник выгружает корзины и поднимается прямо к дороге. К вечеру вода подступает к знакомым камням, по которым он определяет место для лодки.",
+            "en": "A boatman unloads baskets and walks straight up to the road. By evening the tide reaches the familiar stones he uses to choose a mooring."
+          },
+          "place": {
+            "ru": "Северный берег острова Гонконг",
+            "en": "Northern shore of Hong Kong Island"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "По Нанкинскому договору 1842 года остров Гонконг перешёл под власть Великобритании. Южная часть Коулуна была передана позднее, в 1860 году.",
+                "en": "The Treaty of Nanjing ceded Hong Kong Island to Britain in 1842. The southern part of Kowloon was ceded later, in 1860."
+              },
+              "url": "https://www.amo.gov.hk/filemanager/amo/common/form/20130824_ltsb_preservation_corridor.pdf#page=22",
+              "label": "Hong Kong Antiquities and Monuments Office · Boundary history"
+            },
+            {
+              "text": {
+                "ru": "Около 1841 года берег в Ваньчае проходил вдоль нынешней Куинс-роуд-Ист. Затем территорию расширяли в сторону гавани.",
+                "en": "Around 1841 the Wan Chai shoreline ran along what is now Queen’s Road East. Reclamation later pushed it out into the harbour."
+              },
+              "url": "https://www.epd.gov.hk/eia/files/applications/en/pp_193/eia_1788/progress/action_2338/HTML/Sec%204.htm",
+              "label": "Hong Kong EPD · Victoria Harbour heritage"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.amo.gov.hk/filemanager/amo/common/form/20130824_ltsb_preservation_corridor.pdf#page=22",
+              "label": "Hong Kong Antiquities and Monuments Office · Boundary history"
+            },
+            {
+              "url": "https://www.epd.gov.hk/eia/files/applications/en/pp_193/eia_1788/progress/action_2338/HTML/Sec%204.htm",
+              "label": "Hong Kong EPD · Victoria Harbour heritage"
+            }
+          ],
+          "artQuery": "Victoria Hong Kong harbour 1840s Queen’s Road engraving"
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Звёзды на борту",
+            "en": "Stars on the water"
+          },
+          "summary": {
+            "ru": "От Центрального района до Цимшацзёй лежит короткий морской путь. Когда паром разворачивается у пристани, с берега можно прочесть слово Star в его имени.",
+            "en": "A short sea passage separates Central from Tsim Sha Tsui. As the ferry turns at the pier, the word Star in its name comes into view."
+          },
+          "daily": {
+            "ru": "Посыльный зажимает конверты под локтем и ждёт посадки. На берегу Коулуна он сначала ищет контору, а на обратном пути решает пройтись по набережной.",
+            "en": "A messenger holds envelopes under his arm while waiting to board. On the Kowloon side he finds the office first and saves a waterfront walk for the return."
+          },
+          "place": {
+            "ru": "Переправа Сентрал → Цимшацзёй",
+            "en": "Central–Tsim Sha Tsui crossing"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Компания Star Ferry получила своё название от паромов со словом Star в имени. В мае 1898 года она стала публичной компанией.",
+                "en": "The Star Ferry company took its name from the vessels, each with Star in its name. It became a public company in May 1898."
+              },
+              "url": "https://www.starferry.com.hk/en/theCompany",
+              "label": "Star Ferry · Company history"
+            },
+            {
+              "text": {
+                "ru": "К 1900 году на острове уже ходил фуникулёр Peak Tram. Его открыли в 1888 году, раньше городского электрического трамвая.",
+                "en": "The island already had the Peak Tram funicular by 1900. It opened in 1888, before the street tramway."
+              },
+              "url": "https://www.td.gov.hk/filemanager/sc/content_22/td_011021_50a_r5wa2.pdf#page=58",
+              "label": "Hong Kong Transport Department · Timeline"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.starferry.com.hk/en/theCompany",
+              "label": "Star Ferry · Company history"
+            },
+            {
+              "url": "https://www.td.gov.hk/filemanager/sc/content_22/td_011021_50a_r5wa2.pdf#page=58",
+              "label": "Hong Kong Transport Department · Timeline"
+            }
+          ],
+          "artQuery": "Hong Kong Star Ferry Central Tsim Sha Tsui 1900 harbour"
+        },
+        {
+          "year": 1950,
+          "title": {
+            "ru": "Найти место для дома",
+            "en": "Finding room for a home"
+          },
+          "summary": {
+            "ru": "В город прибывают семьи с материка. От пристани их ведут не столько адреса, сколько имена родственников и знакомых, у которых можно остановиться.",
+            "en": "Families arrive from the mainland. From the pier their guides are often names rather than addresses: relatives and friends who might have space."
+          },
+          "daily": {
+            "ru": "Утром семья переставляет стол к стене, освобождая место для родных. Днём хозяин спрашивает соседей о комнате неподалёку. За ужином решают, кто пойдёт смотреть её завтра.",
+            "en": "A family pushes the table to the wall to make space for relatives. A neighbour mentions a room nearby. Over dinner they decide who will go to see it tomorrow."
+          },
+          "place": {
+            "ru": "Жилые кварталы Коулуна",
+            "en": "Kowloon neighbourhoods"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "По оценке, приведённой в ежегоднике Гонконга, к середине 1950 года здесь жили около 2,2 миллиона человек.",
+                "en": "The Hong Kong Yearbook puts the population at an estimated 2.2 million by mid-1950."
+              },
+              "url": "https://www.yearbook.gov.hk/1997/ch25/e25f.htm",
+              "label": "Hong Kong Yearbook · Post-war years"
+            },
+            {
+              "text": {
+                "ru": "В Шэккипмэй первые дома для переселения появились позже, в 1954 году.",
+                "en": "The first resettlement housing in Shek Kip Mei came later, in 1954."
+              },
+              "url": "https://www.housingauthority.gov.hk/en/common/pdf/about-us/public-housing-heritage/public-housing-development/Timeline%28W3C%29_EN.pdf#page=1",
+              "label": "Housing Authority · Public housing history"
+            },
+            {
+              "text": {
+                "ru": "Местная обсерватория связывает распространение временного жилья с послевоенным ростом населения.",
+                "en": "The local observatory links the spread of temporary shelters to the post-war population boom."
+              },
+              "url": "https://www.weather.gov.hk/en/publica/gen_pub/files/WeatheringTheStorm-2.pdf#page=17",
+              "label": "Hong Kong Observatory · Weathering the Storm"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.yearbook.gov.hk/1997/ch25/e25f.htm",
+              "label": "Hong Kong Yearbook · Post-war years"
+            },
+            {
+              "url": "https://www.housingauthority.gov.hk/en/common/pdf/about-us/public-housing-heritage/public-housing-development/Timeline%28W3C%29_EN.pdf#page=1",
+              "label": "Housing Authority · Public housing history"
+            },
+            {
+              "url": "https://www.weather.gov.hk/en/publica/gen_pub/files/WeatheringTheStorm-2.pdf#page=17",
+              "label": "Hong Kong Observatory · Weathering the Storm"
+            }
+          ],
+          "artQuery": "Kowloon Hong Kong hillside temporary housing 1950s"
+        },
+        {
+          "year": 1970,
+          "title": {
+            "ru": "Под гаванью уже строят дорогу",
+            "en": "A road beneath the harbour"
+          },
+          "summary": {
+            "ru": "На поверхности по-прежнему ходят паромы. Под гаванью строят первый автомобильный тоннель, и старый вопрос «Какой паром успею поймать?» скоро получит новый ответ.",
+            "en": "Ferries still run on the surface. Below the harbour the first road tunnel is taking shape, and commuters will soon have an alternative to catching the next boat."
+          },
+          "daily": {
+            "ru": "По дороге в контору служащий привычно проверяет часы у трапа. За обедом коллеги спорят, будет ли автобус через будущий тоннель быстрее их парома.",
+            "en": "An office worker checks his watch at the gangway. Over lunch his colleagues debate whether a bus through the future tunnel will be any faster than the ferry."
+          },
+          "place": {
+            "ru": "Гавань Виктория",
+            "en": "Victoria Harbour"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Строительство первого тоннеля через гавань началось в 1969 году. В 1970-м проехать по нему было ещё нельзя.",
+                "en": "Work on the first cross-harbour tunnel began in 1969. Motorists could not yet use it in 1970."
+              },
+              "url": "https://www.hyd.gov.hk/en/information_corner/trivia/first_cross_harbour_tunnel/index.html",
+              "label": "Highways Department · First Cross Harbour Tunnel"
+            },
+            {
+              "text": {
+                "ru": "Тоннель и первые регулярные автобусные маршруты через гавань открылись в 1972 году.",
+                "en": "The tunnel and the first franchised cross-harbour bus services opened in 1972."
+              },
+              "url": "https://www.td.gov.hk/filemanager/en/content_22/td_011021_50a_r5wa2_e.pdf#page=27",
+              "label": "Hong Kong Transport Department · Fifty years"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.hyd.gov.hk/en/information_corner/trivia/first_cross_harbour_tunnel/index.html",
+              "label": "Highways Department · First Cross Harbour Tunnel"
+            },
+            {
+              "url": "https://www.td.gov.hk/filemanager/en/content_22/td_011021_50a_r5wa2_e.pdf#page=27",
+              "label": "Hong Kong Transport Department · Fifty years"
+            }
+          ],
+          "artQuery": "Hong Kong Victoria Harbour Star Ferry 1970 Kowloon"
+        },
+        {
+          "year": 1997,
+          "title": {
+            "ru": "От флагов до проездных",
+            "en": "From flags to fare cards"
+          },
+          "summary": {
+            "ru": "В июле над Ваньчаем сменились флаги. В сентябре перемена коснулась ежедневной поездки: на нескольких видах транспорта можно платить одной картой.",
+            "en": "Flags changed above Wan Chai in July. In September another change reached the daily commute: one card could pay for several modes of transport."
+          },
+          "daily": {
+            "ru": "Осенним утром пассажирка по привычке ищет мелочь в кошельке. Потом вспоминает о новой карте. На обратном пути показывает сыну, как приложить её к считывателю.",
+            "en": "One autumn morning a passenger reaches for coins out of habit. Then she remembers her new card. On the way home she shows her son how to tap the reader."
+          },
+          "place": {
+            "ru": "Ваньчай, выставочный центр",
+            "en": "Wan Chai, Convention and Exhibition Centre"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "1 июля Великобритания передала Гонконг Китаю. Он стал специальным административным районом КНР.",
+                "en": "On 1 July Britain handed Hong Kong over to China. It became a Special Administrative Region of the People’s Republic of China."
+              },
+              "url": "https://www.yearbook.gov.hk/1997/ch2/e2a.htm",
+              "label": "Hong Kong Yearbook · 1997"
+            },
+            {
+              "text": {
+                "ru": "В сентябре заработала система Octopus. Пассажирам больше не надо было подбирать точную сумму монетами для каждой поездки.",
+                "en": "The Octopus payment system launched in September. Passengers no longer had to find exact change for each ride."
+              },
+              "url": "https://www.octopus.com.hk/en/corporate/about-octopus/profile/overview/index.html",
+              "label": "Octopus · Company history"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.yearbook.gov.hk/1997/ch2/e2a.htm",
+              "label": "Hong Kong Yearbook · 1997"
+            },
+            {
+              "url": "https://www.octopus.com.hk/en/corporate/about-octopus/profile/overview/index.html",
+              "label": "Octopus · Company history"
+            }
+          ],
+          "artQuery": "Hong Kong 1997 Wan Chai Convention Exhibition Centre waterfront"
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Среда в музее",
+            "en": "Wednesday at the museum"
+          },
+          "summary": {
+            "ru": "В Шатине только что открыли музей культурного наследия. В декабрьской программе рядом оказались кантонская опера, печать с деревянных досок и детские рисунки о новом веке.",
+            "en": "Sha Tin has a new heritage museum. Its December programme brings together Cantonese opera, woodblock printing and schoolchildren’s visions of the new century."
+          },
+          "daily": {
+            "ru": "В среду семья выходит на станции Шатин и идёт до музея пешком. Дети рассматривают доски для печати, а потом спорят, какие предметы из дома попадут сюда через сто лет.",
+            "en": "On Wednesday a family walks from Sha Tin station to the museum. The children examine printing blocks and debate which objects from their home might end up here a century from now."
+          },
+          "place": {
+            "ru": "Музей культурного наследия, Шатин",
+            "en": "Hong Kong Heritage Museum, Sha Tin"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Музей официально открылся 16 декабря 2000 года. В сообщении об открытии указаны двенадцать выставочных залов.",
+                "en": "The museum formally opened on 16 December 2000. The opening announcement describes twelve exhibition galleries."
+              },
+              "url": "https://www.info.gov.hk/gia/general/200012/16/1215240.htm",
+              "label": "Hong Kong Government · Heritage Museum opening"
+            },
+            {
+              "text": {
+                "ru": "В апреле Octopus получила разрешение, позволившее расширить применение транспортной карты в розничной торговле.",
+                "en": "In April Octopus received regulatory approval that allowed the transit card to expand further into retail payments."
+              },
+              "url": "https://www.octopus.com.hk/en/corporate/about-octopus/profile/overview/index.html",
+              "label": "Octopus · Company history"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.info.gov.hk/gia/general/200012/16/1215240.htm",
+              "label": "Hong Kong Government · Heritage Museum opening"
+            },
+            {
+              "url": "https://www.octopus.com.hk/en/corporate/about-octopus/profile/overview/index.html",
+              "label": "Octopus · Company history"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Обычный входной билет в музей в декабре",
+                "en": "Standard museum admission in December"
+              },
+              "amount": {
+                "ru": "10 гонконгских долларов",
+                "en": "HK$10"
+              },
+              "url": "https://www.info.gov.hk/gia/general/200012/16/1215240.htm",
+              "label": "Hong Kong Government · Heritage Museum opening"
+            },
+            {
+              "item": {
+                "ru": "Вход по средам",
+                "en": "Wednesday admission"
+              },
+              "amount": {
+                "ru": "Бесплатно",
+                "en": "Free"
+              },
+              "url": "https://www.info.gov.hk/gia/general/200012/16/1215240.htm",
+              "label": "Hong Kong Government · Heritage Museum opening"
+            }
+          ],
+          "artQuery": "Hong Kong Heritage Museum Sha Tin 2000"
+        }
+      ],
+      "region": "asia"
+    },
+    {
+      "slug": "seoul",
+      "name": {
+        "ru": "Сеул",
+        "en": "Seoul"
+      },
+      "country": {
+        "ru": "Республика Корея",
+        "en": "South Korea"
+      },
+      "lat": 37.5665,
+      "lon": 126.978,
+      "summary": {
+        "ru": "Королевская столица росла между горами. Позже мосты через Ханган и линии метро изменили привычные расстояния, а южный берег оказался в центре международных событий.",
+        "en": "A royal capital grew between mountains. Bridges over the Han and new subway lines redrew everyday distances, bringing international events to the southern bank."
+      },
+      "journeys": [
+        {
+          "year": 1394,
+          "title": {
+            "ru": "Где будет стоять дворец",
+            "en": "Where the palace will stand"
+          },
+          "summary": {
+            "ru": "Столица династии Чосон перемещается в Ханян. Вообразить этот город проще, если мысленно убрать с современной карты даже его самые старые дворцы.",
+            "en": "The Joseon capital is moving to Hanyang. Picture the city by taking even its oldest palaces off the modern map."
+          },
+          "daily": {
+            "ru": "Плотник сверяет длину брёвен у подножия горы. К вечеру в стороне от будущего двора уже сложены первые связки материала для завтрашней работы.",
+            "en": "A carpenter measures timbers at the foot of the mountain. By evening bundles of material for tomorrow’s work lie beside the future courtyard."
+          },
+          "place": {
+            "ru": "Место будущего дворца Кёнбоккун",
+            "en": "Site of the future Gyeongbokgung Palace"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1394 году основатель династии Чосон, правитель Тхэджо, избрал Ханян столицей.",
+                "en": "In 1394 King Taejo, founder of the Joseon dynasty, chose Hanyang as his capital."
+              },
+              "url": "https://english.seoul.go.kr/seoul-views/meaning-of-seoul/1-history/",
+              "label": "Seoul Metropolitan Government · History"
+            },
+            {
+              "text": {
+                "ru": "Кёнбоккун стал главным дворцом династии в 1395 году. Год выбора столицы и год завершения дворца различаются.",
+                "en": "Gyeongbokgung became the dynasty’s main palace in 1395, a year after the choice of capital."
+              },
+              "url": "https://royal.cha.go.kr/ENG/contents/E101010000.do",
+              "label": "Korea Heritage Service · Gyeongbokgung"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://english.seoul.go.kr/seoul-views/meaning-of-seoul/1-history/",
+              "label": "Seoul Metropolitan Government · History"
+            },
+            {
+              "url": "https://royal.cha.go.kr/ENG/contents/E101010000.do",
+              "label": "Korea Heritage Service · Gyeongbokgung"
+            }
+          ],
+          "historicalName": {
+            "ru": "Ханян",
+            "en": "Hanyang"
+          },
+          "artQuery": "Hanyang early Joseon map palace Korea"
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Последний трамвай",
+            "en": "The last tram"
+          },
+          "summary": {
+            "ru": "В столице Корейской империи время теперь можно сверять не только по солнцу. Газета печатает расписание электрических трамваев с оговоркой на случай плохой погоды.",
+            "en": "In the Korean imperial capital, a newspaper prints the running hours of the electric trams, with a proviso for bad weather."
+          },
+          "daily": {
+            "ru": "Приказчик заканчивает подсчёты и смотрит на небо. В газете обещали поздний рейс, но ветер усиливается. Он запирает лавку пораньше и идёт к остановке.",
+            "en": "A clerk finishes his accounts and looks up at the sky. The paper promised a late tram, but the wind is rising. He locks up early and heads to the stop."
+          },
+          "place": {
+            "ru": "Трамвайный путь через столицу",
+            "en": "Tram routes through the capital"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В Хансоне трамваи начали ходить в мае 1899 года. Билет покупали заранее или платили кондуктору.",
+                "en": "Trams began running in Hanseong in May 1899. Riders could buy a ticket beforehand or pay the conductor."
+              },
+              "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1026&seq=00000000000022320&sso=ok",
+              "label": "Seoul Museum of History · Tram ticket and 1900 timetable"
+            },
+            {
+              "text": {
+                "ru": "Объявление от 12 апреля 1900 года указывало, что два маршрута работают до десяти вечера, кроме дней с дождём и ветром.",
+                "en": "A notice dated 12 April 1900 advertised service until ten at night on two routes, except in wet and windy weather."
+              },
+              "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1026&seq=00000000000022320&sso=ok",
+              "label": "Seoul Museum of History · Tram ticket and 1900 timetable"
+            },
+            {
+              "text": {
+                "ru": "В том же году через Ханган проложили стальной железнодорожный мост.",
+                "en": "That year a steel railway bridge crossed the Han River."
+              },
+              "url": "https://english.seoul.go.kr/service/amusement/hangang/overview/",
+              "label": "Seoul Metropolitan Government · Hangang bridges"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://museum.seoul.go.kr/www/board/NR_boardView.do?bbsCd=1026&seq=00000000000022320&sso=ok",
+              "label": "Seoul Museum of History · Tram ticket and 1900 timetable"
+            },
+            {
+              "url": "https://english.seoul.go.kr/service/amusement/hangang/overview/",
+              "label": "Seoul Metropolitan Government · Hangang bridges"
+            }
+          ],
+          "historicalName": {
+            "ru": "Хансон",
+            "en": "Hanseong"
+          },
+          "artQuery": "Hanseong Seoul streetcar 1900 Jongno"
+        },
+        {
+          "year": 1953,
+          "title": {
+            "ru": "Возвращение в столицу",
+            "en": "Returning to the capital"
+          },
+          "summary": {
+            "ru": "После перемирия возвращаются государственные учреждения и семьи. В центре Сеула восстановление начинается с вопроса о границах знакомых улиц и дворов.",
+            "en": "Government offices and families return after the armistice. Rebuilding central Seoul begins with the boundaries of familiar streets and courtyards."
+          },
+          "daily": {
+            "ru": "Семья сверяет старый адрес у Намдэмуна с тем, что уцелело на месте. К вечеру удаётся найти соседа, который знает, куда переехали родственники.",
+            "en": "A family compares an old address near Namdaemun with what remains on the ground. By evening a neighbour has helped them find where their relatives moved."
+          },
+          "place": {
+            "ru": "Район Намдэмун",
+            "en": "Namdaemun district"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "27 июля было подписано соглашение о перемирии. Оно остановило боевые действия, но не было мирным договором.",
+                "en": "The armistice was signed on 27 July. It halted hostilities but was not a peace treaty."
+              },
+              "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+              "label": "US National Archives · Korean Armistice"
+            },
+            {
+              "text": {
+                "ru": "В августе Пусан перестал выполнять роль временной столицы Республики Корея.",
+                "en": "In August Busan ceased to serve as the provisional capital of South Korea."
+              },
+              "url": "https://www.busan.go.kr/news/specnews/view?curPage=1&dataNo=67583&srchPeriod=Total&srchThemeNo=271",
+              "label": "Busan Metropolitan City · Wartime capital"
+            },
+            {
+              "text": {
+                "ru": "В 1953 году Намдэмун и ряд других районов включили в программу переустройства земельных участков.",
+                "en": "In 1953 Namdaemun and several other districts were designated for land readjustment."
+              },
+              "url": "https://archives.seoul.go.kr/content/pdf/road/1.pdf#page=26",
+              "label": "Seoul Metropolitan Archives · Downtown reconstruction"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.archives.gov/milestone-documents/armistice-agreement-restoration-south-korean-state",
+              "label": "US National Archives · Korean Armistice"
+            },
+            {
+              "url": "https://www.busan.go.kr/news/specnews/view?curPage=1&dataNo=67583&srchPeriod=Total&srchThemeNo=271",
+              "label": "Busan Metropolitan City · Wartime capital"
+            },
+            {
+              "url": "https://archives.seoul.go.kr/content/pdf/road/1.pdf#page=26",
+              "label": "Seoul Metropolitan Archives · Downtown reconstruction"
+            }
+          ],
+          "artQuery": "Seoul Namdaemun city reconstruction 1953 Korea"
+        },
+        {
+          "year": 1970,
+          "title": {
+            "ru": "Путь через Ханган",
+            "en": "A route across the Han"
+          },
+          "summary": {
+            "ru": "Остров Ёыйдо становится ближе к северному берегу. А далеко за пределами города завершается дорога, связавшая столицу с портом на другом конце страны.",
+            "en": "Yeouido Island draws closer to the north bank. Beyond the city an expressway is completed, linking the capital to a port at the other end of the country."
+          },
+          "daily": {
+            "ru": "Утром водитель пробует новую дорогу через реку. На карте рядом с ним лежит список адресов. Вечером он переписывает их в другом порядке, чтобы не делать крюк.",
+            "en": "A driver tries the new river crossing. A delivery list lies next to his map. That evening he puts the addresses in a different order to save a detour."
+          },
+          "place": {
+            "ru": "Остров Ёыйдо",
+            "en": "Yeouido Island"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1970 году завершили мост, известный сегодня как Мапхо. Он связал Ёыйдо с северной частью Сеула.",
+                "en": "The bridge known today as Mapo was completed in 1970, linking Yeouido with northern Seoul."
+              },
+              "url": "https://english.seoul.go.kr/service/amusement/hangang/islands/",
+              "label": "Seoul Metropolitan Government · Yeouido"
+            },
+            {
+              "text": {
+                "ru": "7 июля открылось движение по всей скоростной дороге Кёнбу между Сеулом и Пусаном.",
+                "en": "The full Gyeongbu Expressway between Seoul and Busan opened to traffic on 7 July."
+              },
+              "url": "https://theme.archives.go.kr/next/gyeongbu/roadCommemoration11.do",
+              "label": "National Archives of Korea · Gyeongbu Expressway"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://english.seoul.go.kr/service/amusement/hangang/islands/",
+              "label": "Seoul Metropolitan Government · Yeouido"
+            },
+            {
+              "url": "https://theme.archives.go.kr/next/gyeongbu/roadCommemoration11.do",
+              "label": "National Archives of Korea · Gyeongbu Expressway"
+            }
+          ],
+          "artQuery": "Seoul Mapo bridge Yeouido 1970"
+        },
+        {
+          "year": 1988,
+          "title": {
+            "ru": "Кому останется олимпийский город?",
+            "en": "Who inherits the Olympic city?"
+          },
+          "summary": {
+            "ru": "На юге Сеула схема Игр похожа на план нового города. Рядом со стадионом выросли жилые корпуса и дороги. Гости разъедутся в октябре. Кто будет здесь жить потом?",
+            "en": "In southern Seoul the map of the Games resembles a plan for a new city. Housing and roads have grown around the stadium. The visitors will leave in October. Who will live here next?"
+          },
+          "daily": {
+            "ru": "Утром волонтёр объясняет гостям, как пройти к парку. После смены он встречает сестру у стадиона. По дороге домой они рассматривают окна Олимпийской деревни и спорят, откуда лучше видно реку.",
+            "en": "A volunteer gives visitors directions to the park. After his shift he meets his sister by the stadium. On the way home they look up at the windows of the Olympic Village and debate which ones have the best view of the river."
+          },
+          "place": {
+            "ru": "Чамсиль и Олимпийский парк",
+            "en": "Jamsil and Olympic Park"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В районе Чамсиль сосредоточили Олимпийскую деревню, парк и международный пресс-центр. Новая магистраль связала район с аэропортом Кимпхо.",
+                "en": "Jamsil brought together the Olympic Village, park and international press centre. A new expressway connected the district to Gimpo Airport."
+              },
+              "url": "https://www.olympics.com/ioc/news/urban-improvement-for-the-jamsil-area",
+              "label": "IOC · Changes to Jamsil"
+            },
+            {
+              "text": {
+                "ru": "После Игр горожанам продали свыше 5 500 квартир в Олимпийской деревне. При этом многие малоимущие арендаторы, выселенные при перестройке районов, не могли рассчитывать на это жильё.",
+                "en": "After the Games, over 5,500 Olympic Village apartments were sold to residents. The new housing did not cater for many low-income tenants displaced by redevelopment."
+              },
+              "url": "https://www.olympics.com/ioc/news/urban-improvement-for-the-jamsil-area",
+              "label": "IOC · Changes to Jamsil"
+            },
+            {
+              "text": {
+                "ru": "Впервые за 24 года Паралимпийские игры состоялись на той же площадке, что и Олимпийские.",
+                "en": "For the first time in 24 years, the Paralympics shared the Olympic venue."
+              },
+              "url": "https://www.paralympic.org/seoul-1988",
+              "label": "IPC · Seoul 1988"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.olympics.com/ioc/news/urban-improvement-for-the-jamsil-area",
+              "label": "IOC · Changes to Jamsil"
+            },
+            {
+              "url": "https://www.paralympic.org/seoul-1988",
+              "label": "IPC · Seoul 1988"
+            },
+            {
+              "url": "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Documents/Document-Set-Teachers-The-Main-Olympic-Topics/The-Modern-Olympic-Games.pdf#page=22",
+              "label": "IOC · The Modern Olympic Games"
+            },
+            {
+              "url": "https://archives.seoul.go.kr/authority/TOPIC-00266",
+              "label": "Seoul Metropolitan Archives · Olympic Games"
+            }
+          ],
+          "events": [
+            {
+              "scope": "world",
+              "text": {
+                "ru": "В Канаде проходят зимние Олимпийские игры в Калгари.",
+                "en": "Calgary, Canada, hosts the Winter Olympics."
+              },
+              "url": "https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/Documents/Document-Set-Teachers-The-Main-Olympic-Topics/The-Modern-Olympic-Games.pdf#page=22",
+              "label": "IOC · The Modern Olympic Games"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "17 сентября – 2 октября: летние Олимпийские игры в Сеуле.",
+                "en": "17 September to 2 October: the Summer Olympics in Seoul."
+              },
+              "url": "https://archives.seoul.go.kr/authority/TOPIC-00266",
+              "label": "Seoul Metropolitan Archives · Olympic Games"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "15–24 октября: сеульские Паралимпийские игры.",
+                "en": "15–24 October: the Seoul Paralympics."
+              },
+              "url": "https://www.paralympic.org/seoul-1988",
+              "label": "IPC · Seoul 1988"
+            }
+          ],
+          "artQuery": "Seoul 1988 Olympic stadium Jamsil Olympic park"
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Ещё одна линия на схеме",
+            "en": "Another line on the map"
+          },
+          "summary": {
+            "ru": "В августе на схеме метро появляется шестая линия. Осенью разговоры уже идут о другой связи: в Сеул съезжаются делегации из Азии и Европы.",
+            "en": "In August a sixth line joins the subway map. Autumn brings connections of another kind as Asian and European delegations arrive in Seoul."
+          },
+          "daily": {
+            "ru": "Перед первой поездкой студентка рисует пересадку на полях тетради. Вечером на старой схеме дома она проводит карандашом новый участок линии.",
+            "en": "Before her first trip a student sketches the transfer in the margin of a notebook. At home that evening she pencils the new stretch onto an old map."
+          },
+          "place": {
+            "ru": "Сеульское метро",
+            "en": "Seoul subway"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Первый участок шестой линии метро открылся 7 августа 2000 года.",
+                "en": "The first section of subway Line 6 opened on 7 August 2000."
+              },
+              "url": "https://english.seoul.go.kr/wp-content/themes/seoul-e/assets/city/GPCI/SUB/65.pdf#page=1",
+              "label": "Seoul Metropolitan Government · Subway openings"
+            },
+            {
+              "text": {
+                "ru": "20 и 21 октября в Сеуле прошёл третий саммит «Азия – Европа».",
+                "en": "Seoul hosted the third Asia–Europe Meeting summit on 20 and 21 October."
+              },
+              "url": "https://aseminfoboard.org/asem_events/3rd-asem-summit-asem3/",
+              "label": "ASEM · Seoul summit"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://english.seoul.go.kr/wp-content/themes/seoul-e/assets/city/GPCI/SUB/65.pdf#page=1",
+              "label": "Seoul Metropolitan Government · Subway openings"
+            },
+            {
+              "url": "https://aseminfoboard.org/asem_events/3rd-asem-summit-asem3/",
+              "label": "ASEM · Seoul summit"
+            }
+          ],
+          "artQuery": "Seoul subway line 6 2000 South Korea"
+        }
+      ],
+      "region": "asia"
+    },
+    {
+      "slug": "singapore",
+      "name": {
+        "ru": "Сингапур",
+        "en": "Singapore"
+      },
+      "country": {
+        "ru": "Сингапур",
+        "en": "Singapore"
+      },
+      "lat": 1.2903,
+      "lon": 103.8519,
+      "summary": {
+        "ru": "Начни у устья реки Сингапур. Отсюда недалеко до площади Паданг, где менялась власть. А за пределами старого центра целые поколения узнают свой город по мозаичному дракону во дворе.",
+        "en": "Start at the mouth of the Singapore River, close to the Padang where governments changed. Beyond the old centre, generations recognise their city in a mosaic dragon in a playground."
+      },
+      "journeys": [
+        {
+          "year": 1819,
+          "title": {
+            "ru": "Гавань до новой карты",
+            "en": "A harbour before the new chart"
+          },
+          "summary": {
+            "ru": "В устье реки уже живут люди, когда к берегу подходят представители Ост-Индской компании. На открытом месте у воды они ставят палатки.",
+            "en": "People already live at the river mouth when representatives of the East India Company come ashore. They pitch tents on open ground near the water."
+          },
+          "daily": {
+            "ru": "Рыбак на рассвете проверяет лодку. По возвращении он замечает на берегу палатки и новые грузы. Вечером на воде слышны голоса людей, которым ещё предстоит выучить местные названия.",
+            "en": "At dawn a fisherman checks his boat. On his return there are tents and new supplies on the bank. By evening voices carry over the water as newcomers learn the local place names."
+          },
+          "place": {
+            "ru": "Устье реки Сингапур и Паданг",
+            "en": "Singapore River mouth and the Padang"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "28 января Стэмфорд Раффлз и Уильям Фаркуар встретились здесь с местным правителем, теменггунгом Абдулом Рахманом.",
+                "en": "On 28 January Stamford Raffles and William Farquhar met the local chief, Temenggong Abdul Rahman, here."
+              },
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-18-issue-1-apr-to-jun-2022-history-padang/",
+              "label": "National Library Board · The Padang"
+            },
+            {
+              "text": {
+                "ru": "Договор 6 февраля позволил основать британскую торговую факторию. История поселений на острове началась намного раньше.",
+                "en": "A treaty on 6 February allowed the establishment of a British trading post. Settlement on the island long predated it."
+              },
+              "url": "https://www.roots.gov.sg/~/media/Roots/Files/singapore-river-walk/nhb_sgrw-booklet-%282017%29.pdf#page=4",
+              "label": "National Heritage Board · Singapore River Walk"
+            },
+            {
+              "text": {
+                "ru": "В Национальном архиве хранится план гавани по результатам промеров 1819 года.",
+                "en": "The National Archives documents a chart of the harbour surveyed in 1819."
+              },
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/1819-survey-plan/",
+              "label": "National Archives · Harbour survey of 1819"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-18-issue-1-apr-to-jun-2022-history-padang/",
+              "label": "National Library Board · The Padang"
+            },
+            {
+              "url": "https://www.roots.gov.sg/~/media/Roots/Files/singapore-river-walk/nhb_sgrw-booklet-%282017%29.pdf#page=4",
+              "label": "National Heritage Board · Singapore River Walk"
+            },
+            {
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/1819-survey-plan/",
+              "label": "National Archives · Harbour survey of 1819"
+            },
+            {
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-4-jan-mar-2019-looking-back-at-700-years-singapore/",
+              "label": "National Library Board · 700 years of Singapore"
+            }
+          ],
+          "artQuery": "Singapore harbour survey 1819 Daniel Ross map"
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Разойтись под мостом",
+            "en": "Passing under the bridge"
+          },
+          "summary": {
+            "ru": "Сверху по мосту движутся люди и повозки, снизу по реке идут лодки. Когда прибывает вода, обеим дорогам становится тесно.",
+            "en": "People and carriages move across the bridge while boats pass below. As the tide rises, the two routes begin to crowd each other."
+          },
+          "daily": {
+            "ru": "Утром возчик ждёт своей очереди перед мостом. С края дороги он видит лодочника, который тоже остановился: под пролётом осталось мало места.",
+            "en": "A carter waits his turn at the bridge. Looking down, he sees a boatman waiting too: there is little clearance left beneath the span."
+          },
+          "place": {
+            "ru": "Мост Кавена",
+            "en": "Cavenagh Bridge"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Мост Кавена был построен в 1869 году. В 1900-м он ещё принимал колёсный транспорт, пешеходным его сделали позднее.",
+                "en": "Cavenagh Bridge was completed in 1869. It still carried vehicles in 1900 and became a footbridge only later."
+              },
+              "url": "https://www.nhb.gov.sg/~/media/nhb/files/media/releases/new%20releases/revitalised%20singapore%20river%20walk%20focuses%20on%20its%20history.pdf#page=6",
+              "label": "National Heritage Board · Cavenagh Bridge"
+            },
+            {
+              "text": {
+                "ru": "Высокий прилив мешал проходу судов, а движение по мосту росло. В 1901 году появилась инициатива построить ещё одну переправу.",
+                "en": "High tides restricted clearance for boats while traffic on the bridge grew. A new crossing was proposed in 1901."
+              },
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-4-jan-mar-2019-bridging-history-passage-across-water/",
+              "label": "National Library Board · Bridges over the river"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.nhb.gov.sg/~/media/nhb/files/media/releases/new%20releases/revitalised%20singapore%20river%20walk%20focuses%20on%20its%20history.pdf#page=6",
+              "label": "National Heritage Board · Cavenagh Bridge"
+            },
+            {
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-4-jan-mar-2019-bridging-history-passage-across-water/",
+              "label": "National Library Board · Bridges over the river"
+            }
+          ],
+          "artQuery": "Cavenagh Bridge Singapore River 1900 boats"
+        },
+        {
+          "year": 1945,
+          "title": {
+            "ru": "Имя на газетной полосе",
+            "en": "A name on the masthead"
+          },
+          "summary": {
+            "ru": "На старых газетах ещё стоит название оккупационных лет. В сентябре Сингапур возвращает своё имя. Для семей куда насущнее другой вопрос: хватит ли еды до завтра?",
+            "en": "Old newspapers still carry the occupation-era name. In September Singapore regains its name. For families another question is more immediate: is there enough food until tomorrow?"
+          },
+          "daily": {
+            "ru": "Мать перебирает запасы перед походом на рынок. Дома она делит покупки на несколько дней. Под свёртком осталась пожелтевшая газетная полоса со старым названием города.",
+            "en": "A mother checks the cupboard before going to market. Back home she divides her purchases over several days. Beneath a parcel lies a yellowing newspaper bearing the city’s former name."
+          },
+          "place": {
+            "ru": "Муниципальное здание у Паданга",
+            "en": "Municipal Building beside the Padang"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "При японской оккупации город называли Сёнан-то. Газета Syonan Shimbun выходила до сентября 1945 года.",
+                "en": "The Japanese occupation authorities called the city Syonan-to. The Syonan Shimbun newspaper appeared until September 1945."
+              },
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-11-issue-4-jan-mar-2016-syonan-shimbun/",
+              "label": "National Library Board · Wartime press"
+            },
+            {
+              "text": {
+                "ru": "12 сентября в Муниципальном здании прошла официальная церемония капитуляции Японии в регионе.",
+                "en": "On 12 September the Municipal Building hosted the formal ceremony of Japanese surrender in the region."
+              },
+              "url": "https://www.nhb.gov.sg/~/media/nhb/files/media/releases/new%20releases/media-release-commemoration-of-the-70th-anniversary-of-the-end-of-ww2.pdf#page=1",
+              "label": "National Heritage Board · 1945"
+            },
+            {
+              "text": {
+                "ru": "Архивные документы описывают нехватку основных продуктов и резкую инфляцию в конце оккупации.",
+                "en": "Archival records describe shortages of staple foods and severe inflation towards the end of the occupation."
+              },
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/personal-records/",
+              "label": "National Archives · Personal records of occupation"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-11-issue-4-jan-mar-2016-syonan-shimbun/",
+              "label": "National Library Board · Wartime press"
+            },
+            {
+              "url": "https://www.nhb.gov.sg/~/media/nhb/files/media/releases/new%20releases/media-release-commemoration-of-the-70th-anniversary-of-the-end-of-ww2.pdf#page=1",
+              "label": "National Heritage Board · 1945"
+            },
+            {
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/personal-records/",
+              "label": "National Archives · Personal records of occupation"
+            }
+          ],
+          "historicalName": {
+            "ru": "Сёнан-то → Сингапур",
+            "en": "Syonan-to → Singapore"
+          },
+          "artQuery": "Singapore Municipal Building Padang 1945 surrender crowds"
+        },
+        {
+          "year": 1965,
+          "title": {
+            "ru": "Страна в радиоэфире",
+            "en": "A country on the radio"
+          },
+          "summary": {
+            "ru": "Утром 9 августа к приёмникам прислушиваются внимательнее обычного. По радио зачитывают прокламацию: Сингапур выходит из состава Малайзии и становится независимым государством.",
+            "en": "On the morning of 9 August people listen more closely than usual to their radios. The proclamation goes out over the air: Singapore is leaving Malaysia and becoming an independent state."
+          },
+          "daily": {
+            "ru": "Владелец лавки поворачивает регулятор громкости. Покупательница остаётся у прилавка дослушать объявление. В полдень соседи возвращаются за новостями, а вечером дома старшая дочь аккуратно записывает дату в школьную тетрадь.",
+            "en": "A shopkeeper turns up the volume. A customer stays at the counter to hear the announcement through. Neighbours return for news at noon. That evening his eldest daughter carefully writes the date in a school notebook."
+          },
+          "place": {
+            "ru": "Студия Radio Singapura",
+            "en": "Radio Singapura studio"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Текст прокламации подготовил министр юстиции Эдмунд Баркер. В архиве представлена подписанная Ли Куан Ю двухстраничная копия.",
+                "en": "Law Minister E. W. Barker drafted the proclamation. The archive displays a two-page version signed by Lee Kuan Yew."
+              },
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/proclamationofsingapore/",
+              "label": "National Archives · Proclamation of Singapore"
+            },
+            {
+              "text": {
+                "ru": "Из оригинальных радиозаписей объявления архиву удалось найти версию на малайском языке.",
+                "en": "Of the original radio announcements, the archives report finding the recording in Malay."
+              },
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/proclamationofsingapore/",
+              "label": "National Archives · Proclamation of Singapore"
+            },
+            {
+              "text": {
+                "ru": "В августе у независимого государства появилось собственное министерство иностранных дел.",
+                "en": "The independent state established its Ministry of Foreign Affairs in August."
+              },
+              "url": "https://www.mfa.gov.sg/about-mfa/histories-and-milestones/",
+              "label": "Ministry of Foreign Affairs · Milestones"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/proclamationofsingapore/",
+              "label": "National Archives · Proclamation of Singapore"
+            },
+            {
+              "url": "https://www.mfa.gov.sg/about-mfa/histories-and-milestones/",
+              "label": "Ministry of Foreign Affairs · Milestones"
+            },
+            {
+              "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=1",
+              "label": "National Archives · Press conference transcript"
+            },
+            {
+              "url": "https://www.sg101.gov.sg/resources/archives/onthisday-singapore-joins-the-united-nations/",
+              "label": "SG101 · Singapore at the UN"
+            },
+            {
+              "url": "https://www.un.org/en/about-us/member-states/singapore",
+              "label": "United Nations · Singapore"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "9 августа, 10:00. Radio Singapura передаёт прокламацию независимости.",
+                "en": "9 August, 10 am. Radio Singapura broadcasts the proclamation of independence."
+              },
+              "url": "https://corporate.nas.gov.sg/discover-archives/media/proclamationofsingapore/",
+              "label": "National Archives · Proclamation of Singapore"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "9 августа, полдень. В Broadcasting House проходит пресс-конференция Ли Куан Ю.",
+                "en": "9 August, noon. Lee Kuan Yew holds a press conference at Broadcasting House."
+              },
+              "url": "https://www.nas.gov.sg/archivesonline/data/pdfdoc/lky19650809b.pdf#page=1",
+              "label": "National Archives · Press conference transcript"
+            },
+            {
+              "scope": "world",
+              "text": {
+                "ru": "21 сентября. Сингапур принимают в ООН. У здания организации впервые поднимают его флаг как флаг государства-члена.",
+                "en": "21 September. Singapore joins the United Nations. Its flag is raised outside UN headquarters for the first time as a member state."
+              },
+              "url": "https://www.sg101.gov.sg/resources/archives/onthisday-singapore-joins-the-united-nations/",
+              "label": "SG101 · Singapore at the UN"
+            }
+          ],
+          "artQuery": "Singapore 1965 independence Radio Singapura Broadcasting House"
+        },
+        {
+          "year": 1980,
+          "title": {
+            "ru": "Дракон во дворе",
+            "en": "A dragon in the courtyard"
+          },
+          "summary": {
+            "ru": "Среди многоэтажных домов Тоа-Пайо есть место встречи, которое легко описать даже ребёнку: у головы дракона. Его спина служит лестницей, а бока сверкают мозаикой.",
+            "en": "Among the apartment blocks of Toa Payoh, even a child can describe the meeting point: by the dragon’s head. Its back is a climbing frame and its sides gleam with mosaic."
+          },
+          "daily": {
+            "ru": "Вместе с квитанцией отец приносит домой журнал Our Home. Дети узнают на обложке свою площадку. После обеда они бегут вниз сверить рисунок мозаики с фотографией.",
+            "en": "A father brings home a copy of Our Home with his receipt. The children recognise their playground on the cover. After lunch they run downstairs to compare the mosaic with the photograph."
+          },
+          "place": {
+            "ru": "Тоа-Пайо, Лоронг 6",
+            "en": "Lorong 6, Toa Payoh"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "К 1980 году 67% постоянного населения Сингапура жили в квартирах государственного Управления жилищного строительства HDB.",
+                "en": "By 1980, 67% of Singapore’s resident population lived in flats built by the Housing and Development Board."
+              },
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-2-jul-sep-2018-our-home-sweet-home/",
+              "label": "National Library Board · Our Home Sweet Home"
+            },
+            {
+              "text": {
+                "ru": "В апреле 1980 года площадка с драконом в Тоа-Пайо попала на обложку журнала для жителей Our Home.",
+                "en": "In April 1980 the Toa Payoh dragon playground appeared on the cover of the residents’ magazine Our Home."
+              },
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-2-jul-sep-2018-our-home-sweet-home/",
+              "label": "National Library Board · Our Home Sweet Home"
+            },
+            {
+              "text": {
+                "ru": "Бетонного дракона по проекту дизайнера HDB Кхор Эн Ги построили в 1979 году.",
+                "en": "The concrete dragon, designed by Khor Ean Ghee of the Housing and Development Board, was built in 1979."
+              },
+              "url": "https://www.nhb.gov.sg/~/media/nhb/files/places/trails/toa%20payoh%20trail%20booklet%20full%20set-low%20res.pdf#page=63",
+              "label": "National Heritage Board · Toa Payoh"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://biblioasia.nlb.gov.sg/all-sections/vol-14-issue-2-jul-sep-2018-our-home-sweet-home/",
+              "label": "National Library Board · Our Home Sweet Home"
+            },
+            {
+              "url": "https://www.nhb.gov.sg/~/media/nhb/files/places/trails/toa%20payoh%20trail%20booklet%20full%20set-low%20res.pdf#page=63",
+              "label": "National Heritage Board · Toa Payoh"
+            }
+          ],
+          "artQuery": "Toa Payoh Dragon Playground Singapore 1980 Our Home"
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Библиотека по соседству",
+            "en": "A library next door"
+          },
+          "summary": {
+            "ru": "В районе Марин-Парейд под одной крышей встречаются читатели, зрители и соседи за чашкой кофе. За книгой теперь можно зайти по пути на спектакль.",
+            "en": "In Marine Parade, readers, theatregoers and neighbours over coffee meet under one roof. A trip to borrow a book can now be a stop on the way to a show."
+          },
+          "daily": {
+            "ru": "Школьник возвращает книги на стойке и ищет место у окна. Пока мать пьёт кофе, он изучает театральную афишу и переписывает дату спектакля на закладку.",
+            "en": "A pupil returns his books at the counter and finds a window seat. While his mother has coffee, he studies a theatre poster and copies the date onto a bookmark."
+          },
+          "place": {
+            "ru": "Общественный центр Марин-Парейд",
+            "en": "Marine Parade Community Complex"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "После переезда в общественный комплекс районную библиотеку официально открыли 28 мая 2000 года.",
+                "en": "After its move to the community complex, the neighbourhood library officially opened there on 28 May 2000."
+              },
+              "url": "https://www.nlb.gov.sg/main/main/-/media/NLBMedia/Documents/Visit-Us/Libraries/MPPL/Marine-Parade-Public-Library-Fact-Sheet.pdf#page=2",
+              "label": "National Library Board · Marine Parade"
+            },
+            {
+              "text": {
+                "ru": "При обновлении центра в нём разместили библиотеку, кафе и помещения для профессионального театра.",
+                "en": "The upgraded centre brought the library, cafés and professional theatre facilities together."
+              },
+              "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss_a_city_of_culture.pdf#page=45",
+              "label": "Centre for Liveable Cities · A City of Culture"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.nlb.gov.sg/main/main/-/media/NLBMedia/Documents/Visit-Us/Libraries/MPPL/Marine-Parade-Public-Library-Fact-Sheet.pdf#page=2",
+              "label": "National Library Board · Marine Parade"
+            },
+            {
+              "url": "https://www.clc.gov.sg/docs/default-source/urban-systems-studies/uss_a_city_of_culture.pdf#page=45",
+              "label": "Centre for Liveable Cities · A City of Culture"
+            }
+          ],
+          "artQuery": "Marine Parade Community Building Singapore mural library 2000"
+        }
+      ],
+      "region": "asia"
+    }
+  ]
+}

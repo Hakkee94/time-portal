@@ -1,0 +1,2827 @@
+{
+  "cities": [
+    {
+      "slug": "moscow",
+      "name": {
+        "ru": "Москва",
+        "en": "Moscow"
+      },
+      "country": {
+        "ru": "Россия",
+        "en": "Russia"
+      },
+      "lat": 55.7558,
+      "lon": 37.6173,
+      "summary": {
+        "ru": "Город меняет масштаб: за освещённой стеной Кремля вырастает вокзал, по набережной едут участники фестиваля, а под Варшавским шоссе удлиняется линия метро.",
+        "en": "Watch the city expand from the illuminated walls of the Kremlin to a new railway terminus, a riverside festival procession and the metro under Varshavskoye Highway."
+      },
+      "journeys": [
+        {
+          "year": 1812,
+          "title": {
+            "ru": "Библиотека, которой не стало",
+            "en": "The lost library"
+          },
+          "summary": {
+            "ru": "Большинство жителей уехали до вступления армии Наполеона. После пожара Москва потеряла не только жилые кварталы: исчезли собрания, по которым можно было прочесть её прошлое.",
+            "en": "Most residents left before Napoleon’s army entered Moscow. The fire consumed more than homes. Whole collections that could have told the city’s story disappeared."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Пожар уничтожил здание университета, его библиотеку и архивы.",
+                "en": "The fire destroyed the university building, its library and its archives."
+              },
+              "url": "https://www.culture.ru/materials/146770/pozhar-1812-goda-moskva-do-i-posle",
+              "label": "Культура.РФ · Пожар 1812 года"
+            },
+            {
+              "text": {
+                "ru": "В собрании Алексея Мусина-Пушкина погибла единственная известная рукопись «Слова о полку Игореве».",
+                "en": "The only known manuscript of The Tale of Igor’s Campaign was lost in Alexei Musin-Pushkin’s collection."
+              },
+              "url": "https://rusmuseumvrm.ru/data/collections/engraving/rugendas_i.-l._pozhar_moskvi_15_sentyabrya_1812._1813._gr-32009/?lang=ru",
+              "label": "Государственный Русский музей · И.-Л. Ругендас"
+            },
+            {
+              "text": {
+                "ru": "Историки предлагали несколько объяснений пожара. Единственной доказанной причины нет.",
+                "en": "Historians have proposed several explanations for the fire. No single cause has been established."
+              },
+              "url": "https://rusmuseumvrm.ru/data/collections/engraving/rugendas_i.-l._pozhar_moskvi_15_sentyabrya_1812._1813._gr-32009/?lang=ru",
+              "label": "Государственный Русский музей · И.-Л. Ругендас"
+            }
+          ],
+          "daily": {
+            "ru": "Вернувшимся москвичам приходилось отстраивать дома. На Тверской уцелели лишь считаные здания.",
+            "en": "Residents came back to rebuild their homes. On Tverskaya Street, very few buildings had survived."
+          },
+          "place": {
+            "ru": "Московский университет и Тверская улица",
+            "en": "Moscow University and Tverskaya Street"
+          },
+          "sources": [
+            {
+              "url": "https://www.culture.ru/materials/146770/pozhar-1812-goda-moskva-do-i-posle",
+              "label": "Культура.РФ · Пожар 1812 года"
+            },
+            {
+              "url": "https://rusmuseumvrm.ru/data/collections/engraving/rugendas_i.-l._pozhar_moskvi_15_sentyabrya_1812._1813._gr-32009/?lang=ru",
+              "label": "Государственный Русский музей · И.-Л. Ругендас"
+            }
+          ]
+        },
+        {
+          "year": 1896,
+          "title": {
+            "ru": "Кремль в огнях",
+            "en": "A Kremlin drawn in light"
+          },
+          "summary": {
+            "ru": "В Успенском соборе Николая II коронуют на старинном троне. Снаружи для того же торжества художники заново рисуют силуэт Кремля, теперь светом.",
+            "en": "Inside the Dormition Cathedral, Nicholas II is crowned on an ancestral throne. Outside, artists redraw the Kremlin skyline for the occasion, this time in light."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Во время церемонии Николай II сидел на троне Михаила Фёдоровича, первого царя из династии Романовых.",
+                "en": "Nicholas II sat on the throne of Michael, the first Romanov tsar."
+              },
+              "url": "https://kreml.ru/ru/science/materials-and-research/vypusk-xxiv",
+              "label": "Музеи Московского Кремля · Исследования, XXIV"
+            },
+            {
+              "text": {
+                "ru": "Среди авторов рисунков для иллюминации были Николай Каразин и Александр Бенуа.",
+                "en": "Nikolai Karazin and Alexandre Benois were among the artists who designed the illumination."
+              },
+              "url": "https://www.mosenergo-museum.ru/Museum/News/23542/?ELEMENT_ID=23542&PAGEN_2=178",
+              "label": "Музей Мосэнерго · Коронация 1896 года"
+            },
+            {
+              "text": {
+                "ru": "На фотографии, датированной маем 1896 года, линии огней выделяют стены и башни на фоне ночного неба.",
+                "en": "In a photograph dated May 1896, strings of lights outline the walls and towers against the night sky."
+              },
+              "url": "https://commons.wikimedia.org/wiki/File%3AKremlin_illuminated_for_1896_coronation.jpg",
+              "label": "Wikimedia Commons · Kremlin illuminated for 1896 coronation"
+            }
+          ],
+          "daily": {
+            "ru": "Вечером контуры кремлёвских башен можно разглядеть издалека. Для этого зрелища не нужно приглашение в собор.",
+            "en": "After dark, the outlines of the Kremlin towers are visible from afar. No invitation to the cathedral is needed to see the lights."
+          },
+          "place": {
+            "ru": "Успенский собор и вид через Москву-реку",
+            "en": "Dormition Cathedral and the view across the Moskva River"
+          },
+          "sources": [
+            {
+              "url": "https://kreml.ru/ru/science/materials-and-research/vypusk-xxiv",
+              "label": "Музеи Московского Кремля · Исследования, XXIV"
+            },
+            {
+              "url": "https://www.mosenergo-museum.ru/Museum/News/23542/?ELEMENT_ID=23542&PAGEN_2=178",
+              "label": "Музей Мосэнерго · Коронация 1896 года"
+            },
+            {
+              "url": "https://commons.wikimedia.org/wiki/File%3AKremlin_illuminated_for_1896_coronation.jpg",
+              "label": "Wikimedia Commons · Kremlin illuminated for 1896 coronation"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "В Москве прошла последняя коронация в истории Российской империи.",
+                "en": "Moscow hosted the last coronation in the Russian Empire."
+              },
+              "url": "https://kreml.ru/ru/science/materials-and-research/vypusk-xxiv",
+              "label": "Музеи Московского Кремля · Исследования, XXIV"
+            }
+          ],
+          "artQuery": "Kremlin illuminated for 1896 coronation"
+        },
+        {
+          "year": 1913,
+          "title": {
+            "ru": "Вокзал ещё на чертеже",
+            "en": "A station on the drawing board"
+          },
+          "summary": {
+            "ru": "На Каланчёвской площади начинается новая глава железнодорожной Москвы. Знакомый силуэт Казанского вокзала пока проще увидеть на бумаге, чем с перрона.",
+            "en": "A new chapter in Moscow’s railway history begins on Kalanchevskaya Square. The familiar silhouette of Kazansky Station is easier to see on paper than from the platform."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Министерство путей сообщения утвердило проект Алексея Щусева в 1913 году.",
+                "en": "The Ministry of Railways approved Alexey Shchusev’s design in 1913."
+              },
+              "url": "https://transport.mos.ru/mostrans/all_news/4088",
+              "label": "Московский транспорт · История площади трёх вокзалов"
+            },
+            {
+              "text": {
+                "ru": "Заказчики хотели соединить русскую архитектурную традицию с восточными мотивами.",
+                "en": "The railway company wanted to combine Russian architectural traditions with Eastern motifs."
+              },
+              "url": "https://www.bakhrushinmuseum.ru/2023/04/27/russkij-stil-s-vostochnym-ottenkom-v-bahrushinskom-pokazhut-neizvestnyj-kazanskij-vokzal/",
+              "label": "Бахрушинский музей · Казанский вокзал"
+            },
+            {
+              "text": {
+                "ru": "Для оформления арочного входа Щусев изучал старинные московские ворота.",
+                "en": "Shchusev studied old Moscow gateways when designing the arched entrance."
+              },
+              "url": "https://transport.mos.ru/mostrans/all_news/4088",
+              "label": "Московский транспорт · История площади трёх вокзалов"
+            }
+          ],
+          "daily": {
+            "ru": "Представьте пассажира у старого вокзала. Здание, которое должно его сменить, будут строить ещё много лет.",
+            "en": "Picture a passenger arriving at the old station. Its replacement will take many more years to build."
+          },
+          "place": {
+            "ru": "Каланчёвская площадь, ныне Комсомольская",
+            "en": "Kalanchevskaya Square, now Komsomolskaya Square"
+          },
+          "sources": [
+            {
+              "url": "https://transport.mos.ru/mostrans/all_news/4088",
+              "label": "Московский транспорт · История площади трёх вокзалов"
+            },
+            {
+              "url": "https://www.bakhrushinmuseum.ru/2023/04/27/russkij-stil-s-vostochnym-ottenkom-v-bahrushinskom-pokazhut-neizvestnyj-kazanskij-vokzal/",
+              "label": "Бахрушинский музей · Казанский вокзал"
+            }
+          ]
+        },
+        {
+          "year": 1957,
+          "title": {
+            "ru": "В Лужники на грузовике",
+            "en": "To Luzhniki by truck"
+          },
+          "summary": {
+            "ru": "На Белорусском вокзале встречают гостей из Южной Америки. В другой части Москвы у сельскохозяйственной выставки собирается пёстрая колонна: пора на открытие Всемирного фестиваля молодёжи и студентов.",
+            "en": "Visitors from South America arrive at Belorussky Station. Across town, a colourful convoy gathers at the Agricultural Exhibition for the opening of the World Festival of Youth and Students."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На июльском снимке Главархива Москвы запечатлена встреча участников из Чили, Парагвая и Аргентины.",
+                "en": "A July photograph in the Moscow archives shows the welcome for participants from Chile, Paraguay and Argentina."
+              },
+              "url": "https://commons.wikimedia.org/wiki/File%3ADelegats_of_6th_World_Festival_of_Youth_and_Students_01.jpg",
+              "label": "Главархив Москвы · Белорусский вокзал, июль 1957"
+            },
+            {
+              "text": {
+                "ru": "На шестой фестиваль приехали 34 тысячи участников из 131 страны.",
+                "en": "The sixth festival drew 34,000 participants from 131 countries."
+              },
+              "url": "https://arzamas.academy/micro/chron/61",
+              "label": "Arzamas · Фестиваль 1957 года"
+            },
+            {
+              "text": {
+                "ru": "Художник Константин Кузгинов поместил земной шар в центр ромашки. Пять разноцветных лепестков означали континенты.",
+                "en": "Artist Konstantin Kuzginov put a globe at the centre of a daisy. Its five coloured petals represented continents."
+              },
+              "url": "https://prodod.moscow/archives/2363",
+              "label": "ПроДОД · Московский городской Дом пионеров и VI фестиваль"
+            },
+            {
+              "text": {
+                "ru": "Колонна прошла по Садовому кольцу и Фрунзенской набережной.",
+                "en": "The procession travelled along the Garden Ring and Frunzenskaya Embankment."
+              },
+              "url": "https://arzamas.academy/micro/chron/61",
+              "label": "Arzamas · Фестиваль 1957 года"
+            }
+          ],
+          "daily": {
+            "ru": "Автобусов на всех не хватило. Делегаты едут в открытых кузовах, украшенных эмблемами фестиваля, а москвичи вдоль маршрута протягивают им цветы.",
+            "en": "There aren’t enough buses. Delegates ride in open trucks decorated with festival emblems, and Muscovites along the route hold out flowers."
+          },
+          "place": {
+            "ru": "От Всесоюзной сельскохозяйственной выставки до стадиона в Лужниках",
+            "en": "From the All-Union Agricultural Exhibition to Luzhniki Stadium"
+          },
+          "sources": [
+            {
+              "url": "https://commons.wikimedia.org/wiki/File%3ADelegats_of_6th_World_Festival_of_Youth_and_Students_01.jpg",
+              "label": "Главархив Москвы · Белорусский вокзал, июль 1957"
+            },
+            {
+              "url": "https://arzamas.academy/micro/chron/61",
+              "label": "Arzamas · Фестиваль 1957 года"
+            },
+            {
+              "url": "https://prodod.moscow/archives/2363",
+              "label": "ПроДОД · Московский городской Дом пионеров и VI фестиваль"
+            },
+            {
+              "url": "https://tass.ru/info/4643504",
+              "label": "ТАСС · История всемирных фестивалей"
+            },
+            {
+              "url": "https://transport.mos.ru/mostrans/all_news/112621",
+              "label": "Московский транспорт · Подземная валюта"
+            }
+          ],
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "На открытии в Лужниках после парада выпустили белых голубей.",
+                "en": "White doves were released after the parade at the opening in Luzhniki."
+              },
+              "url": "https://prodod.moscow/archives/2363",
+              "label": "ПроДОД · Московский городской Дом пионеров и VI фестиваль"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В Грановитой палате Кремля устраивали балы для гостей фестиваля.",
+                "en": "The Kremlin’s Palace of Facets hosted balls for festival guests."
+              },
+              "url": "https://tass.ru/info/4643504",
+              "label": "ТАСС · История всемирных фестивалей"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Одна поездка на метро",
+                "en": "Single metro ride"
+              },
+              "amount": {
+                "ru": "50 копеек до реформы 1961 года",
+                "en": "50 kopecks, before the 1961 currency reform"
+              },
+              "url": "https://transport.mos.ru/mostrans/all_news/112621",
+              "label": "Московский транспорт · Подземная валюта"
+            }
+          ],
+          "artQuery": "Delegats of 6th World Festival of Youth and Students 01 July 1957 Moscow"
+        },
+        {
+          "year": 1985,
+          "title": {
+            "ru": "Миля длиной в год",
+            "en": "A mile as long as a year"
+          },
+          "summary": {
+            "ru": "Всемирный фестиваль молодёжи и студентов возвращается в Москву. Теперь у него есть собственная мера длины: чтобы узнать дистанцию забега в метрах, достаточно взглянуть на календарь.",
+            "en": "The World Festival of Youth and Students returns to Moscow. This time it has its own unit of distance: to find the length of the race in metres, just look at the year."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Участники Марша мира прошли по Комсомольскому проспекту; фестиваль открыли на Центральном стадионе имени Ленина.",
+                "en": "The Peace March followed Komsomolsky Avenue. The opening ceremony took place at the Central Lenin Stadium."
+              },
+              "url": "https://tass.ru/info/4643504",
+              "label": "ТАСС · История всемирных фестивалей"
+            },
+            {
+              "text": {
+                "ru": "Специальная «фестивальная миля» составляла 1 985 метров.",
+                "en": "The specially devised ‘festival mile’ measured 1,985 metres."
+              },
+              "url": "https://tass.ru/info/4643504",
+              "label": "ТАСС · История всемирных фестивалей"
+            },
+            {
+              "text": {
+                "ru": "В музейном каталоге сохранились разные варианты значков двенадцатого фестиваля.",
+                "en": "A museum catalogue records several badge designs for the twelfth festival."
+              },
+              "url": "https://nevmuseum.ru/site_get_file/4868/katalog%20sovetskaya%20simvolika%202020.pdf#page=97",
+              "label": "Невельский историко-краеведческий музей · Советская символика"
+            }
+          ],
+          "daily": {
+            "ru": "На фестивальном значке можно разглядеть цветок, голубя и надпись «Москва 1985». Символ городского праздника умещается на лацкане.",
+            "en": "On a small festival badge, look for a flower, a dove and the words ‘Moscow 1985’. The whole emblem fits on a lapel."
+          },
+          "place": {
+            "ru": "Комсомольский проспект и Лужники",
+            "en": "Komsomolsky Avenue and Luzhniki"
+          },
+          "sources": [
+            {
+              "url": "https://tass.ru/info/4643504",
+              "label": "ТАСС · История всемирных фестивалей"
+            },
+            {
+              "url": "https://nevmuseum.ru/site_get_file/4868/katalog%20sovetskaya%20simvolika%202020.pdf#page=97",
+              "label": "Невельский историко-краеведческий музей · Советская символика"
+            },
+            {
+              "url": "https://news.metro.ru/tarfhist.html",
+              "label": "News.metro.ru · История тарифов"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Поездка в метро",
+                "en": "Single metro ride"
+              },
+              "amount": {
+                "ru": "5 копеек",
+                "en": "5 kopecks"
+              },
+              "url": "https://news.metro.ru/tarfhist.html",
+              "label": "News.metro.ru · История тарифов"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "За «Пражскую»",
+            "en": "Beyond Prazhskaya"
+          },
+          "summary": {
+            "ru": "К югу от «Пражской» появляется новая конечная. Для пассажира перемена начинается у турникета с прозрачными створками.",
+            "en": "A new terminus opens south of Prazhskaya. For passengers, the change starts at a fare gate with transparent doors."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Станция открылась 31 августа 2000 года на Серпуховско-Тимирязевской линии.",
+                "en": "The station opened on 31 August 2000 on the Serpukhovsko-Timiryazevskaya line."
+              },
+              "url": "https://news.metro.ru/f923.html",
+              "label": "News.metro.ru · Фотоальбом"
+            },
+            {
+              "text": {
+                "ru": "Четыре наземных павильона построили по одному проекту из стекла и металла.",
+                "en": "Four street-level pavilions shared a single glass-and-metal design."
+              },
+              "url": "https://www.metro.ru/stations/serpukhovsko-timiryazevskaya/ulitsa_akademika_yangelya/",
+              "label": "Metro.ru · Улица Академика Янгеля"
+            }
+          ],
+          "daily": {
+            "ru": "Из стеклянного вестибюля путь идёт через подземный переход. Выходы ведут к Варшавскому шоссе и улице Академика Янгеля.",
+            "en": "From a glass entrance pavilion, the route leads into an underpass with exits to Varshavskoye Highway and Ulitsa Akademika Yangelya."
+          },
+          "place": {
+            "ru": "Станция «Улица Академика Янгеля»",
+            "en": "Ulitsa Akademika Yangelya station"
+          },
+          "sources": [
+            {
+              "url": "https://news.metro.ru/f923.html",
+              "label": "News.metro.ru · Фотоальбом"
+            },
+            {
+              "url": "https://www.metro.ru/stations/serpukhovsko-timiryazevskaya/ulitsa_akademika_yangelya/",
+              "label": "Metro.ru · Улица Академика Янгеля"
+            },
+            {
+              "url": "https://news.metro.ru/tarfhist.html",
+              "label": "News.metro.ru · История тарифов"
+            },
+            {
+              "url": "https://mosmetro.ru/about/history",
+              "label": "Московский метрополитен · История"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Поездка в метро с 15 июля",
+                "en": "Single metro ride from 15 July"
+              },
+              "amount": {
+                "ru": "5 рублей",
+                "en": "5 roubles"
+              },
+              "url": "https://news.metro.ru/tarfhist.html",
+              "label": "News.metro.ru · История тарифов"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "yerevan",
+      "name": {
+        "ru": "Ереван",
+        "en": "Yerevan"
+      },
+      "country": {
+        "ru": "Армения",
+        "en": "Armenia"
+      },
+      "lat": 40.1872,
+      "lon": 44.5152,
+      "summary": {
+        "ru": "Как прочитать город по площадям? На одной продавали билеты на первое армянское звуковое кино. На другой, у театра оперы и балета, собирались люди, чтобы говорить о прошлом и будущем страны.",
+        "en": "Read the city through its squares. One sold tickets to the first Armenian sound film. Another, outside the Opera House, became a gathering place for people debating their country’s past and future."
+      },
+      "journeys": [
+        {
+          "year": 1828,
+          "title": {
+            "ru": "Город у Красного моста",
+            "en": "The city by the Red Bridge"
+          },
+          "summary": {
+            "ru": "Сначала меняется власть в крепости, затем на бумаге проводят новую границу. В Эривани застройка ханского города ещё хранит память о персидском правлении.",
+            "en": "First, control of the fortress changes hands. A treaty follows. In Erivan, the buildings of the old khanate still bear witness to Persian rule."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Российские войска заняли Эриванскую крепость в 1827 году, за год до заключения мира.",
+                "en": "Russian forces took the Erivan fortress in 1827, the year before the peace treaty."
+              },
+              "url": "https://visityerevan.am/browse/yerevan-yerevan-chronology/ru/",
+              "label": "Visit Yerevan · Хронология Еревана"
+            },
+            {
+              "text": {
+                "ru": "Голубая мечеть существовала здесь ещё с XVIII века.",
+                "en": "The Blue Mosque had stood in the city since the eighteenth century."
+              },
+              "url": "https://www.yerevan.am/en/news/erewanowm-kapowyt-mzkit-e/",
+              "label": "Yerevan Municipality · Blue Mosque"
+            },
+            {
+              "text": {
+                "ru": "При ханах у армянской общины был собственный глава, мелик.",
+                "en": "Under the khans, the Armenian community had its own leader, the melik."
+              },
+              "url": "https://www.iranicaonline.org/articles/erevan-1/",
+              "label": "Encyclopaedia Iranica · Erevan"
+            }
+          ],
+          "daily": {
+            "ru": "Подойдите к Раздану. Название Красного моста объясняет сам материал переправы: красный вулканический туф.",
+            "en": "Head to the Hrazdan River. The Red Bridge takes its name from the reddish volcanic tuff used to build it."
+          },
+          "place": {
+            "ru": "Красный мост и Голубая мечеть",
+            "en": "Red Bridge and Blue Mosque"
+          },
+          "sources": [
+            {
+              "url": "https://visityerevan.am/browse/yerevan-yerevan-chronology/ru/",
+              "label": "Visit Yerevan · Хронология Еревана"
+            },
+            {
+              "url": "https://www.yerevan.am/en/news/erewanowm-kapowyt-mzkit-e/",
+              "label": "Yerevan Municipality · Blue Mosque"
+            },
+            {
+              "url": "https://www.iranicaonline.org/articles/erevan-1/",
+              "label": "Encyclopaedia Iranica · Erevan"
+            }
+          ],
+          "historicalName": {
+            "ru": "Эривань",
+            "en": "Erivan"
+          },
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "По Туркманчайскому договору Персия уступила Российской империи Эриванское и Нахичеванское ханства.",
+                "en": "Under the Treaty of Turkmenchay, Persia ceded the Erivan and Nakhichevan khanates to the Russian Empire."
+              },
+              "url": "https://visityerevan.am/browse/yerevan-yerevan-chronology/ru/",
+              "label": "Visit Yerevan · Хронология Еревана"
+            }
+          ]
+        },
+        {
+          "year": 1918,
+          "title": {
+            "ru": "Столица с конным трамваем",
+            "en": "A capital with a horse tram"
+          },
+          "summary": {
+            "ru": "У новой республики появляется столица. Чтобы понять размеры Эривани до широких проспектов Таманяна, достаточно проследить путь конки: от железнодорожного вокзала к рынку, а оттуда к суду.",
+            "en": "The new republic has a capital. For a sense of Erivan before Tamanyan’s broad avenues, trace the horse tram from the railway station to the market and on to the courthouse."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В мае 1918 года город стал столицей Республики Армения.",
+                "en": "In May 1918 the city became the capital of the Republic of Armenia."
+              },
+              "url": "https://www.yerevan.am/en/old-yerevan/",
+              "label": "Yerevan Municipality · History"
+            },
+            {
+              "text": {
+                "ru": "Кантар соединял два участка линии. По данным мэрии, конка исправно работала до августа 1918 года.",
+                "en": "Kantar linked two sections of track. The city’s account records regular service until August 1918."
+              },
+              "url": "https://www.yerevan.am/en/horse-drawn-tram/",
+              "label": "Yerevan Municipality · Horse-drawn tram"
+            },
+            {
+              "text": {
+                "ru": "В Музее истории Еревана сохранились модель вагона, фотографии и настоящие билеты.",
+                "en": "The Yerevan History Museum preserves a model carriage, photographs and original tickets."
+              },
+              "url": "https://www.yerevan.am/en/horse-drawn-tram/",
+              "label": "Yerevan Municipality · Horse-drawn tram"
+            }
+          ],
+          "daily": {
+            "ru": "В крытый вагон заходили сбоку. Впереди сидел кучер, сзади кондуктор, а на обоих концах вагона крепились звонки.",
+            "en": "Passengers boarded the covered carriage from the side. The driver sat in front, the conductor at the rear, with bells fitted at both ends."
+          },
+          "place": {
+            "ru": "Рынок Кантар и Астафьевская улица, ныне улица Абовяна",
+            "en": "Kantar market and Astafyan Street, now Abovyan Street"
+          },
+          "sources": [
+            {
+              "url": "https://www.yerevan.am/en/old-yerevan/",
+              "label": "Yerevan Municipality · History"
+            },
+            {
+              "url": "https://www.yerevan.am/en/horse-drawn-tram/",
+              "label": "Yerevan Municipality · Horse-drawn tram"
+            },
+            {
+              "url": "https://armenpress.am/en/article/947832",
+              "label": "Armenpress · First parliament"
+            }
+          ],
+          "historicalName": {
+            "ru": "Эривань",
+            "en": "Erivan"
+          },
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "1 августа собрался парламент Первой республики. Он состоял из одной палаты.",
+                "en": "The First Republic’s single-chamber parliament convened on 1 August."
+              },
+              "url": "https://armenpress.am/en/article/947832",
+              "label": "Armenpress · First parliament"
+            }
+          ]
+        },
+        {
+          "year": 1935,
+          "title": {
+            "ru": "Билеты на «Пэпо»",
+            "en": "Tickets for Pepo"
+          },
+          "summary": {
+            "ru": "Эриванская газета приглашает зрителей на «Пэпо». На этот раз со зрителем заговорят сами герои фильма.",
+            "en": "An Erivan newspaper invites readers to see Pepo. This time, the characters on screen will speak to the audience."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1935 году Амо Бекназарян снял «Пэпо», первый армянский звуковой фильм.",
+                "en": "In 1935 Hamo Beknazaryan made Pepo, the first Armenian sound film."
+              },
+              "url": "https://www.cba.am/en/collector-coins/338",
+              "label": "Central Bank of Armenia · Armenian cinema"
+            },
+            {
+              "text": {
+                "ru": "Газета объявила показы с 18 июля в двух залах: «Наири» и «Пролетарий».",
+                "en": "The paper announced screenings from 18 July at two cinemas, Nairi and Proletary."
+              },
+              "url": "https://tert.nla.am/archive/NLA%20TERT/kommunist1934/1935/160_ocr.pdf#page=4",
+              "label": "Национальная библиотека Армении · Коммунист, № 160"
+            },
+            {
+              "text": {
+                "ru": "Будущий кинотеатр «Москва» тоже откроется показом «Пэпо», но только в декабре 1936 года.",
+                "en": "The new Moscow Cinema would also open with Pepo, but not until December 1936."
+              },
+              "url": "https://visityerevan.am/places/details/545/en/",
+              "label": "Visit Yerevan · Moscow Cinema"
+            }
+          ],
+          "daily": {
+            "ru": "Чтобы избежать очередей, билеты в оба кинотеатра продают на площади Ленина у трибуны. Об этом предупреждает газетная афиша.",
+            "en": "To keep queues down, tickets for both cinemas go on sale by the reviewing stand on Lenin Square. The newspaper advert tells readers where to look."
+          },
+          "place": {
+            "ru": "Площадь Ленина, ныне площадь Республики",
+            "en": "Lenin Square, now Republic Square"
+          },
+          "sources": [
+            {
+              "url": "https://www.cba.am/en/collector-coins/338",
+              "label": "Central Bank of Armenia · Armenian cinema"
+            },
+            {
+              "url": "https://tert.nla.am/archive/NLA%20TERT/kommunist1934/1935/160_ocr.pdf#page=4",
+              "label": "Национальная библиотека Армении · Коммунист, № 160"
+            },
+            {
+              "url": "https://visityerevan.am/places/details/545/en/",
+              "label": "Visit Yerevan · Moscow Cinema"
+            },
+            {
+              "url": "https://tert.nla.am/archive/NLA%20TERT/kommunist1934/1935/166_ocr.pdf#page=4",
+              "label": "Национальная библиотека Армении · Коммунист, № 166"
+            }
+          ],
+          "historicalName": {
+            "ru": "Эривань",
+            "en": "Erivan"
+          }
+        },
+        {
+          "year": 1965,
+          "title": {
+            "ru": "Как выбирали место памяти",
+            "en": "How a city shaped its memorial"
+          },
+          "summary": {
+            "ru": "В Армянской ССР впервые на государственном уровне чтят память жертв геноцида армян в Османской империи. В пятидесятую годовщину в Опере идёт официальное собрание, а горожане выходят на площади.",
+            "en": "Soviet Armenia holds its first official commemoration of the Armenian genocide in the Ottoman Empire. On the fiftieth anniversary, a formal gathering takes place in the Opera House while residents assemble in the squares."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Открытый конкурс объявили в печати ещё в марте. Проекты представили под девизами, без имён архитекторов.",
+                "en": "The open competition appeared in the press in March. Entries bore code names rather than the names of their designers."
+              },
+              "url": "https://genocide-museum.am/rus/Description_and_history.php",
+              "label": "Музей-институт Геноцида армян · Цицернакаберд"
+            },
+            {
+              "text": {
+                "ru": "24 апреля люди собрались на площади Ленина. Позднее демонстранты пришли к зданию Оперы.",
+                "en": "People assembled in Lenin Square on 24 April. Demonstrators later gathered outside the Opera House."
+              },
+              "url": "https://armenpress.am/en/article/1014816",
+              "label": "Armenpress · Zigmas Vitkus"
+            },
+            {
+              "text": {
+                "ru": "Одно из требований демонстрантов состояло в официальном признании геноцида 1915 года.",
+                "en": "A central demand of the demonstrators was formal recognition of the genocide of 1915."
+              },
+              "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/apricot-socialism-the-national-past-the-soviet-project-and-the-imagining-of-community-in-late-soviet-armenia/7292CAAEAA0E71CBD4171BD5A33FEC30",
+              "label": "Maike Lehmann · Slavic Review"
+            },
+            {
+              "text": {
+                "ru": "Мемориал на холме Цицернакаберд открылся в ноябре 1967 года. В 1965-м его ещё нельзя было увидеть в завершённом виде.",
+                "en": "The memorial on Tsitsernakaberd Hill opened in November 1967. Its finished form was not yet part of the 1965 skyline."
+              },
+              "url": "https://www.genocide-museum.am/eng/Description_and_history.php",
+              "label": "Armenian Genocide Museum-Institute · Memorial complex"
+            }
+          ],
+          "daily": {
+            "ru": "В Доме архитекторов можно было увидеть проекты будущего мемориала и оставить отзыв. Жюри читало записи посетителей и письма горожан.",
+            "en": "At the House of Architects, visitors could view designs for the future memorial and sign a comments book. The jury read the entries and letters from the public."
+          },
+          "place": {
+            "ru": "Площадь Ленина, ныне площадь Республики, и Оперный театр",
+            "en": "Lenin Square, now Republic Square, and the Opera House"
+          },
+          "sources": [
+            {
+              "url": "https://genocide-museum.am/rus/Description_and_history.php",
+              "label": "Музей-институт Геноцида армян · Цицернакаберд"
+            },
+            {
+              "url": "https://armenpress.am/en/article/1014816",
+              "label": "Armenpress · Zigmas Vitkus"
+            },
+            {
+              "url": "https://www.cambridge.org/core/journals/slavic-review/article/abs/apricot-socialism-the-national-past-the-soviet-project-and-the-imagining-of-community-in-late-soviet-armenia/7292CAAEAA0E71CBD4171BD5A33FEC30",
+              "label": "Maike Lehmann · Slavic Review"
+            },
+            {
+              "url": "https://www.genocide-museum.am/eng/Description_and_history.php",
+              "label": "Armenian Genocide Museum-Institute · Memorial complex"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "В марте Совет министров Армянской ССР принял постановление о сооружении мемориала.",
+                "en": "In March the Council of Ministers of the Armenian SSR authorised construction of a memorial."
+              },
+              "url": "https://genocide-museum.am/rus/Description_and_history.php",
+              "label": "Музей-институт Геноцида армян · Цицернакаберд"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В мае жюри выбрало восемь проектов для обсуждения. Первую премию решили не присуждать.",
+                "en": "In May the jury shortlisted eight designs for discussion. It decided not to award a first prize."
+              },
+              "url": "https://genocide-museum.am/rus/Description_and_history.php",
+              "label": "Музей-институт Геноцида армян · Цицернакаберд"
+            }
+          ]
+        },
+        {
+          "year": 1988,
+          "title": {
+            "ru": "На ступенях Оперы",
+            "en": "On the Opera steps"
+          },
+          "summary": {
+            "ru": "На Театральной площади снова собираются люди. На этот раз в центре обсуждения Нагорный Карабах. Фотографы фиксируют и масштаб митингов, и отдельные жесты в толпе.",
+            "en": "People return to Theatre Square. This time Nagorno-Karabakh is at the centre of the debate. Photographers record the scale of the rallies and individual gestures within the crowd."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В фотоархиве «Арменпресс» есть свидетельства массовых выступлений в Ереване уже в феврале 1988 года.",
+                "en": "The Armenpress photographic archive records mass demonstrations in Yerevan as early as February 1988."
+              },
+              "url": "https://armenpress.am/en/article/1151469/amp",
+              "label": "Armenpress · Yerevan, February 1988"
+            },
+            {
+              "text": {
+                "ru": "В подписи под архивным снимком есть ещё одна подсказка: нынешняя площадь Свободы в те годы называлась Театральной.",
+                "en": "An archive caption offers another clue: today’s Freedom Square was then known as Theatre Square."
+              },
+              "url": "https://www.urbanlab.am/files/wareshelf/1/17476594049381.pdf#page=14",
+              "label": "urbanlab Yerevan · Theatre Square, May 1988"
+            },
+            {
+              "text": {
+                "ru": "Митинги снимал в том числе Аветик Оганнисян. Его негативы и отпечатки хранит архив визуальной культуры «МанБан».",
+                "en": "Avetik Hovhannisyan was among those photographing the protests. The ManBan Visual Culture Archive holds his negatives and prints."
+              },
+              "url": "https://evnreport.com/magazine-issues/anatomy-of-a-protest/",
+              "label": "EVN Report · Avetik Hovhannisyan’s photographs"
+            }
+          ],
+          "daily": {
+            "ru": "На майском кадре люди подписывают петицию прямо на ступенях театра. На июньском та же площадь видна уже во всю ширину.",
+            "en": "A May photograph shows people signing a petition on the steps of the theatre. A June view opens out to show the assembled crowd."
+          },
+          "place": {
+            "ru": "Театральная площадь, ныне площадь Свободы",
+            "en": "Theatre Square, now Freedom Square"
+          },
+          "sources": [
+            {
+              "url": "https://armenpress.am/en/article/1151469/amp",
+              "label": "Armenpress · Yerevan, February 1988"
+            },
+            {
+              "url": "https://www.urbanlab.am/files/wareshelf/1/17476594049381.pdf#page=14",
+              "label": "urbanlab Yerevan · Theatre Square, May 1988"
+            },
+            {
+              "url": "https://evnreport.com/magazine-issues/anatomy-of-a-protest/",
+              "label": "EVN Report · Avetik Hovhannisyan’s photographs"
+            },
+            {
+              "url": "https://www.urbanlab.am/files/wareshelf/1/17476594049381.pdf#page=11",
+              "label": "urbanlab Yerevan · Theatre Square, June 1988"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "У истоков «Перспектив»",
+            "en": "The first Perspectives"
+          },
+          "summary": {
+            "ru": "Осенью в Ереване начинается музыкальный фестиваль. На афише ещё нет знакомого названия «Ереванские перспективы»: организаторы смотрят вперёд, в XXI век.",
+            "en": "A music festival begins in Yerevan in autumn. Look for a reference to the twenty-first century on the programme, not the later name Yerevan Perspectives."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Фестиваль «Перспективы XXI века» начался 15 октября 2000 года.",
+                "en": "The Perspectives of the 21st Century festival began on 15 October 2000."
+              },
+              "url": "https://tert.nla.am/archive/NLA%20AMSAGIR/Menqmermasin/2016%281%29.pdf#page=78",
+              "label": "National Library of Armenia · Armenia in 2000"
+            },
+            {
+              "text": {
+                "ru": "По воспоминаниям соосновательницы Соны Оганесян, одним из образцов был Эдинбургский фестиваль.",
+                "en": "Co-founder Sona Hovhannisyan recalled that the Edinburgh Festival was an early inspiration."
+              },
+              "url": "https://www.culturepartnership.eu/en/article/sona-hovhannisyan",
+              "label": "Culture and Creativity · Sona Hovhannisyan"
+            },
+            {
+              "text": {
+                "ru": "Название «Ереванские перспективы» появилось только в 2010 году.",
+                "en": "The name Yerevan Perspectives came into use in 2010."
+              },
+              "url": "https://www.idea.am/project/the-yerevan-perspectives-international-music-festival/",
+              "label": "IDeA Foundation · Yerevan Perspectives"
+            }
+          ],
+          "daily": {
+            "ru": "Среди первых гостей были коллективы из Грузии, Украины и Эстонии. Для публики это возможность сопоставить разные музыкальные школы в одном городе.",
+            "en": "Early guests included ensembles from Georgia, Ukraine and Estonia. Audiences could hear different musical traditions in a single city."
+          },
+          "place": {
+            "ru": "Концертные площадки Еревана",
+            "en": "Concert venues across Yerevan"
+          },
+          "sources": [
+            {
+              "url": "https://tert.nla.am/archive/NLA%20AMSAGIR/Menqmermasin/2016%281%29.pdf#page=78",
+              "label": "National Library of Armenia · Armenia in 2000"
+            },
+            {
+              "url": "https://www.culturepartnership.eu/en/article/sona-hovhannisyan",
+              "label": "Culture and Creativity · Sona Hovhannisyan"
+            },
+            {
+              "url": "https://www.idea.am/project/the-yerevan-perspectives-international-music-festival/",
+              "label": "IDeA Foundation · Yerevan Perspectives"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "saint-petersburg",
+      "name": {
+        "ru": "Санкт-Петербург",
+        "en": "Saint Petersburg"
+      },
+      "country": {
+        "ru": "Россия",
+        "en": "Russia"
+      },
+      "lat": 59.9343,
+      "lon": 30.3351,
+      "summary": {
+        "ru": "У Невы город с несколькими именами. Сенатская площадь помнит декабристов и ледовые трамваи, а у Стрелки Васильевского острова два моста почти зеркально повторяют друг друга.",
+        "en": "One river, several city names. Senate Square recalls the Decembrists and trams running on ice. At the tip of Vasilyevsky Island, two bridges almost mirror one another."
+      },
+      "journeys": [
+        {
+          "year": 1825,
+          "title": {
+            "ru": "Площадь без знакомого купола",
+            "en": "A square without its familiar dome"
+          },
+          "summary": {
+            "ru": "На Сенатской площади выступают декабристы. В привычной панораме здесь не хватает одной важной детали: Исаакиевский собор Монферрана ещё строят.",
+            "en": "The Decembrists rise against the autocracy on Senate Square. One familiar feature is missing from the skyline: Montferrand’s St Isaac’s Cathedral is still under construction."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Среди целей участников декабристских обществ были отмена крепостного права и введение представительного правления.",
+                "en": "Members of the Decembrist societies sought to abolish serfdom and establish representative government."
+              },
+              "url": "https://www.prlib.ru/node/619844",
+              "label": "Президентская библиотека · Декабристы"
+            },
+            {
+              "text": {
+                "ru": "Новый собор строили с 1818 по 1858 год. В 1825-м до окончания работ оставалось более трёх десятилетий.",
+                "en": "The new cathedral took from 1818 to 1858 to build. In 1825, more than three decades of work still lay ahead."
+              },
+              "url": "https://www.cathedral.ru/ru/isaac/building",
+              "label": "Музей «Исаакиевский собор» · История возведения"
+            }
+          ],
+          "daily": {
+            "ru": "Часть самой сложной работы скрыта от прохожих. Чтобы выдержать вес собора, каменное основание опирают на тысячи свай.",
+            "en": "Some of the hardest work is invisible to passers-by. Thousands of piles support the cathedral’s stone foundation."
+          },
+          "place": {
+            "ru": "Сенатская площадь и стройка Исаакиевского собора",
+            "en": "Senate Square and the St Isaac’s Cathedral building site"
+          },
+          "sources": [
+            {
+              "url": "https://www.prlib.ru/node/619844",
+              "label": "Президентская библиотека · Декабристы"
+            },
+            {
+              "url": "https://www.cathedral.ru/ru/isaac/building",
+              "label": "Музей «Исаакиевский собор» · История возведения"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Рельсы на льду",
+            "en": "Rails on ice"
+          },
+          "summary": {
+            "ru": "Зимой по Неве можно проехать в электрическом вагоне. На обычных улицах до регулярного электрического трамвая ещё несколько лет.",
+            "en": "In winter an electric tram will carry you across the Neva. Regular electric service on the streets is still years away."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Рельсы укладывали на замёрзшую реку, а опоры контактного провода вмораживали в лёд.",
+                "en": "Rails lay on the frozen river. Poles carrying the overhead wire were frozen into the ice."
+              },
+              "url": "https://spbvedomosti.ru/news/nasledie/po-ldu-s-veterkom-kak-po-zamerzshey-neve-v-peterburge-ezdili-tramvai/",
+              "label": "Санкт-Петербургские ведомости · Ледовый трамвай"
+            },
+            {
+              "text": {
+                "ru": "Электрические трамваи вышли на городские улицы в 1907 году, а по льду ездили ещё несколько зим.",
+                "en": "Electric trams began running on the streets in 1907, but the river service lasted several more winters."
+              },
+              "url": "https://www.electrotrans.spb.ru/novosti/2020/1916_relsi_na_neve_ispolnyaetsya_125_let_ledovomu_tramvau_peterburga",
+              "label": "Горэлектротранс · Рельсы на Неве"
+            },
+            {
+              "text": {
+                "ru": "В городском транспортном музее есть макет линии, созданный по фотографиям Карла Буллы.",
+                "en": "Photographs by Karl Bulla guided the construction of a model line at the city’s transport museum."
+              },
+              "url": "https://spbvedomosti.ru/news/nasledie/po-ldu-s-veterkom-kak-po-zamerzshey-neve-v-peterburge-ezdili-tramvai/",
+              "label": "Санкт-Петербургские ведомости · Ледовый трамвай"
+            }
+          ],
+          "daily": {
+            "ru": "Один из маршрутов связывал Сенатскую площадь и Васильевский остров. Когда лёд сходил, пассажиров на этих переправах снова перевозили паромы.",
+            "en": "One route linked Senate Square to Vasilyevsky Island. When the ice broke up, ferries took over the crossings again."
+          },
+          "place": {
+            "ru": "Нева между Сенатской площадью и Васильевским островом",
+            "en": "The Neva between Senate Square and Vasilyevsky Island"
+          },
+          "sources": [
+            {
+              "url": "https://spbvedomosti.ru/news/nasledie/po-ldu-s-veterkom-kak-po-zamerzshey-neve-v-peterburge-ezdili-tramvai/",
+              "label": "Санкт-Петербургские ведомости · Ледовый трамвай"
+            },
+            {
+              "url": "https://www.electrotrans.spb.ru/novosti/2020/1916_relsi_na_neve_ispolnyaetsya_125_let_ledovomu_tramvau_peterburga",
+              "label": "Горэлектротранс · Рельсы на Неве"
+            }
+          ]
+        },
+        {
+          "year": 1917,
+          "title": {
+            "ru": "Право голоса на открытке",
+            "en": "Votes for women, on a postcard"
+          },
+          "summary": {
+            "ru": "На мартовской открытке по Петрограду идут женщины, требующие равных избирательных прав. До выборов в городскую думу с их участием остаётся несколько месяцев.",
+            "en": "A March postcard shows women marching for equal voting rights in Petrograd. Only a few months stand between that image and a city election in which women can vote."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Президентская библиотека хранит открытку с манифестацией в коллекции материалов о Невском проспекте.",
+                "en": "The Presidential Library catalogues the demonstration postcard in its Nevsky Prospekt collection."
+              },
+              "url": "https://www.prlib.ru/item/678880",
+              "label": "Президентская библиотека · Петроград, март 1917"
+            },
+            {
+              "text": {
+                "ru": "В августе 1917 года в городскую думу впервые выбирали по партийным спискам. На этих выборах голосовали и женщины.",
+                "en": "In August 1917, Petrograd elected its city council by party lists for the first time. Women voted in the election."
+              },
+              "url": "https://spbarchives.ru/dolg-1-6",
+              "label": "Архивы Санкт-Петербурга · Городская дума"
+            }
+          ],
+          "daily": {
+            "ru": "Переверните карточку мысленно. В библиотечном описании сохранилась необычная почтовая инструкция: отправлять её только в конверте.",
+            "en": "Imagine turning the card over. The library catalogue preserves an unusual instruction: it was to be mailed inside an envelope."
+          },
+          "place": {
+            "ru": "Невский проспект, Петроград",
+            "en": "Nevsky Prospekt, Petrograd"
+          },
+          "sources": [
+            {
+              "url": "https://www.prlib.ru/item/678880",
+              "label": "Президентская библиотека · Петроград, март 1917"
+            },
+            {
+              "url": "https://spbarchives.ru/dolg-1-6",
+              "label": "Архивы Санкт-Петербурга · Городская дума"
+            }
+          ],
+          "historicalName": {
+            "ru": "Петроград",
+            "en": "Petrograd"
+          },
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Февральская революция привела к падению монархии и созданию Временного правительства.",
+                "en": "The February Revolution brought down the monarchy and led to the formation of the Provisional Government."
+              },
+              "url": "https://spbarchives.ru/dolg-1-6",
+              "label": "Архивы Санкт-Петербурга · Городская дума"
+            }
+          ]
+        },
+        {
+          "year": 1960,
+          "title": {
+            "ru": "Второй мост у Стрелки",
+            "en": "A matching bridge for the Spit"
+          },
+          "summary": {
+            "ru": "Через Малую Неву в Ленинграде теперь ведёт новый мост Строителей. Посмотрите на него вместе с Дворцовым: у Стрелки наконец появляется почти симметричная пара переправ.",
+            "en": "A new Builders’ Bridge crosses Leningrad’s Little Neva. Look at it alongside Palace Bridge: the Spit of Vasilyevsky Island now has an almost symmetrical pair of crossings."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Новый мост поставили на 70 метров ниже по течению. Он короче и шире прежнего.",
+                "en": "The new bridge sits 70 metres downstream of its predecessor. It is shorter and wider."
+              },
+              "url": "https://mostotrest-spb.krti.gov.spb.ru/bridges/birzhevoj",
+              "label": "Мостотрест · Биржевой мост"
+            },
+            {
+              "text": {
+                "ru": "И у Дворцового, и у нового моста по пять пролётов; речные опоры почти равны по ширине.",
+                "en": "Both Palace Bridge and its new counterpart have five spans, with piers of nearly equal width."
+              },
+              "url": "https://mostotrest-spb.krti.gov.spb.ru/bridges/birzhevoj",
+              "label": "Мостотрест · Биржевой мост"
+            },
+            {
+              "text": {
+                "ru": "Историческое название «Биржевой» вернули мосту в сентябре 1989 года.",
+                "en": "The bridge regained its historical name, Birzhevoy or Exchange Bridge, in September 1989."
+              },
+              "url": "https://mostotrest-spb.ru/jubilees/birzhevoj-most-87",
+              "label": "Мостотрест · История названия моста"
+            }
+          ],
+          "daily": {
+            "ru": "На Петроградской стороне меняется и подход к реке. Мелководный залив засыпали, и у въезда на мост появилась площадь.",
+            "en": "The approach to the river changed on the Petrograd Side too. A shallow inlet was filled in to make a square at the entrance to the bridge."
+          },
+          "place": {
+            "ru": "Мост Строителей, ныне Биржевой мост",
+            "en": "Builders’ Bridge, now Exchange Bridge"
+          },
+          "sources": [
+            {
+              "url": "https://mostotrest-spb.krti.gov.spb.ru/bridges/birzhevoj",
+              "label": "Мостотрест · Биржевой мост"
+            },
+            {
+              "url": "https://mostotrest-spb.ru/jubilees/birzhevoj-most-87",
+              "label": "Мостотрест · История названия моста"
+            }
+          ],
+          "historicalName": {
+            "ru": "Ленинград",
+            "en": "Leningrad"
+          }
+        },
+        {
+          "year": 1991,
+          "title": {
+            "ru": "Два имени за один год",
+            "en": "Two names in one year"
+          },
+          "summary": {
+            "ru": "В июне горожане ещё голосуют в Ленинграде. В сентябре их адрес уже в Санкт-Петербурге. Между этими двумя моментами лежат общественная дискуссия и официальное решение.",
+            "en": "Residents vote in Leningrad in June. By September their address is in Saint Petersburg. Public debate and a formal decision separate the two moments."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Вопрос о названии вынесли на голосование 12 июня по инициативе депутатов Ленсовета.",
+                "en": "Members of the Leningrad City Council put the question of the name to voters on 12 June."
+              },
+              "url": "https://www.prlib.ru/history/619516",
+              "label": "Президентская библиотека · Санкт-Петербург"
+            },
+            {
+              "text": {
+                "ru": "Большинство участников высказалось за возвращение имени. Официальной датой переименования стало 6 сентября.",
+                "en": "A majority of participants supported the change. The name became official on 6 September."
+              },
+              "url": "https://spbarchives.ru/toponimika2023-1",
+              "label": "Архивы Санкт-Петербурга · Топонимика"
+            }
+          ],
+          "daily": {
+            "ru": "В один день жителям предложили выбрать мэра и высказаться о возвращении городу исторического названия.",
+            "en": "On the same day, residents chose a mayor and gave their views on restoring the city’s historic name."
+          },
+          "place": {
+            "ru": "Ленинград, с сентября Санкт-Петербург",
+            "en": "Leningrad, Saint Petersburg from September"
+          },
+          "sources": [
+            {
+              "url": "https://www.prlib.ru/history/619516",
+              "label": "Президентская библиотека · Санкт-Петербург"
+            },
+            {
+              "url": "https://spbarchives.ru/toponimika2023-1",
+              "label": "Архивы Санкт-Петербурга · Топонимика"
+            },
+            {
+              "url": "https://spbvedomosti.ru/news/gorod/za_peterburg_/",
+              "label": "Санкт-Петербургские ведомости · За Петербург"
+            }
+          ],
+          "historicalName": {
+            "ru": "Ленинград → Санкт-Петербург",
+            "en": "Leningrad → Saint Petersburg"
+          }
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Хоккей среди запаха стройки",
+            "en": "Fresh ice and plaster dust"
+          },
+          "summary": {
+            "ru": "На проспекте Большевиков уже играют сборные России и Канады, а под трибунами ещё идут отделочные работы. К чемпионату мира Петербург открывает Ледовый дворец.",
+            "en": "Russia and Canada are already playing on Prospekt Bolshevikov while workers finish the rooms under the stands. Saint Petersburg has opened its Ice Palace for the world championship."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Первой игрой 25 апреля стал товарищеский матч, а не встреча в турнирной сетке чемпионата.",
+                "en": "The first game on 25 April was a friendly, not a championship fixture."
+              },
+              "url": "https://spbvedomosti.ru/news/sport/dlya-khokkeya-i-bez-khokkeya-rovno-25-let-nazad-v-peterburge-otkrylsya-ledovyy-dvorets/",
+              "label": "Санкт-Петербургские ведомости · Первый матч"
+            },
+            {
+              "text": {
+                "ru": "В расписании международной федерации дворец поначалу фигурировал под рабочим именем «Новая арена».",
+                "en": "The international federation’s schedule initially used a working title, ‘New Arena’."
+              },
+              "url": "https://spbvedomosti.ru/news/sport/dlya-khokkeya-i-bez-khokkeya-rovno-25-let-nazad-v-peterburge-otkrylsya-ledovyy-dvorets/",
+              "label": "Санкт-Петербургские ведомости · Первый матч"
+            },
+            {
+              "text": {
+                "ru": "Позже дворец стал ещё и крупной концертной площадкой.",
+                "en": "The Ice Palace went on to become a major concert venue."
+              },
+              "url": "https://newarena.spb.ru/palace/history/",
+              "label": "Ледовый дворец · История"
+            }
+          ],
+          "daily": {
+            "ru": "По воспоминаниям городской газеты, зрители первого матча могли уловить в зале запах строительной пыли.",
+            "en": "A local newspaper recalls that spectators at the first game could still smell construction dust inside the arena."
+          },
+          "place": {
+            "ru": "Ледовый дворец на проспекте Большевиков",
+            "en": "Ice Palace on Prospekt Bolshevikov"
+          },
+          "sources": [
+            {
+              "url": "https://spbvedomosti.ru/news/sport/dlya-khokkeya-i-bez-khokkeya-rovno-25-let-nazad-v-peterburge-otkrylsya-ledovyy-dvorets/",
+              "label": "Санкт-Петербургские ведомости · Первый матч"
+            },
+            {
+              "url": "https://newarena.spb.ru/palace/history/",
+              "label": "Ледовый дворец · История"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tbilisi",
+      "name": {
+        "ru": "Тбилиси",
+        "en": "Tbilisi"
+      },
+      "country": {
+        "ru": "Грузия",
+        "en": "Georgia"
+      },
+      "lat": 41.7151,
+      "lon": 44.8271,
+      "summary": {
+        "ru": "От старых садов Сололаки до выходов из метро на проспекте Важа-Пшавела. Историю Тбилиси можно проследить по тому, где собирались люди: в Летнем театре, у дворца и на проспекте Руставели.",
+        "en": "From the gardens of Sololaki to the metro exits on Vazha-Pshavela Avenue, follow Tbilisi through its gathering places: a summer theatre, a palace and Rustaveli Avenue."
+      },
+      "journeys": [
+        {
+          "year": 1801,
+          "title": {
+            "ru": "До площади Свободы",
+            "en": "Before Freedom Square"
+          },
+          "summary": {
+            "ru": "На месте будущего парадного центра Тифлиса ещё окраина. К юго-западу, в районе нынешнего Сололаки, город постепенно выходит к старым садам и усадьбам.",
+            "en": "The future civic centre of Tiflis is still on the edge of town. To the southwest, in today’s Sololaki, the city is beginning to reach old gardens and estates."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Первые здания на месте нынешней площади Свободы появятся только в 1820-х годах.",
+                "en": "The first buildings on today’s Freedom Square would appear only in the 1820s."
+              },
+              "url": "https://georgia.travel/tbilisi-sololaki-district",
+              "label": "Georgia Travel · Sololaki"
+            },
+            {
+              "text": {
+                "ru": "В начале XIX века Гаретубани, район за пределами старой городской застройки, стал одной из трёх частей города.",
+                "en": "Early in the nineteenth century Garetubani, beyond the old built-up area, became one of three city districts."
+              },
+              "url": "https://georgianencyclopedia.ge/ka/form/24786",
+              "label": "Georgian Encyclopedia · გარეთუბანი"
+            }
+          ],
+          "daily": {
+            "ru": "О прежнем облике этих склонов напоминает история полива. Вода по каналу поступала в сады у крепости.",
+            "en": "An irrigation channel once brought water to the gardens near the fortress, a clue to what these slopes looked like before the streets took shape."
+          },
+          "place": {
+            "ru": "Сололаки и территория нынешней площади Свободы",
+            "en": "Sololaki and the site of today’s Freedom Square"
+          },
+          "sources": [
+            {
+              "url": "https://georgia.travel/tbilisi-sololaki-district",
+              "label": "Georgia Travel · Sololaki"
+            },
+            {
+              "url": "https://georgianencyclopedia.ge/ka/form/24786",
+              "label": "Georgian Encyclopedia · გარეთუბანი"
+            }
+          ],
+          "historicalName": {
+            "ru": "Тифлис",
+            "en": "Tiflis"
+          },
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Российская империя присоединила восточногрузинское Картли-Кахетинское царство.",
+                "en": "The Russian Empire annexed the eastern Georgian kingdom of Kartli-Kakheti."
+              },
+              "url": "https://georgianencyclopedia.ge/ka/form/24786",
+              "label": "Georgian Encyclopedia · გარეთუბანი"
+            }
+          ]
+        },
+        {
+          "year": 1880,
+          "title": {
+            "ru": "Бас на летней сцене",
+            "en": "A bass on the summer stage"
+          },
+          "summary": {
+            "ru": "Оперу в Тифлисе слушают на сцене Летнего театра. В 1880 году в труппе появляется новый голос: бас Филимона Коридзе.",
+            "en": "In Tiflis, opera is performed at the Summer Theatre. In 1880 a new voice joins the company: the bass Filimon Koridze."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "История театра называет Коридзе первым грузинским солистом, принятым в оперную труппу.",
+                "en": "The theatre’s chronicle records Koridze as the first Georgian soloist admitted to the opera company."
+              },
+              "url": "https://www.opera.ge/eng/history",
+              "label": "Tbilisi Opera and Ballet State Theatre · History"
+            },
+            {
+              "text": {
+                "ru": "После пожара 1874 года театру пришлось ждать до 1896-го, чтобы начать сезон в новом здании Виктора Шрётера.",
+                "en": "After the fire of 1874, the company had to wait until 1896 to open a season in the new building by Victor Schröter."
+              },
+              "url": "https://www.opera.ge/eng/history",
+              "label": "Tbilisi Opera and Ballet State Theatre · History"
+            },
+            {
+              "text": {
+                "ru": "В том же году по приглашению Коридзе в хоре театра начал петь будущий композитор Мелитон Баланчивадзе.",
+                "en": "The same year, Koridze invited the future composer Meliton Balanchivadze to sing in the theatre choir."
+              },
+              "url": "https://geoclassic.nplg.gov.ge/en/composer/balanchivadze-meliton-en/",
+              "label": "National Library of Georgia · Meliton Balanchivadze"
+            }
+          ],
+          "daily": {
+            "ru": "Если бы вы собирались на оперу, искать нынешнее здание было бы рано. После пожара прежнего театра труппа надолго сменила зал.",
+            "en": "Going to the opera? It is too early to look for the present building. A fire at the old theatre forced the company to find a different stage for years."
+          },
+          "place": {
+            "ru": "Летний театр Тифлиса",
+            "en": "Summer Theatre, Tiflis"
+          },
+          "sources": [
+            {
+              "url": "https://www.opera.ge/eng/history",
+              "label": "Tbilisi Opera and Ballet State Theatre · History"
+            },
+            {
+              "url": "https://geoclassic.nplg.gov.ge/en/composer/balanchivadze-meliton-en/",
+              "label": "National Library of Georgia · Meliton Balanchivadze"
+            }
+          ],
+          "historicalName": {
+            "ru": "Тифлис",
+            "en": "Tiflis"
+          }
+        },
+        {
+          "year": 1918,
+          "title": {
+            "ru": "Независимость в доме наместника",
+            "en": "Independence in the viceroy’s palace"
+          },
+          "summary": {
+            "ru": "В бывшей резиденции имперского наместника Национальный совет объявляет Грузию независимой республикой. В зале зачитывают документ, в котором перечислены права будущих граждан.",
+            "en": "In the former imperial viceroy’s residence, the National Council declares Georgia an independent republic. The document sets out the rights of its citizens."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Грузия провозгласила независимость во дворце 26 мая 1918 года.",
+                "en": "Georgia declared independence in the palace on 26 May 1918."
+              },
+              "url": "https://georgia.travel/the-museum-of-the-national-youth-palace",
+              "label": "Georgia Travel · National Youth Palace"
+            },
+            {
+              "text": {
+                "ru": "Акт гарантировал гражданские и политические права независимо от пола, веры, происхождения и общественного положения.",
+                "en": "The act pledged equal civil and political rights regardless of gender, faith, ethnicity or social status."
+              },
+              "url": "https://civil.ge/archives/242519/amp",
+              "label": "Civil Georgia · Act of Independence, 1918"
+            },
+            {
+              "text": {
+                "ru": "В 1941 году это здание передали детям города для внешкольных занятий.",
+                "en": "In 1941 the building was given to the city’s children for activities outside school."
+              },
+              "url": "https://georgia.travel/the-museum-of-the-national-youth-palace",
+              "label": "Georgia Travel · National Youth Palace"
+            }
+          ],
+          "daily": {
+            "ru": "Вглядитесь в опубликованный подлинник. Под текстом идут подписи представителей совета: за решением стоят конкретные люди.",
+            "en": "Look closely at the published original. The names signed beneath the text belong to the individual members of the council."
+          },
+          "place": {
+            "ru": "Бывший дворец наместника, сегодня проспект Руставели, 6",
+            "en": "Former viceroy’s palace, now 6 Rustaveli Avenue"
+          },
+          "sources": [
+            {
+              "url": "https://georgia.travel/the-museum-of-the-national-youth-palace",
+              "label": "Georgia Travel · National Youth Palace"
+            },
+            {
+              "url": "https://civil.ge/archives/242519/amp",
+              "label": "Civil Georgia · Act of Independence, 1918"
+            }
+          ],
+          "historicalName": {
+            "ru": "Тифлис",
+            "en": "Tiflis"
+          },
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "До созыва Учредительного собрания управление поручили Национальному совету и правительству.",
+                "en": "Government was entrusted to the National Council and the cabinet until a constituent assembly could meet."
+              },
+              "url": "https://civil.ge/archives/242519/amp",
+              "label": "Civil Georgia · Act of Independence, 1918"
+            }
+          ]
+        },
+        {
+          "year": 1955,
+          "title": {
+            "ru": "Тоннели без пассажиров",
+            "en": "Tunnels without passengers"
+          },
+          "summary": {
+            "ru": "Тбилиси вытянут вдоль долины, на узких улицах наземному транспорту тесно. Под землёй уже прокладывают тоннели, но первый пассажирский поезд пройдёт здесь только через десятилетие.",
+            "en": "Tbilisi stretches along a valley. Its narrow streets leave little space for surface transport. Work on tunnels is under way, but passenger trains are still more than a decade off."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Транспортная компания датирует начало строительства тоннелей 1953 годом.",
+                "en": "The city transport company dates the start of tunnelling to 1953."
+              },
+              "url": "https://ttc.com.ge/ka/history",
+              "label": "Tbilisi Transport Company · History"
+            },
+            {
+              "text": {
+                "ru": "Пробная поездка от «Дидубе» состоялась в 1965 году, а первый участок открылся для пассажиров в 1966-м.",
+                "en": "A trial train ran from Didube in 1965. The first section opened to passengers in 1966."
+              },
+              "url": "https://georgianencyclopedia.ge/ka/form_eng/832",
+              "label": "Georgian Encyclopedia · Tbilisi Metro"
+            },
+            {
+              "text": {
+                "ru": "Работы впоследствии приостанавливали. Строительство первой очереди возобновили в 1959 году.",
+                "en": "Work was later suspended. Construction of the first section resumed in 1959."
+              },
+              "url": "https://tramvai.ge/history-of-metro/",
+              "label": "Tramvai.ge · Metro chronology"
+            }
+          ],
+          "daily": {
+            "ru": "В новых районах жителям помогают трамваи, связывающие их с центром. Автобусы тоже давно стали частью городского движения.",
+            "en": "Trams connect newer neighbourhoods with the centre. Buses are already an established part of city travel too."
+          },
+          "place": {
+            "ru": "Будущий участок метро «Дидубе» — «Руставели»",
+            "en": "The future Didube–Rustaveli metro route"
+          },
+          "sources": [
+            {
+              "url": "https://ttc.com.ge/ka/history",
+              "label": "Tbilisi Transport Company · History"
+            },
+            {
+              "url": "https://georgianencyclopedia.ge/ka/form_eng/832",
+              "label": "Georgian Encyclopedia · Tbilisi Metro"
+            },
+            {
+              "url": "https://tramvai.ge/history-of-metro/",
+              "label": "Tramvai.ge · Metro chronology"
+            }
+          ]
+        },
+        {
+          "year": 1989,
+          "title": {
+            "ru": "Проспект памяти",
+            "en": "An avenue of remembrance"
+          },
+          "summary": {
+            "ru": "Перед зданием правительства на проспекте Руставели звучат требования независимости Грузии. Разгон демонстрации советскими войсками привёл к гибели людей. Проспект стал местом общественной памяти.",
+            "en": "Demonstrators outside the government building on Rustaveli Avenue call for Georgian independence. People died when Soviet troops dispersed the demonstration. The avenue became a place of public remembrance."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На архивных фотографиях митинга за независимость можно увидеть Мераба Коставу и Звиада Гамсахурдиа.",
+                "en": "Archive photographs of a rally for independence show Merab Kostava and Zviad Gamsakhurdia."
+              },
+              "url": "https://archive.gov.ge/ge/pavilioni/merab-kostava-1",
+              "label": "National Archives of Georgia · Merab Kostava"
+            },
+            {
+              "text": {
+                "ru": "В последующие годы жители приходили к зданию парламента почтить память погибших.",
+                "en": "In later years residents gathered outside parliament to commemorate those who died."
+              },
+              "url": "https://civil.ge/archives/103166/amp",
+              "label": "Civil Georgia · Commemoration in Tbilisi"
+            }
+          ],
+          "daily": {
+            "ru": "В фотоархиве Грузии сохранились кадры митингов и траурного шествия. Одни и те же городские улицы на этих снимках выглядят совершенно по-разному.",
+            "en": "Georgia’s photographic archive preserves images of rallies and a procession of mourners. Familiar streets take on very different meanings in these photographs."
+          },
+          "place": {
+            "ru": "Проспект Руставели у нынешнего здания парламента",
+            "en": "Rustaveli Avenue outside today’s parliament building"
+          },
+          "sources": [
+            {
+              "url": "https://archive.gov.ge/ge/pavilioni/merab-kostava-1",
+              "label": "National Archives of Georgia · Merab Kostava"
+            },
+            {
+              "url": "https://civil.ge/archives/103166/amp",
+              "label": "Civil Georgia · Commemoration in Tbilisi"
+            },
+            {
+              "url": "https://civil.ge/archives/730023",
+              "label": "Civil Georgia · Rustaveli Avenue"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Восстановление независимости Грузии было провозглашено в 1991 году после референдума.",
+                "en": "Georgia proclaimed the restoration of its independence in 1991 following a referendum."
+              },
+              "url": "https://civil.ge/archives/730023",
+              "label": "Civil Georgia · Rustaveli Avenue"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Один выход на две стороны",
+            "en": "One exit, two sides"
+          },
+          "summary": {
+            "ru": "На Сабурталинской линии открылась станция «Важа-Пшавела». Один станционный выход через подземный переход даёт доступ к обеим сторонам широкого проспекта.",
+            "en": "Vazha-Pshavela station opens on the Saburtalo line. One station exit leads into an underpass reaching both sides of the broad avenue."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Станцию по проекту Н. Ломидзе открыли 3 апреля 2000 года.",
+                "en": "Designed by N. Lomidze, the station opened on 3 April 2000."
+              },
+              "url": "https://georgianencyclopedia.ge/ka/form/19281",
+              "label": "Georgian Encyclopedia · თბილისის მეტროპოლიტენი"
+            },
+            {
+              "text": {
+                "ru": "На новом участке длиной 1,2 километра поезда поначалу шли по одному тоннелю.",
+                "en": "Trains initially used a single tunnel on the new 1.2-kilometre stretch."
+              },
+              "url": "https://tramvai.ge/history-of-metro/",
+              "label": "Tramvai.ge · Metro chronology"
+            },
+            {
+              "text": {
+                "ru": "До следующей станции, «Государственный университет», линия дошла в 2017 году.",
+                "en": "The line reached its next station, State University, in 2017."
+              },
+              "url": "https://ttc.com.ge/ka/history",
+              "label": "Tbilisi Transport Company · History"
+            }
+          ],
+          "daily": {
+            "ru": "На платформе светлый мрамор стен контрастирует с серым гранитом пола. Вестибюль и нижний зал образуют единое пространство.",
+            "en": "White marble walls contrast with grey granite underfoot. The entrance hall and the lower concourse share a single space."
+          },
+          "place": {
+            "ru": "Станция «Важа-Пшавела»",
+            "en": "Vazha-Pshavela station"
+          },
+          "sources": [
+            {
+              "url": "https://georgianencyclopedia.ge/ka/form/19281",
+              "label": "Georgian Encyclopedia · თბილისის მეტროპოლიტენი"
+            },
+            {
+              "url": "https://tramvai.ge/history-of-metro/",
+              "label": "Tramvai.ge · Metro chronology"
+            },
+            {
+              "url": "https://ttc.com.ge/ka/history",
+              "label": "Tbilisi Transport Company · History"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "istanbul",
+      "name": {
+        "ru": "Стамбул",
+        "en": "Istanbul"
+      },
+      "country": {
+        "ru": "Турция",
+        "en": "Türkiye"
+      },
+      "lat": 41.0082,
+      "lon": 28.9784,
+      "summary": {
+        "ru": "Под куполом Святой Софии, у лавок на Золотом Роге, в вагоне между Галатой и Перой: каждый маршрут открывает другой слой города на Босфоре.",
+        "en": "Under the dome of Hagia Sophia, among the Golden Horn’s market stalls or aboard the train from Galata to Pera, each route reveals a different layer of the city on the Bosporus."
+      },
+      "journeys": [
+        {
+          "year": 537,
+          "title": {
+            "ru": "Купол, который будто парит",
+            "en": "A dome that seems to float"
+          },
+          "summary": {
+            "ru": "В Константинополе освящают новую Святую Софию. Взгляд поднимается от цветного мрамора к поясу окон. Византийскому историку Прокопию казалось, что здание само излучает свет.",
+            "en": "Constantinople dedicates its new Hagia Sophia. The eye travels from coloured marble up to a ring of windows. To the Byzantine historian Procopius, the light seemed to come from the building itself."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Название храма означает «Святая Премудрость». Новую церковь при императоре Юстиниане открыли 27 декабря 537 года.",
+                "en": "The name means ‘Holy Wisdom’. The new church commissioned by Emperor Justinian opened on 27 December 537."
+              },
+              "url": "https://www.metmuseum.org/de/essays/hagia-sophia-532-37",
+              "label": "The Met · Hagia Sophia, 532–37"
+            },
+            {
+              "text": {
+                "ru": "Архитекторы Анфимий из Тралл и Исидор из Милета использовали четыре изогнутых треугольника, паруса, для перехода к круглому основанию купола.",
+                "en": "Anthemius of Tralles and Isidore of Miletus used four curved triangles, called pendentives, to make the transition to the dome’s circular base."
+              },
+              "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/hagia-sophia",
+              "label": "The Met · Hagia Sophia, Byzantium and Islam"
+            },
+            {
+              "text": {
+                "ru": "Прокопий описывал, как дневной свет проникает в проёмы над арками и купол кажется подвешенным к небу.",
+                "en": "Procopius described daylight entering through openings above the arches and a dome that seemed suspended from the sky."
+              },
+              "url": "https://sourcebooks.web.fordham.edu/source/procop-deaed1.asp",
+              "label": "Fordham University · Procopius, On Buildings"
+            },
+            {
+              "text": {
+                "ru": "Первый купол обрушился в 558 году. К 562-му над храмом поднялся новый, более высокий.",
+                "en": "The first dome collapsed in 558. A taller one had replaced it by 562."
+              },
+              "url": "https://www.metmuseum.org/de/essays/hagia-sophia-532-37",
+              "label": "The Met · Hagia Sophia, 532–37"
+            }
+          ],
+          "daily": {
+            "ru": "Посмотрите на аркады. Некоторые из украшающих их мраморных колонн уже служили в античных зданиях. Для первых посетителей храма новое и древнее соседствовали в одном зале.",
+            "en": "Look at the arcades. Some of their marble columns had already stood in ancient buildings. For the first visitors, old and new shared the same hall."
+          },
+          "place": {
+            "ru": "Святая София, Константинополь",
+            "en": "Hagia Sophia, Constantinople"
+          },
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/de/essays/hagia-sophia-532-37",
+              "label": "The Met · Hagia Sophia, 532–37"
+            },
+            {
+              "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/where-in-the-world/posts/hagia-sophia",
+              "label": "The Met · Hagia Sophia, Byzantium and Islam"
+            },
+            {
+              "url": "https://sourcebooks.web.fordham.edu/source/procop-deaed1.asp",
+              "label": "Fordham University · Procopius, On Buildings"
+            }
+          ],
+          "historicalName": {
+            "ru": "Константинополь",
+            "en": "Constantinople"
+          },
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "Храм возвели на месте церкви, погибшей во время восстания «Ника» в 532 году.",
+                "en": "The church replaced one destroyed during the Nika revolt of 532."
+              },
+              "url": "https://www.metmuseum.org/de/essays/hagia-sophia-532-37",
+              "label": "The Met · Hagia Sophia, 532–37"
+            }
+          ]
+        },
+        {
+          "year": 1453,
+          "title": {
+            "ru": "Святая София меняет назначение",
+            "en": "Hagia Sophia takes on a new role"
+          },
+          "summary": {
+            "ru": "Константинополь переходит под власть османского султана Мехмеда II. Византийский собор Святой Софии становится императорской мечетью.",
+            "en": "Constantinople comes under Ottoman sultan Mehmed II. The Byzantine cathedral of Hagia Sophia becomes an imperial mosque."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Мехмед сделал завоёванный город новой столицей и начал перестраивать его.",
+                "en": "Mehmed made the conquered city his new capital and began a programme of rebuilding."
+              },
+              "url": "https://www.metmuseum.org/de/essays/the-art-of-the-ottomans-before-1600",
+              "label": "The Met · The Art of the Ottomans before 1600"
+            },
+            {
+              "text": {
+                "ru": "Дворец Топкапы ещё не возвышался над проливом. Его строительство началось в 1459 году.",
+                "en": "Topkapı Palace did not yet overlook the strait. Construction would begin in 1459."
+              },
+              "url": "https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire",
+              "label": "The Met · The Ottoman Empire"
+            },
+            {
+              "text": {
+                "ru": "При Мехмеде гавань снова стала важным центром торговли. Султан предоставил европейским купцам особые условия.",
+                "en": "Under Mehmed, the harbour regained importance as a trading centre. European merchants received special concessions."
+              },
+              "url": "https://www.metmuseum.org/it/essays/constantinople-after-1261",
+              "label": "The Met · Constantinople after 1261"
+            }
+          ],
+          "daily": {
+            "ru": "Жизнь старого города можно проследить по рукописям. Жители византийского происхождения передавали книги церковным деятелям и горожанам, сохраняя традицию после смены власти.",
+            "en": "Manuscripts tell another part of the story. Residents of Byzantine descent passed books on to clergy and fellow citizens, keeping traditions alive under a new government."
+          },
+          "place": {
+            "ru": "Святая София и исторический полуостров",
+            "en": "Hagia Sophia and the historic peninsula"
+          },
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/de/essays/the-art-of-the-ottomans-before-1600",
+              "label": "The Met · The Art of the Ottomans before 1600"
+            },
+            {
+              "url": "https://www.metmuseum.org/it/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-five/chapter-two/the-ottoman-empire",
+              "label": "The Met · The Ottoman Empire"
+            },
+            {
+              "url": "https://www.metmuseum.org/it/essays/constantinople-after-1261",
+              "label": "The Met · Constantinople after 1261"
+            }
+          ],
+          "historicalName": {
+            "ru": "Константинополь",
+            "en": "Constantinople"
+          }
+        },
+        {
+          "year": 1700,
+          "title": {
+            "ru": "Рынок за стеной",
+            "en": "A market behind the wall"
+          },
+          "summary": {
+            "ru": "На южном берегу Золотого Рога Новая мечеть стоит рядом с крытым рынком пряностей. Знакомой открытой площади у Галатского моста пока нет: от пристаней комплекс отделяют стены.",
+            "en": "On the south bank of the Golden Horn, the New Mosque stands beside a covered spice market. The open square familiar from Galata Bridge does not yet exist. Walls separate the precinct from the docks."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Строительство началось при Сафие-султан. После долгого перерыва его завершили в 1660-х годах под покровительством Турхан-султан.",
+                "en": "Safiye Sultan began the project. After a long interruption, Turhan Sultan oversaw its completion in the 1660s."
+              },
+              "url": "https://www.archnet.org/sites/2030?media_content_id=33868",
+              "label": "Archnet · Yeni Valide Mosque"
+            },
+            {
+              "text": {
+                "ru": "В комплекс входили также школа, лавки и общественные фонтаны.",
+                "en": "The complex also included a school, shops and public fountains."
+              },
+              "url": "https://www.archnet.org/sites/2030?media_content_id=33868",
+              "label": "Archnet · Yeni Valide Mosque"
+            },
+            {
+              "text": {
+                "ru": "Галатский мост появится на этом участке Золотого Рога в 1845 году.",
+                "en": "Galata Bridge would span this part of the Golden Horn in 1845."
+              },
+              "url": "https://www.archnet.org/sites/2030?media_content_id=33868",
+              "label": "Archnet · Yeni Valide Mosque"
+            },
+            {
+              "text": {
+                "ru": "Доходы от рынка предназначались для покрытия расходов Новой мечети.",
+                "en": "The market was designed to generate income to cover the costs of the New Mosque."
+              },
+              "url": "https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/misir-carsisi",
+              "label": "Türkiye Kültür Portalı · Mısır Çarşısı"
+            }
+          ],
+          "daily": {
+            "ru": "За покупками на Египетский базар обычно входят прямо с улицы. За поворотом торгового ряда открывается второе крыло: в плане рынок похож на букву Г.",
+            "en": "Shoppers usually enter the Egyptian Bazaar straight from the street. Turn a corner inside and the second wing comes into view: the market has an L-shaped plan."
+          },
+          "place": {
+            "ru": "Эминёню, Новая мечеть и Египетский базар",
+            "en": "Eminönü, the New Mosque and the Egyptian Bazaar"
+          },
+          "sources": [
+            {
+              "url": "https://www.archnet.org/sites/2030?media_content_id=33868",
+              "label": "Archnet · Yeni Valide Mosque"
+            },
+            {
+              "url": "https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/misir-carsisi",
+              "label": "Türkiye Kültür Portalı · Mısır Çarşısı"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Новая кромка берега",
+            "en": "A new shoreline"
+          },
+          "summary": {
+            "ru": "У Сиркеджи и Сарайбурну достраивают причальные набережные. Противоположный берег, у Галаты, преобразился несколькими годами раньше.",
+            "en": "New quays are being completed at Sirkeci and Sarayburnu. Across the water, the Galata waterfront had already changed a few years earlier."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Набережную Галаты достроили в 1895 году, расширив берег за счёт насыпного грунта.",
+                "en": "Galata’s quay was completed in 1895 on land reclaimed from the water."
+              },
+              "url": "https://istanbultarihi.ist/11-istanbulun-uzun-asri-dunya-ve-turkiye-olceginde",
+              "label": "History of Istanbul · İstanbul’un Uzun Asrı"
+            },
+            {
+              "text": {
+                "ru": "Работы в Сиркеджи задержались после обрушения части набережной в 1896 году.",
+                "en": "Work at Sirkeci was delayed when part of the quay collapsed in 1896."
+              },
+              "url": "https://istanbultarihi.ist/11-istanbulun-uzun-asri-dunya-ve-turkiye-olceginde",
+              "label": "History of Istanbul · İstanbul’un Uzun Asrı"
+            },
+            {
+              "text": {
+                "ru": "Городская хроника относит начало работы причалов Галаты и Сиркеджи к 1900 году.",
+                "en": "The city chronicle records the Galata and Sirkeci quays entering service in 1900."
+              },
+              "url": "https://istanbultarihi.ist/assets/uploads/pdf/istanbul-kronolojisi-372.pdf#page=28",
+              "label": "History of Istanbul · İstanbul Kronolojisi"
+            }
+          ],
+          "daily": {
+            "ru": "У трамвайного билета появилось второе назначение. В городской хронике за этот год отмечено, что с билетом трамвайной компании разрешили бесплатно входить в сад Таксим.",
+            "en": "A tram ticket has a second use. The city chronicle for this year records that holders of tram company tickets could enter Taksim Garden free of charge."
+          },
+          "place": {
+            "ru": "Набережные Сиркеджи и Сарайбурну",
+            "en": "Sirkeci and Sarayburnu quays"
+          },
+          "sources": [
+            {
+              "url": "https://istanbultarihi.ist/11-istanbulun-uzun-asri-dunya-ve-turkiye-olceginde",
+              "label": "History of Istanbul · İstanbul’un Uzun Asrı"
+            },
+            {
+              "url": "https://istanbultarihi.ist/assets/uploads/pdf/istanbul-kronolojisi-372.pdf#page=28",
+              "label": "History of Istanbul · İstanbul Kronolojisi"
+            }
+          ]
+        },
+        {
+          "year": 1923,
+          "title": {
+            "ru": "Столица уезжает в Анкару",
+            "en": "The capital moves to Ankara"
+          },
+          "summary": {
+            "ru": "В октябре столицей становится Анкара. У Стамбула остаётся свой ежедневный маршрут: от Галаты вверх к Пере, по подземной дороге, которая старше самой республики.",
+            "en": "Ankara becomes the capital in October. Istanbul keeps a daily rhythm of its own: uphill from Galata to Pera on an underground railway older than the republic itself."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Фуникулёр перевозит пассажиров с 1875 года. Идею предложил французский инженер Эжен Анри Гаван.",
+                "en": "The funicular has carried passengers since 1875. French engineer Eugène Henri Gavand proposed the idea."
+              },
+              "url": "https://iett.istanbul/icerik/Tunnel",
+              "label": "İETT · Tünel"
+            },
+            {
+              "text": {
+                "ru": "Закон о столице принят 13 октября. Республику провозгласили 29 октября того же года.",
+                "en": "The law naming the capital passed on 13 October. The republic was proclaimed on 29 October that year."
+              },
+              "url": "https://www.ankara.bel.tr/ankara/ankara-nin-kisa-tarihi",
+              "label": "Ankara Metropolitan Municipality · Ankara’nın Kısa Tarihi"
+            }
+          ],
+          "daily": {
+            "ru": "Вместо подъёма по крутым улицам можно спуститься в вагон «Тюнеля». Его ранняя система работала на паровой тяге. Электрификация ещё далеко впереди.",
+            "en": "Rather than climb the steep streets, passengers can board the Tünel funicular. Its early machinery ran on steam. Electrification still lies decades ahead."
+          },
+          "place": {
+            "ru": "Галата, Пера и фуникулёр «Тюнель»",
+            "en": "Galata, Pera and the Tünel funicular"
+          },
+          "sources": [
+            {
+              "url": "https://iett.istanbul/icerik/Tunnel",
+              "label": "İETT · Tünel"
+            },
+            {
+              "url": "https://www.ankara.bel.tr/ankara/ankara-nin-kisa-tarihi",
+              "label": "Ankara Metropolitan Municipality · Ankara’nın Kısa Tarihi"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Под площадью Таксим",
+            "en": "Beneath Taksim Square"
+          },
+          "summary": {
+            "ru": "От Таксима поезда новой линии уходят на север, в сторону Левента. Сегодняшняя длинная ветка метро начиналась с короткого участка.",
+            "en": "The new line carries passengers north from Taksim towards Levent. What is now a long metro corridor began with a short section."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Строительство линии началось в 1992 году. Первый участок открылся 16 сентября 2000 года.",
+                "en": "Construction of the line began in 1992. The first section opened on 16 September 2000."
+              },
+              "url": "https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=M2",
+              "label": "Metro İstanbul · M2"
+            },
+            {
+              "text": {
+                "ru": "Станцию «Шишхане» к югу от Таксима открыли в 2009 году.",
+                "en": "Şişhane station, south of Taksim, opened in 2009."
+              },
+              "url": "https://www.aa.com.tr/tr/gundem/imamoglunun-metroyla-ilgili-sozlerine-ak-partili-meclis-uyelerinden-tepki/2784790",
+              "label": "Anadolu Ajansı · İstanbul metrosu"
+            }
+          ],
+          "daily": {
+            "ru": "Для пассажира 2000 года Таксим был концом линии. Продолжить поездку на юг до Шишхане на этом же поезде было ещё нельзя.",
+            "en": "For a rider in 2000, Taksim was the end of the line. Staying on the same train south to Şişhane was not yet an option."
+          },
+          "place": {
+            "ru": "Площадь Таксим и линия M2",
+            "en": "Taksim Square and the M2 line"
+          },
+          "sources": [
+            {
+              "url": "https://www.metro.istanbul/en/Hatlarimiz/HatDetay?hat=M2",
+              "label": "Metro İstanbul · M2"
+            },
+            {
+              "url": "https://www.metro.istanbul/en/Home/Tarihce",
+              "label": "Metro İstanbul · History"
+            },
+            {
+              "url": "https://www.aa.com.tr/tr/gundem/imamoglunun-metroyla-ilgili-sozlerine-ak-partili-meclis-uyelerinden-tepki/2784790",
+              "label": "Anadolu Ajansı · İstanbul metrosu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cairo",
+      "name": {
+        "ru": "Каир",
+        "en": "Cairo"
+      },
+      "country": {
+        "ru": "Египет",
+        "en": "Egypt"
+      },
+      "lat": 30.0444,
+      "lon": 31.2357,
+      "summary": {
+        "ru": "Один Каир вырастает рядом с Фустатом, другой выходит к площади Исмаилия и через Нил в Гизу. Между ними купеческий двор, типография и музей, где витрины наполняют задолго до открытия.",
+        "en": "One Cairo grows beside Fustat, another reaches Ismailia Square and crosses the Nile into Giza. In between lie a merchants’ courtyard, a printing press and a museum filling its cases long before opening day."
+      },
+      "journeys": [
+        {
+          "year": 969,
+          "title": {
+            "ru": "Город рядом с городом",
+            "en": "A city beside a city"
+          },
+          "summary": {
+            "ru": "К северу от Фустата Джавхар ас-Сикилли закладывает для Фатимидов новый город. Это начало Каира. Прежний город продолжает жить по соседству, а переезд халифа ещё впереди.",
+            "en": "North of Fustat, Jawhar al-Siqilli lays out a new city for the Fatimids. This is the beginning of Cairo. The older settlement continues next door, and the caliph has yet to move here."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 969 году Фатимиды завоевали Египет и основали город к северу от Фустата.",
+                "en": "The Fatimids conquered Egypt in 969 and founded a city north of Fustat."
+              },
+              "url": "https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/",
+              "label": "Ministry of Tourism and Antiquities · Fatimids"
+            },
+            {
+              "text": {
+                "ru": "Название Аль-Кахира означает «Победоносная». Главная ось прямоугольного города шла с севера на юг.",
+                "en": "Al-Qahira means ‘the Victorious’. The main axis of the rectangular city ran from north to south."
+              },
+              "url": "https://egymonuments.gov.eg/collections/historical-cairo/",
+              "label": "Ministry of Tourism and Antiquities · Historical Cairo"
+            },
+            {
+              "text": {
+                "ru": "Первые стены сложили из сырцового кирпича. Расширять и перестраивать их в камне начали больше века спустя.",
+                "en": "The first walls were mudbrick. Work to expand them and rebuild in stone began more than a century later."
+              },
+              "url": "https://egymonuments.gov.eg/en/monuments/the-walls-of-cairo",
+              "label": "Ministry of Tourism and Antiquities · The Walls of Cairo"
+            },
+            {
+              "text": {
+                "ru": "Каир стал столицей Фатимидского халифата в 973 году. Основание города и перенос столицы разделяют четыре года.",
+                "en": "Cairo became the Fatimid capital in 973, four years after the city was founded."
+              },
+              "url": "https://www.metmuseum.org/es/essays/the-art-of-the-fatimid-period-909-1171",
+              "label": "The Met · The Art of the Fatimid Period"
+            }
+          ],
+          "daily": {
+            "ru": "За пределами нового города ищите мастерские Фустата. В эпоху Фатимидов здесь изготовляли посуду из глины и стекла, резали дерево и горный хрусталь.",
+            "en": "Look beyond the new city to Fustat’s workshops. Under the Fatimids, its craftspeople made pottery and glassware and carved wood and rock crystal."
+          },
+          "place": {
+            "ru": "Фустат и территория будущей улицы Аль-Муизз",
+            "en": "Fustat and the site of today’s al-Muizz Street"
+          },
+          "sources": [
+            {
+              "url": "https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/",
+              "label": "Ministry of Tourism and Antiquities · Fatimids"
+            },
+            {
+              "url": "https://egymonuments.gov.eg/collections/historical-cairo/",
+              "label": "Ministry of Tourism and Antiquities · Historical Cairo"
+            },
+            {
+              "url": "https://egymonuments.gov.eg/en/monuments/the-walls-of-cairo",
+              "label": "Ministry of Tourism and Antiquities · The Walls of Cairo"
+            },
+            {
+              "url": "https://www.metmuseum.org/es/essays/the-art-of-the-fatimid-period-909-1171",
+              "label": "The Met · The Art of the Fatimid Period"
+            }
+          ],
+          "historicalName": {
+            "ru": "Аль-Кахира",
+            "en": "Al-Qahira"
+          },
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В 970 году Джавхар распорядился построить мечеть Аль-Азхар. В 969 году её ещё нет на городских улицах.",
+                "en": "Jawhar commissioned al-Azhar Mosque in 970. In 969 it was not yet part of the cityscape."
+              },
+              "url": "https://egymonuments.gov.eg/collections/historical-cairo/",
+              "label": "Ministry of Tourism and Antiquities · Historical Cairo"
+            }
+          ]
+        },
+        {
+          "year": 1517,
+          "title": {
+            "ru": "Над лавками живут люди",
+            "en": "Life above the storerooms"
+          },
+          "summary": {
+            "ru": "Мамлюкский султанат уступает место османской власти. В торговом Каире остаётся здание недавнего султанского проекта: викала аль-Гури, караван-сарай, над которым устроены жилые квартиры.",
+            "en": "Ottoman rule replaces the Mamluk sultanate. A recent sultan’s building still stands in commercial Cairo: the Wikala al-Ghuri, a caravanserai with homes above it."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1517 году Египет стал провинцией Османской империи.",
+                "en": "Egypt became a province of the Ottoman Empire in 1517."
+              },
+              "url": "https://www.metmuseum.org/de/toah/ht/08/afe",
+              "label": "The Met · Egypt, 1400–1600"
+            },
+            {
+              "text": {
+                "ru": "Караван-сарай построили в 1504–1505 годах. Доход от него шёл на содержание соседнего мемориального комплекса.",
+                "en": "Built in 1504–05, the caravanserai generated income for the neighbouring funerary complex."
+              },
+              "url": "https://www.archnet.org/sites/4258",
+              "label": "Archnet · Wakala Qansuh al-Ghawri"
+            },
+            {
+              "text": {
+                "ru": "Нижние два этажа здания сложены из камня, три верхних из кирпича.",
+                "en": "The two lower storeys are built of stone and the three above them of brick."
+              },
+              "url": "https://www.archnet.org/sites/4258",
+              "label": "Archnet · Wakala Qansuh al-Ghawri"
+            }
+          ],
+          "daily": {
+            "ru": "Во дворе пути расходятся. Вьючных животных оставляют внизу, товары хранят в сводчатых помещениях, а в квартиры ведут лестницы на верхних этажах.",
+            "en": "Routes diverge in the courtyard. Pack animals stay below, goods are stored in vaulted rooms and stairs lead to the homes above."
+          },
+          "place": {
+            "ru": "Викала аль-Гури, исторический Каир",
+            "en": "Wikala al-Ghuri, historic Cairo"
+          },
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/de/toah/ht/08/afe",
+              "label": "The Met · Egypt, 1400–1600"
+            },
+            {
+              "url": "https://www.archnet.org/sites/4258",
+              "label": "Archnet · Wakala Qansuh al-Ghawri"
+            }
+          ]
+        },
+        {
+          "year": 1800,
+          "title": {
+            "ru": "Розеттский камень в печати",
+            "en": "The Rosetta Stone in print"
+          },
+          "summary": {
+            "ru": "Каир находится под французской оккупацией. В местной типографии готовят научный журнал, а учёные пытаются понять надписи на камне, найденном в прошлом году близ Розетты.",
+            "en": "Cairo is under French occupation. A local press produces a scholarly journal while researchers try to understand inscriptions on a stone found the previous year near Rosetta."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1800 году Марсель опубликовал уточнения о Розеттском камне в третьем томе журнала La Décade égyptienne.",
+                "en": "In 1800 Marcel published details of the Rosetta Stone in volume three of La Décade égyptienne."
+              },
+              "url": "https://gallica.bnf.fr/accueil/fr/html/la-pierre-de-rosette",
+              "label": "Bibliothèque nationale de France · La pierre de Rosette"
+            },
+            {
+              "text": {
+                "ru": "Основанный в 1798 году Институт Египта располагался в нескольких дворцах с садами и прудами близ Нила.",
+                "en": "Founded in 1798, the Institute of Egypt occupied several palaces with gardens and ponds near the Nile."
+              },
+              "url": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/03-the-institute-of-egypt/",
+              "label": "Linda Hall Library · The Institute of Egypt"
+            },
+            {
+              "text": {
+                "ru": "Журнал института и газета для участников экспедиции были разными изданиями. Газета продолжала выходить и в 1801 году.",
+                "en": "The institute journal and the newspaper for the expedition were separate publications. The newspaper continued into 1801."
+              },
+              "url": "https://gallica.bnf.fr/accueil/fr/html/lexpedition-degypte-et-la-naissance-de-linstitut-degypte?mode=desktop",
+              "label": "Bibliothèque nationale de France · L’Institut d’Égypte"
+            }
+          ],
+          "daily": {
+            "ru": "Загляните в печатный выпуск. Сведения о находке появляются в примечании директора каирской типографии Жана-Жозефа Марселя, а не на обложке.",
+            "en": "Look inside the printed volume. Information about the find appears in a note by Jean-Joseph Marcel, director of the Cairo printing press, rather than on the cover."
+          },
+          "place": {
+            "ru": "Институт Египта в Каире",
+            "en": "Institute of Egypt, Cairo"
+          },
+          "sources": [
+            {
+              "url": "https://gallica.bnf.fr/accueil/fr/html/la-pierre-de-rosette",
+              "label": "Bibliothèque nationale de France · La pierre de Rosette"
+            },
+            {
+              "url": "https://www.lindahall.org/experience/digital-exhibitions/napoleon-and-the-scientific-expedition-to-egypt/03-the-institute-of-egypt/",
+              "label": "Linda Hall Library · The Institute of Egypt"
+            },
+            {
+              "url": "https://gallica.bnf.fr/accueil/fr/html/lexpedition-degypte-et-la-naissance-de-linstitut-degypte?mode=desktop",
+              "label": "Bibliothèque nationale de France · L’Institut d’Égypte"
+            },
+            {
+              "url": "https://heritage.bnf.fr/bibliothequesorient/en/description-egypt",
+              "label": "Bibliothèque nationale de France · Description of Egypt"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Витрины до открытия",
+            "en": "Display cases before opening day"
+          },
+          "summary": {
+            "ru": "На площади Исмаилия музейщики расставляют первые экспонаты в новом здании. До официального открытия ещё два года. Коллекции древностей переезжают из дворца в Гизе.",
+            "en": "On Ismailia Square, curators are placing the first objects in a new museum. The public opening is still two years away. The antiquities are moving from a palace in Giza."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "7 мая 1900 года в витрины положили первые предметы. Научную работу по устройству экспозиции возглавил Гастон Масперо.",
+                "en": "The first objects went into the cases on 7 May 1900. Gaston Maspero oversaw the scholarly work of arranging the collection."
+              },
+              "url": "https://egyptianmuseumcairo.eg/history-of-the-egyptian-museum/",
+              "label": "Egyptian Museum · History"
+            },
+            {
+              "text": {
+                "ru": "На северной стороне площади здание начали строить в 1897 году. Музей открыли в 1902-м.",
+                "en": "Work on the building on the north side of the square began in 1897. The museum opened in 1902."
+              },
+              "url": "https://egyptianmuseumcairo.eg/how-to-get-to-the-egyptian-museum/",
+              "label": "Egyptian Museum · Tahrir Square"
+            },
+            {
+              "text": {
+                "ru": "Первый пробный рейс каирского трамвая состоялся в 1896 году.",
+                "en": "Cairo’s first tram trial took place in 1896."
+              },
+              "url": "https://egyptianstreets.com/2019/08/01/a-quick-run-down-of-cairos-demolished-heliopolis-tram/",
+              "label": "Egyptian Streets · Tram history"
+            }
+          ],
+          "daily": {
+            "ru": "Пока публика ждёт открытия, по Каиру уже ходят трамваи. Площадь Атаба служит узлом, откуда линии расходятся в разные части города.",
+            "en": "While the public waits for the opening, trams are already running across Cairo. Ataba Square serves as a hub for lines heading to different districts."
+          },
+          "place": {
+            "ru": "Египетский музей на площади Исмаилия, ныне Тахрир",
+            "en": "Egyptian Museum on Ismailia Square, now Tahrir Square"
+          },
+          "sources": [
+            {
+              "url": "https://egyptianmuseumcairo.eg/history-of-the-egyptian-museum/",
+              "label": "Egyptian Museum · History"
+            },
+            {
+              "url": "https://egyptianmuseumcairo.eg/how-to-get-to-the-egyptian-museum/",
+              "label": "Egyptian Museum · Tahrir Square"
+            },
+            {
+              "url": "https://egyptianstreets.com/2019/08/01/a-quick-run-down-of-cairos-demolished-heliopolis-tram/",
+              "label": "Egyptian Streets · Tram history"
+            },
+            {
+              "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=353146",
+              "label": "Ahram Online · Cairo’s trams"
+            }
+          ]
+        },
+        {
+          "year": 1952,
+          "title": {
+            "ru": "Площадь ещё не зовут Тахрир",
+            "en": "Before the name Tahrir"
+          },
+          "summary": {
+            "ru": "Во время революции 1952 года площадь у Египетского музея официально всё ещё носит имя хедива Исмаила. Новое название появится позже, как и республика.",
+            "en": "During the 1952 revolution, the square beside the Egyptian Museum still officially bears the name of Khedive Ismail. Both a new name and a republic lie ahead."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Движение «Свободные офицеры» возглавило революцию 1952 года.",
+                "en": "The Free Officers movement led the 1952 revolution."
+              },
+              "url": "https://sis.gov.eg/en/egyptians-abroad-portal/our-egyptian-identity/egypt-s-modern-history/",
+              "label": "Egypt State Information Service · Modern history"
+            },
+            {
+              "text": {
+                "ru": "После отстранения короля Фарука республику провозгласили в июне 1953 года. Первым президентом стал Мухаммед Нагиб.",
+                "en": "After King Farouk’s removal, Egypt was proclaimed a republic in June 1953. Mohamed Naguib became its first president."
+              },
+              "url": "https://sis.gov.eg/en/egypt/egyptian-figures/mohamed-naguib",
+              "label": "Egypt State Information Service · Mohamed Naguib"
+            },
+            {
+              "text": {
+                "ru": "По истории площади, опубликованной Египетским музеем, её официально переименовали в Тахрир в 1954 году.",
+                "en": "The Egyptian Museum’s history of the square dates its official renaming as Tahrir to 1954."
+              },
+              "url": "https://egyptianmuseumcairo.eg/how-to-get-to-the-egyptian-museum/",
+              "label": "Egyptian Museum · Tahrir Square"
+            }
+          ],
+          "daily": {
+            "ru": "Попробуйте сориентироваться по музею: он уже полвека стоит у северной стороны площади. Знакомой гостиницы «Нил Хилтон» в этом пейзаже ещё нет.",
+            "en": "Use the museum to get your bearings. It has stood on the north side of the square for half a century. The familiar Nile Hilton is not yet part of the view."
+          },
+          "place": {
+            "ru": "Площадь Исмаилия, будущая площадь Тахрир",
+            "en": "Ismailia Square, later Tahrir Square"
+          },
+          "sources": [
+            {
+              "url": "https://sis.gov.eg/en/egyptians-abroad-portal/our-egyptian-identity/egypt-s-modern-history/",
+              "label": "Egypt State Information Service · Modern history"
+            },
+            {
+              "url": "https://sis.gov.eg/en/egypt/egyptian-figures/mohamed-naguib",
+              "label": "Egypt State Information Service · Mohamed Naguib"
+            },
+            {
+              "url": "https://egyptianmuseumcairo.eg/how-to-get-to-the-egyptian-museum/",
+              "label": "Egyptian Museum · Tahrir Square"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Дальше Каирского университета",
+            "en": "Beyond Cairo University"
+          },
+          "summary": {
+            "ru": "На западном берегу Нила метро идёт всё дальше в Гизу. Теперь можно остаться в вагоне у Каирского университета и проехать ещё три станции.",
+            "en": "On the west bank of the Nile, the metro pushes farther into Giza. Riders can now stay on board at Cairo University and continue for another three stops."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Участок до университета открылся в 1999 году, а продление на 2,7 километра в сторону Гизы в 2000-м.",
+                "en": "The section to the university opened in 1999. A further 2.7 kilometres into Giza followed in 2000."
+              },
+              "url": "https://www.nat.gov.eg/LocationActivity.aspx?id=78",
+              "label": "National Authority for Tunnels · Line 2"
+            },
+            {
+              "text": {
+                "ru": "До будущей конечной «Эль-Муниб» пассажирские поезда доедут только в 2005 году.",
+                "en": "Passenger service would not reach the future terminus at El Mounib until 2005."
+              },
+              "url": "https://www.cairometro.gov.eg/en/operations/2",
+              "label": "Cairo Metro · Second Line"
+            }
+          ],
+          "daily": {
+            "ru": "Путь из центра соединяет площадь Тахрир с университетским районом. На новом участке поезд выходит на поверхность, и за окном снова видны улицы.",
+            "en": "From the centre, the route connects Tahrir Square to the university district. On the new stretch, the tracks run at ground level and the streets come back into view."
+          },
+          "place": {
+            "ru": "Линия 2 от Каирского университета до «Умм-эль-Мисрийин» в Гизе",
+            "en": "Line 2 from Cairo University to Omm El Masryeen in Giza"
+          },
+          "sources": [
+            {
+              "url": "https://www.nat.gov.eg/LocationActivity.aspx?id=78",
+              "label": "National Authority for Tunnels · Line 2"
+            },
+            {
+              "url": "https://www.cairometro.gov.eg/en/operations/2",
+              "label": "Cairo Metro · Second Line"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dubai",
+      "name": {
+        "ru": "Дубай",
+        "en": "Dubai"
+      },
+      "country": {
+        "ru": "ОАЭ",
+        "en": "United Arab Emirates"
+      },
+      "lat": 25.2048,
+      "lon": 55.2708,
+      "summary": {
+        "ru": "Сначала важен вид с воды: где пристать паруснику и на каком берегу искать контору. Потом меняется точка обзора: из окна самолёта и с высоты 124-го этажа город выглядит совсем иначе.",
+        "en": "Start at water level, finding a berth for a sailing boat or an office by the ferry landing. Then change perspective: see the city from an aircraft window and from the 124th floor."
+      },
+      "journeys": [
+        {
+          "year": 1833,
+          "title": {
+            "ru": "До великого порта",
+            "en": "Before the great port"
+          },
+          "summary": {
+            "ru": "У естественной гавани поселяется группа из племени Бани-Яс во главе с семьёй Аль Мактум. Дата важна для истории династии, но жизнь на берегу началась гораздо раньше.",
+            "en": "A group from the Bani Yas tribe led by the Al Maktoum family settles by a natural harbour. The date marks a turning point for the dynasty, not the beginning of life along the shore."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Государственный портал ОАЭ связывает поселение группы Бани-Яс у бухты с 1833 годом.",
+                "en": "The UAE government dates the arrival of this Bani Yas group at the Creek to 1833."
+              },
+              "url": "https://u.ae/en/about-the-uae/the-seven-emirates/dubai",
+              "label": "UAE Government · Dubai"
+            },
+            {
+              "text": {
+                "ru": "Музей форта Аль-Фахиди относит его первую башню предположительно к 1787 году, задолго до этого переселения.",
+                "en": "The fort’s museum tentatively dates its first tower to 1787, well before that migration."
+              },
+              "url": "https://alfahidifort.dubaiculture.gov.ae/en",
+              "label": "Dubai Culture · Al Fahidi Fort"
+            }
+          ],
+          "daily": {
+            "ru": "Пропитание здесь даёт море. В начале XIX века жители ловили рыбу и добывали жемчуг, а удобная стоянка позволяла принимать торговые суда.",
+            "en": "In the early nineteenth century, fishing and pearl diving provided livelihoods. The sheltered anchorage also made room for trading vessels."
+          },
+          "place": {
+            "ru": "Бухта Дубай-Крик и район форта Аль-Фахиди",
+            "en": "Dubai Creek and the area around Al Fahidi Fort"
+          },
+          "sources": [
+            {
+              "url": "https://u.ae/en/about-the-uae/the-seven-emirates/dubai",
+              "label": "UAE Government · Dubai"
+            },
+            {
+              "url": "https://alfahidifort.dubaiculture.gov.ae/en",
+              "label": "Dubai Culture · Al Fahidi Fort"
+            },
+            {
+              "url": "https://history.hsbc.com/exhibitions/from-pearls-to-ports",
+              "label": "HSBC History · From Pearls to Ports"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Паруса под ветровыми башнями",
+            "en": "Sails below the wind towers"
+          },
+          "summary": {
+            "ru": "У Дубай-Крик встречаются два силуэта старого города: мачты торговых судов и ветровые башни домов Аль-Фахиди. На рубеже веков торговля становится основой городской экономики.",
+            "en": "Two silhouettes meet along Dubai Creek: the masts of trading vessels and the wind towers of Al Fahidi. At the turn of the century, trade is becoming central to the town’s economy."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В истории дубайской таможни бухта фигурирует как Хор-Дубай. Здесь швартовались традиционные суда доу.",
+                "en": "The customs authority’s history calls the Creek Khor Dubai and describes its berths for traditional dhows."
+              },
+              "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Sustainability/SustainabilityReport2008.pdf#page=5",
+              "label": "Dubai Customs · Sustainability Report 2008, p. 5"
+            },
+            {
+              "text": {
+                "ru": "Многие сохранившиеся постройки Аль-Фахиди относятся к концу XIX века.",
+                "en": "Many surviving buildings in Al Fahidi date to the late nineteenth century."
+              },
+              "url": "https://www.visitdubai.com/en/-/media/Files/guides/dubai-mini-guide-04-cultural-explorer.pdf#page=13",
+              "label": "Visit Dubai · Cultural Explorer"
+            },
+            {
+              "text": {
+                "ru": "Для ветровых башен использовали в том числе гипс, тик и пальмовую древесину.",
+                "en": "Materials used for the wind towers included gypsum, teak and palm wood."
+              },
+              "url": "https://www.visitdubai.com/en/places-to-visit/dubai-old-town/al-fahidi-historical-neighbourhood",
+              "label": "Visit Dubai · Al Fahidi"
+            }
+          ],
+          "daily": {
+            "ru": "Часть грузов приходила по суше. Но именно у бухты, где могли причаливать многочисленные парусники, сосредотачивалась работа таможни.",
+            "en": "Some goods arrived overland, but customs work centred on the Creek, where large numbers of wooden sailing vessels could dock."
+          },
+          "place": {
+            "ru": "Берег Бур-Дубая и квартал Аль-Фахиди",
+            "en": "The Bur Dubai waterfront and Al Fahidi"
+          },
+          "sources": [
+            {
+              "url": "https://www.dubaicustoms.gov.ae/en/OpenData/Sustainability/SustainabilityReport2008.pdf#page=5",
+              "label": "Dubai Customs · Sustainability Report 2008, p. 5"
+            },
+            {
+              "url": "https://www.visitdubai.com/en/-/media/Files/guides/dubai-mini-guide-04-cultural-explorer.pdf#page=13",
+              "label": "Visit Dubai · Cultural Explorer"
+            },
+            {
+              "url": "https://www.visitdubai.com/en/places-to-visit/dubai-old-town/al-fahidi-historical-neighbourhood",
+              "label": "Visit Dubai · Al Fahidi"
+            }
+          ]
+        },
+        {
+          "year": 1950,
+          "title": {
+            "ru": "Банк у причала",
+            "en": "A bank by the ferry landing"
+          },
+          "summary": {
+            "ru": "В Дейре отделение банка проще всего найти по причалу. В бывшей торговой лавке со складом работает команда, которую в этом году запечатлели на групповом снимке.",
+            "en": "On the Deira waterfront, the ferry landing is a landmark for finding the bank. The branch occupies a former shop and warehouse. This year its staff posed for a photograph that survives in the archive."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На самом раннем из сохранившихся групповых снимков дубайского отделения, датированном 1950 годом, управляющий Л. Дж. Маклей сидит третьим слева.",
+                "en": "In the bank’s earliest surviving Dubai staff photograph, dated 1950, manager L. J. McLeay sits in the third chair from the left."
+              },
+              "url": "https://history.hsbc.com/exhibitions/from-pearls-to-ports",
+              "label": "HSBC History · From Pearls to Ports"
+            },
+            {
+              "text": {
+                "ru": "Отремонтированная лавка приняла первых клиентов в октябре 1946 года.",
+                "en": "The converted shop opened for business in October 1946."
+              },
+              "url": "https://history.hsbc.com/exhibitions/from-pearls-to-ports",
+              "label": "HSBC History · From Pearls to Ports"
+            },
+            {
+              "text": {
+                "ru": "На другой берег, в Бур-Дубай, отделение переехало лишь в 1954 году.",
+                "en": "The branch did not move across the Creek to Bur Dubai until 1954."
+              },
+              "url": "https://history.hsbc.com/collections/global-archives/hsbc-bank-middle-east-bbme/records-relating-to-communities/1831476-photograph-of-dubai-creek-looking-across-the-water-towards-deira-trucial-states-uae",
+              "label": "HSBC Archives · Dubai Creek, 1952"
+            }
+          ],
+          "daily": {
+            "ru": "Между Дейрой и Бур-Дубаем снуют небольшие лодки абра. Место у переправы удобно для конторы, работающей с местными торговцами.",
+            "en": "Small boats called abras shuttle between Deira and Bur Dubai. A landing is a useful neighbour for an office serving local traders."
+          },
+          "place": {
+            "ru": "Дейра, причал у Дубай-Крик",
+            "en": "Deira, by the Dubai Creek ferry landing"
+          },
+          "sources": [
+            {
+              "url": "https://history.hsbc.com/exhibitions/from-pearls-to-ports",
+              "label": "HSBC History · From Pearls to Ports"
+            },
+            {
+              "url": "https://history.hsbc.com/collections/global-archives/hsbc-bank-middle-east-bbme/records-relating-to-communities/1831476-photograph-of-dubai-creek-looking-across-the-water-towards-deira-trucial-states-uae",
+              "label": "HSBC Archives · Dubai Creek, 1952"
+            },
+            {
+              "url": "https://www.thenationalnews.com/uae/heritage/dubai-creek-the-making-of-sheikh-rashid-s-first-mega-project-1.915365",
+              "label": "The National · Dubai Creek"
+            }
+          ]
+        },
+        {
+          "year": 1971,
+          "title": {
+            "ru": "У флагштока в Джумейре",
+            "en": "At the flagpole in Jumeirah"
+          },
+          "summary": {
+            "ru": "В Дубае представители шести эмиратов собираются в Джумейре. Рядом с Домом Союза впервые поднимают флаг нового государства, Объединённых Арабских Эмиратов.",
+            "en": "Representatives of six emirates gather in Dubai’s Jumeirah district. Beside Union House, the flag of the new United Arab Emirates rises for the first time."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "2 декабря в Дубае подписали временную конституцию федерации. Умм-эль-Кайвайн представлял наследный принц.",
+                "en": "The federation’s interim constitution was signed in Dubai on 2 December. The crown prince represented Umm Al Quwain."
+              },
+              "url": "https://u.ae/en/about-the-uae/the-uae-government/government-leaders/h-h-sheikh-mohammed-bin-rashid-al-maktoum",
+              "label": "UAE Government · Formation of the UAE"
+            },
+            {
+              "text": {
+                "ru": "На архивных снимках у флага собрались шейх Заид и другие правители.",
+                "en": "Archive photographs show Sheikh Zayed and the other rulers gathered around the flag."
+              },
+              "url": "https://www.thenationalnews.com/uae/uae-at-50/2021/11/15/how-the-uae-was-formed-in-pictures/",
+              "label": "The National · How the UAE was formed"
+            },
+            {
+              "text": {
+                "ru": "Исторический Дом Союза сохранили на территории современного музея Этихад.",
+                "en": "The original Union House survives within the grounds of today’s Etihad Museum."
+              },
+              "url": "https://www.visitdubai.com/en/places-to-visit/etihad-museum",
+              "label": "Visit Dubai · Etihad Museum"
+            }
+          ],
+          "daily": {
+            "ru": "В эфир попадает часть заседания, не предназначенная для слушателей. По британским дипломатическим сообщениям, кто-то забыл выключить радиомикрофон.",
+            "en": "Part of the meeting unexpectedly reaches radio listeners. British diplomatic accounts say a microphone was accidentally left on."
+          },
+          "place": {
+            "ru": "Дом Союза в Джумейре",
+            "en": "Union House, Jumeirah"
+          },
+          "sources": [
+            {
+              "url": "https://u.ae/en/about-the-uae/the-uae-government/government-leaders/h-h-sheikh-mohammed-bin-rashid-al-maktoum",
+              "label": "UAE Government · Formation of the UAE"
+            },
+            {
+              "url": "https://www.thenationalnews.com/uae/uae-at-50/2021/11/15/how-the-uae-was-formed-in-pictures/",
+              "label": "The National · How the UAE was formed"
+            },
+            {
+              "url": "https://www.visitdubai.com/en/places-to-visit/etihad-museum",
+              "label": "Visit Dubai · Etihad Museum"
+            },
+            {
+              "url": "https://u.ae/en/about-the-uae/founders-of-the-union",
+              "label": "UAE Government · Founders of the Union"
+            },
+            {
+              "url": "https://www.thenationalnews.com/uae/heritage/2021/12/02/december-2-1971-what-happened-on-the-uaes-first-national-day/",
+              "label": "The National · First National Day"
+            }
+          ],
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "Рас-эль-Хайма присоединился к федерации в феврале 1972 года. С этого момента в ней семь эмиратов.",
+                "en": "Ras Al Khaimah joined the federation in February 1972, bringing the total to seven emirates."
+              },
+              "url": "https://u.ae/en/about-the-uae/founders-of-the-union",
+              "label": "UAE Government · Founders of the Union"
+            }
+          ]
+        },
+        {
+          "year": 1990,
+          "title": {
+            "ru": "Из Дубая в Манчестер и Манилу",
+            "en": "From Dubai to Manchester and Manila"
+          },
+          "summary": {
+            "ru": "В расписании Emirates появляются Манчестер и Манила. Авиакомпании всего пять лет, и по её карте маршрутов уже можно увидеть, как меняется роль города между Европой и Азией.",
+            "en": "Manchester and Manila join the Emirates timetable. The airline is just five years old, and its route map already hints at Dubai’s changing role between Europe and Asia."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В список новых направлений 1990 года также вошли Эр-Рияд, Тегеран и Сингапур.",
+                "en": "Riyadh, Tehran and Singapore also joined the route network in 1990."
+              },
+              "url": "https://www.emirates.com/jp/english/about-us/timeline/",
+              "label": "Emirates · Timeline"
+            },
+            {
+              "text": {
+                "ru": "Dubai Duty Free начал работать в 1983 году, а Emirates появилась в 1985-м.",
+                "en": "Dubai Duty Free started operating in 1983, followed by Emirates in 1985."
+              },
+              "url": "https://dubaiairports.ae/corporate/our-story/who-we-are",
+              "label": "Dubai Airports · History"
+            },
+            {
+              "text": {
+                "ru": "Рейсы Emirates в лондонский Хитроу в этой хронологии появятся в 1991 году.",
+                "en": "The airline’s timeline lists London Heathrow as a new destination in 1991."
+              },
+              "url": "https://www.emirates.com/jp/english/about-us/timeline/",
+              "label": "Emirates · Timeline"
+            }
+          ],
+          "daily": {
+            "ru": "В зале вылета уже можно зайти в Dubai Duty Free. Магазины беспошлинной торговли появились в аэропорту раньше, чем собственная авиакомпания Emirates.",
+            "en": "Travellers can already browse Dubai Duty Free before departure. The airport’s duty-free shops predate the airline itself."
+          },
+          "place": {
+            "ru": "Международный аэропорт Дубая, DXB",
+            "en": "Dubai International Airport, DXB"
+          },
+          "sources": [
+            {
+              "url": "https://www.emirates.com/jp/english/about-us/timeline/",
+              "label": "Emirates · Timeline"
+            },
+            {
+              "url": "https://dubaiairports.ae/corporate/our-story/who-we-are",
+              "label": "Dubai Airports · History"
+            }
+          ]
+        },
+        {
+          "year": 2010,
+          "title": {
+            "ru": "Очередь к облакам",
+            "en": "A queue for the clouds"
+          },
+          "summary": {
+            "ru": "После открытия Бурдж-Халифы желающие подняться на 124-й этаж выстраиваются в очередь. Когда первых посетителей проводят к лифтам, над городом сгущаются облака.",
+            "en": "Visitors queue for the 124th floor after Burj Khalifa opens. Just as the first group is shown to the lifts, clouds gather over the city."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Башню торжественно открыли 4 января 2010 года.",
+                "en": "The tower was inaugurated on 4 January 2010."
+              },
+              "url": "https://www.thenationalnews.com/uae/heritage/2023/11/28/uae-timeline-1971-2023/",
+              "label": "The National · UAE timeline"
+            },
+            {
+              "text": {
+                "ru": "Высота башни составляет 828 метров. Для посетителей открыли смотровую площадку на 124-м этаже.",
+                "en": "The tower is 828 metres high. A public observation deck opened on level 124."
+              },
+              "url": "https://www.thenationalnews.com/uae/the-world-s-top-photo-opportunity-1.558728",
+              "label": "The National · 6 January 2010"
+            },
+            {
+              "text": {
+                "ru": "В основе плана башни три лепестка. Архитекторов вдохновил цветок гименокаллиса.",
+                "en": "The tower has a three-lobed footprint inspired by the hymenocallis flower."
+              },
+              "url": "https://www.burjkhalifa.ae/the-tower/architecture-design/",
+              "label": "Burj Khalifa · Architecture and Design"
+            }
+          ],
+          "daily": {
+            "ru": "В газетном репортаже тех дней есть и вид с земли. Пока одни ждут лифта, другие фотографируются у подножия башни.",
+            "en": "A newspaper report from those first days captures the view from street level too. While some people wait for a lift, others pose for photographs at the foot of the tower."
+          },
+          "place": {
+            "ru": "Бурдж-Халифа, смотровая площадка At the Top",
+            "en": "Burj Khalifa, At the Top observation deck"
+          },
+          "sources": [
+            {
+              "url": "https://www.thenationalnews.com/uae/heritage/2023/11/28/uae-timeline-1971-2023/",
+              "label": "The National · UAE timeline"
+            },
+            {
+              "url": "https://www.thenationalnews.com/uae/the-world-s-top-photo-opportunity-1.558728",
+              "label": "The National · 6 January 2010"
+            },
+            {
+              "url": "https://www.burjkhalifa.ae/the-tower/architecture-design/",
+              "label": "Burj Khalifa · Architecture and Design"
+            },
+            {
+              "url": "https://www.thenationalnews.com/uae/ticket-to-top-of-burj-khalifa-now-dh400-1.546278",
+              "label": "The National · 9 January 2010"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Обычный билет на 124-й этаж в январе",
+                "en": "Standard ticket to level 124 in January"
+              },
+              "amount": {
+                "ru": "100 дирхамов ОАЭ",
+                "en": "100 UAE dirhams"
+              },
+              "url": "https://www.thenationalnews.com/uae/ticket-to-top-of-burj-khalifa-now-dh400-1.546278",
+              "label": "The National · 9 January 2010"
+            },
+            {
+              "item": {
+                "ru": "Билет без общей очереди по данным на 9 января",
+                "en": "Fast-track ticket as reported on 9 January"
+              },
+              "amount": {
+                "ru": "400 дирхамов ОАЭ",
+                "en": "400 UAE dirhams"
+              },
+              "url": "https://www.thenationalnews.com/uae/ticket-to-top-of-burj-khalifa-now-dh400-1.546278",
+              "label": "The National · 9 January 2010"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

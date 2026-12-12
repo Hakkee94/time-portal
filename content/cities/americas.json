@@ -1,0 +1,1589 @@
+{
+  "cities": [
+    {
+      "slug": "new-york",
+      "name": {
+        "ru": "Нью-Йорк",
+        "en": "New York"
+      },
+      "country": {
+        "ru": "США",
+        "en": "United States"
+      },
+      "lat": 40.7128,
+      "lon": -74.006,
+      "summary": {
+        "ru": "Сначала новости читают вслух на площади. Потом их продают за два цента, а к 2000 году весь город сам становится зрелищем. Шесть остановок от Бродвея до гавани.",
+        "en": "News travels by a public reading, then in a two-cent paper. By 2000, the city itself is the spectacle. Six stops take you from Broadway to the harbor."
+      },
+      "journeys": [
+        {
+          "year": 1776,
+          "title": {
+            "ru": "Декларация выходит на улицу",
+            "en": "The declaration takes to the street"
+          },
+          "summary": {
+            "ru": "Текст, принятый в Филадельфии, доходит до Нью-Йорка. Здесь его можно услышать на площади, а отклик горожан увидеть на пустом постаменте в конце Бродвея.",
+            "en": "A text adopted in Philadelphia reaches New York. You can hear it read in the open air and see its impact on an empty pedestal at the foot of Broadway."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "9 июля Декларацию независимости прочитали солдатам Вашингтона там, где сейчас стоит нью-йоркская ратуша.",
+                "en": "On July 9, Washington’s troops heard the Declaration of Independence read where City Hall now stands."
+              },
+              "url": "https://www.nps.gov/places/bowling-green.htm",
+              "label": "National Park Service · Bowling Green"
+            },
+            {
+              "text": {
+                "ru": "В Боулинг-Грин стояла конная статуя Георга III. На столбах чугунной ограды парка были короны.",
+                "en": "King George III sat on horseback at Bowling Green. Crowns topped the posts of the park’s iron fence."
+              },
+              "url": "https://www.archives.nyc/blog/5/9/2025/janes-walk-2025-walking-the-streets-of-new-amsterdam",
+              "label": "NYC Municipal Archives · Bowling Green fence"
+            },
+            {
+              "text": {
+                "ru": "В записях Сэмюэла Уэбба осталась и реакция слушателей: солдаты трижды приветствовали услышанное криками.",
+                "en": "Samuel Webb’s papers even tell us how the audience responded: the soldiers gave three cheers."
+              },
+              "url": "https://annotation.blogs.archives.gov/2014/07/09/three-huzzas-from-the-troops/",
+              "label": "National Archives · Three Huzzas"
+            }
+          ],
+          "daily": {
+            "ru": "Представьте подмастерье, которого послали с поручением через Бродвей. У площади он слышит конец чтения и запоминает, как люди подхватывают возгласы. Обратно он идёт в обход, чтобы взглянуть, что осталось от королевской статуи.",
+            "en": "Imagine an apprentice sent on an errand across Broadway. He catches the end of the reading and hears a cheer spread through the crowd. On his way back he takes a detour to see what remains of the king’s statue."
+          },
+          "place": {
+            "ru": "Боулинг-Грин, южная оконечность Бродвея. Идите от места чтения на юг, как шли люди, свергнувшие статую.",
+            "en": "Bowling Green, at the foot of Broadway. Head south from the reading site to trace the crowd’s path to the statue."
+          },
+          "sources": [
+            {
+              "url": "https://www.nps.gov/places/bowling-green.htm",
+              "label": "National Park Service · Bowling Green"
+            },
+            {
+              "url": "https://www.archives.nyc/blog/5/9/2025/janes-walk-2025-walking-the-streets-of-new-amsterdam",
+              "label": "NYC Municipal Archives · Bowling Green fence"
+            },
+            {
+              "url": "https://annotation.blogs.archives.gov/2014/07/09/three-huzzas-from-the-troops/",
+              "label": "National Archives · Three Huzzas"
+            },
+            {
+              "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+              "label": "National Archives · Declaration of Independence"
+            }
+          ],
+          "artQuery": "New York 1776 Jefferys Faden plan Broadway Bowling Green",
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "4 июля. Континентальный конгресс принимает Декларацию независимости.",
+                "en": "July 4. The Continental Congress adopts the Declaration of Independence."
+              },
+              "url": "https://www.archives.gov/milestone-documents/declaration-of-independence",
+              "label": "National Archives · Declaration of Independence"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "9 июля. После чтения Декларации в Боулинг-Грин с постамента сбрасывают статую Георга III.",
+                "en": "July 9. After the reading, the statue of George III comes down at Bowling Green."
+              },
+              "url": "https://www.nps.gov/places/bowling-green.htm",
+              "label": "National Park Service · Bowling Green"
+            }
+          ]
+        },
+        {
+          "year": 1880,
+          "title": {
+            "ru": "Музей внутри музея",
+            "en": "A museum inside a museum"
+          },
+          "summary": {
+            "ru": "Вдоль Центрального парка ищите не знакомую парадную лестницу Метрополитен-музея, а готический фасад со стрельчатыми окнами. Со временем его спрячут новые залы.",
+            "en": "Look along Central Park for Gothic arches rather than the familiar grand entrance to the Met. New galleries will eventually enclose the building you see here."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Новый дом музея на Пятой авеню спроектировали Калверт Вокс и Джейкоб Рей Моулд. Это уже не первый адрес коллекции в городе.",
+                "en": "Calvert Vaux and Jacob Wrey Mould designed the museum’s new home on Fifth Avenue. The collection had already occupied other addresses in the city."
+              },
+              "url": "https://www.metmuseum.org/about-the-met/history",
+              "label": "The Met · History of the Museum"
+            },
+            {
+              "text": {
+                "ru": "Две из четырёх первоначальных лестниц обнаружили и восстановили в 1995 году. Части наружных фасадов стали внутренними стенами.",
+                "en": "Two of the four original staircases were uncovered and restored in 1995. Sections of exterior façades became interior walls."
+              },
+              "url": "https://www.metmuseum.org/perspectives/the-museum-constructed",
+              "label": "The Met · The Museum, Constructed"
+            }
+          ],
+          "daily": {
+            "ru": "Посетительница подходит к музею по изгибу подъездной дороги. Она выбирает окно на фасаде и пытается узнать его изнутри. После прогулки по залам первым делом проверяет с улицы, угадала ли.",
+            "en": "A visitor follows the curve of the drive to the museum. She picks a window to look for once she gets inside. Back outside after her visit, she checks whether she got it right."
+          },
+          "place": {
+            "ru": "Пересечение Пятой авеню и 82-й улицы. Сегодня часть западного фасада первого корпуса видна из крыла Роберта Лемана.",
+            "en": "Fifth Avenue at 82nd Street. Part of the original west façade is visible from the Robert Lehman Wing today."
+          },
+          "sources": [
+            {
+              "url": "https://www.metmuseum.org/about-the-met/history",
+              "label": "The Met · History of the Museum"
+            },
+            {
+              "url": "https://www.metmuseum.org/perspectives/the-museum-constructed",
+              "label": "The Met · The Museum, Constructed"
+            },
+            {
+              "url": "https://resources.metmuseum.org/resources/metpublications/pdf/The_New_Nineteenth_Century_European_Paintings_and_Sculpture_Galleries.pdf#page=9",
+              "label": "The Met · Wing A, 1880"
+            }
+          ],
+          "artQuery": "Metropolitan Museum Central Park 1880 Vaux Mould Wing A",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "30 марта. Метрополитен-музей открывается для публики на новом месте в Центральном парке.",
+                "en": "March 30. The Met opens to visitors at its new Central Park site."
+              },
+              "url": "https://www.metmuseum.org/about-the-met/history",
+              "label": "The Met · History of the Museum"
+            }
+          ]
+        },
+        {
+          "year": 1920,
+          "title": {
+            "ru": "Два цента за вчерашний матч",
+            "en": "Yesterday’s game for two cents"
+          },
+          "summary": {
+            "ru": "В понедельник утром у газетного киоска уже знают, что произошло на «Поло-Граундс». На десятой полосе Tribune можно заново прожить воскресную игру.",
+            "en": "By Monday morning the newsstand has the story from the Polo Grounds. Turn to page ten of the Tribune to relive Sunday’s game."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "12 июля газета сообщила о 27-м хоум-ране Бейба Рута в сезоне. Накануне «Янкиз» победили Детройт со счётом 6:5.",
+                "en": "The July 12 paper reported Babe Ruth’s 27th home run of the season. The Yankees had beaten Detroit 6–5 the day before."
+              },
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_eustachy_ver01/data/sn83030214/00206532531/1920071201/0312.pdf#page=1",
+              "label": "New York Tribune · 12 July 1920, p. 10"
+            },
+            {
+              "text": {
+                "ru": "В первом сезоне за «Янкиз» Рут сделал 54 хоум-рана. В середине июля читатель газеты знал ровно половину этой истории.",
+                "en": "Ruth finished his first Yankees season with 54 home runs. A reader in mid-July knew exactly half the story."
+              },
+              "url": "https://baseballhall.org/discover-more/stories/short-stops/insuring-the-babe",
+              "label": "National Baseball Hall of Fame · Babe Ruth"
+            },
+            {
+              "text": {
+                "ru": "Команда играла дома на «Поло-Граундс» и закончила сезон на третьем месте.",
+                "en": "The Yankees played their home games at the Polo Grounds and finished the season in third place."
+              },
+              "url": "https://www.mlb.com/yankees/history/year-by-year-results",
+              "label": "New York Yankees · Seasons"
+            }
+          ],
+          "daily": {
+            "ru": "Разверните газету так, чтобы соседу в вагоне тоже была видна спортивная полоса. До своей остановки вы успеваете поспорить, сколько ещё раз Рут отправит мяч за ограду.",
+            "en": "Unfold the paper so the passenger beside you can see the sports page. Before your stop you have time to argue over how many more balls Ruth will send over the fence."
+          },
+          "place": {
+            "ru": "Стадион «Поло-Граундс» на Манхэттене. За своим клубом болельщики «Янкиз» в 1920 году идут именно сюда.",
+            "en": "The Polo Grounds in Manhattan. In 1920 this is where Yankees fans go to see their team at home."
+          },
+          "sources": [
+            {
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_eustachy_ver01/data/sn83030214/00206532531/1920071201/0312.pdf#page=1",
+              "label": "New York Tribune · 12 July 1920, p. 10"
+            },
+            {
+              "url": "https://baseballhall.org/discover-more/stories/short-stops/insuring-the-babe",
+              "label": "National Baseball Hall of Fame · Babe Ruth"
+            },
+            {
+              "url": "https://www.mlb.com/yankees/history/year-by-year-results",
+              "label": "New York Yankees · Seasons"
+            },
+            {
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_eustachy_ver01/data/sn83030214/00206532531/1920071201/0303.pdf#page=1",
+              "label": "New York Tribune · 12 July 1920, p. 1"
+            }
+          ],
+          "artQuery": "Polo Grounds New York baseball fans Bain 1920",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "11 июля. Победу над Детройтом решает разница в одно очко.",
+                "en": "July 11. A single run separates the Yankees and Detroit."
+              },
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_eustachy_ver01/data/sn83030214/00206532531/1920071201/0312.pdf#page=1",
+              "label": "New York Tribune · 12 July 1920, p. 10"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Газета New York Tribune в черте Большого Нью-Йорка, 12 июля",
+                "en": "New York Tribune in Greater New York, July 12"
+              },
+              "amount": {
+                "ru": "2 цента",
+                "en": "2¢"
+              },
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_eustachy_ver01/data/sn83030214/00206532531/1920071201/0303.pdf#page=1",
+              "label": "New York Tribune · 12 July 1920, p. 1"
+            }
+          ]
+        },
+        {
+          "year": 1950,
+          "title": {
+            "ru": "Восемь автовокзалов под одной крышей",
+            "en": "Eight terminals under one roof"
+          },
+          "summary": {
+            "ru": "Декабрь в Мидтауне. Пассажир междугороднего автобуса теперь может назвать встречающим один большой вокзал вместо того, чтобы объяснять, куда именно приедет его рейс.",
+            "en": "December in Midtown. An arriving bus passenger can give friends the name of a single big terminal instead of describing which of several stations to look for."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Мэр попросил объединить восемь небольших автовокзалов Мидтауна, чтобы разгрузить улицы.",
+                "en": "The mayor asked the Port Authority to consolidate eight smaller Midtown bus terminals to ease congestion."
+              },
+              "url": "https://www.panynj.gov/port-authority/en/press-room/press-release-archives/2026-press-releases/port-authority-advances-construction-of-new-temporary-storage-fa.html",
+              "label": "Port Authority · Midtown Bus Terminal"
+            },
+            {
+              "text": {
+                "ru": "Стройка заняла два года и обошлась в 24 миллиона долларов.",
+                "en": "Construction took two years and cost $24 million."
+              },
+              "url": "https://www.panynj.gov/port-authority/en/about/History/terminals-history-history-about-.html",
+              "label": "Port Authority · Terminals History"
+            },
+            {
+              "text": {
+                "ru": "У городского транспорта было два тарифа. Их уравняют только в 1951 году. Они не относятся к междугородним рейсам нового вокзала.",
+                "en": "City transit charged two different fares until 1951. Neither was the price of an intercity ticket at the new terminal."
+              },
+              "url": "https://images.cf.nycsubway.org/images/pdf/nyct_annual_report_1963.pdf#page=5",
+              "label": "NYC Transit Authority · Annual Report, 1962–63"
+            }
+          ],
+          "daily": {
+            "ru": "В зале прибытия девушка ищет брата по приметной клетчатой сумке. На улице они решают, как добраться домой: спуститься в метро или подождать городской автобус. В кармане звенит мелочь, на ней и считают разницу.",
+            "en": "In the arrivals hall a woman scans the crowd for her brother’s plaid bag. Outside, they weigh taking the subway against waiting for a city bus. They count out the difference in pocket change."
+          },
+          "place": {
+            "ru": "Автовокзал Port Authority в Мидтауне, рядом с Таймс-сквер. Пересадка на городской транспорт оплачивается отдельно от дальней поездки.",
+            "en": "Port Authority Bus Terminal in Midtown, near Times Square. Distinguish the onward city ride from the long-distance journey."
+          },
+          "sources": [
+            {
+              "url": "https://www.panynj.gov/port-authority/en/press-room/press-release-archives/2026-press-releases/port-authority-advances-construction-of-new-temporary-storage-fa.html",
+              "label": "Port Authority · Midtown Bus Terminal"
+            },
+            {
+              "url": "https://www.panynj.gov/port-authority/en/about/History/terminals-history-history-about-.html",
+              "label": "Port Authority · Terminals History"
+            },
+            {
+              "url": "https://images.cf.nycsubway.org/images/pdf/nyct_annual_report_1963.pdf#page=5",
+              "label": "NYC Transit Authority · Annual Report, 1962–63"
+            }
+          ],
+          "artQuery": "New York Port Authority Bus Terminal Midtown December 1950",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "15 декабря. Новый автовокзал принимает первых пассажиров.",
+                "en": "December 15. The new bus terminal opens to passengers."
+              },
+              "url": "https://www.panynj.gov/port-authority/en/about/History/terminals-history-history-about-.html",
+              "label": "Port Authority · Terminals History"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Поездка в метро или на надземной железной дороге",
+                "en": "Subway or elevated train ride"
+              },
+              "amount": {
+                "ru": "10 центов",
+                "en": "10¢"
+              },
+              "url": "https://images.cf.nycsubway.org/images/pdf/nyct_annual_report_1963.pdf#page=5",
+              "label": "NYC Transit Authority · Annual Report, 1962–63"
+            },
+            {
+              "item": {
+                "ru": "Поездка на городском наземном транспорте",
+                "en": "City surface transit ride"
+              },
+              "amount": {
+                "ru": "7 центов",
+                "en": "7¢"
+              },
+              "url": "https://images.cf.nycsubway.org/images/pdf/nyct_annual_report_1963.pdf#page=5",
+              "label": "NYC Transit Authority · Annual Report, 1962–63"
+            }
+          ]
+        },
+        {
+          "year": 1985,
+          "title": {
+            "ru": "Новый огонь над гаванью",
+            "en": "A new flame over the harbor"
+          },
+          "summary": {
+            "ru": "За решёткой строительных лесов проступают складки медной мантии. До столетия статуи Свободы остаётся год. Выше короны готовят к установке новый факел.",
+            "en": "Through the scaffolding you can make out the folds of a copper robe. The Statue of Liberty is a year away from its centennial, and a new torch is about to rise above the crown."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Реставраторы заменяли ржавые железные элементы крепления обшивки деталями из нержавеющей стали.",
+                "en": "Restorers replaced rusted iron bars supporting the copper skin with stainless steel ones."
+              },
+              "url": "https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm",
+              "label": "National Park Service · Liberty Island Chronology"
+            },
+            {
+              "text": {
+                "ru": "Пламя нового факела сделали из меди и покрыли позолотой. У старого были сотни вставок из цветного стекла.",
+                "en": "The new flame was made of copper and gilded. The old one had hundreds of colored glass panels."
+              },
+              "url": "https://www.nps.gov/elis/learn/historyculture/history-of-the-statue-of-liberty.htm",
+              "label": "National Park Service · History of the Statue of Liberty"
+            },
+            {
+              "text": {
+                "ru": "Архивная опись отдельно отмечает работу французских мастеров по металлу и начало разборки лесов.",
+                "en": "The photographic record singles out the French metalworking team and the start of work to take down the scaffolding."
+              },
+              "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1251/data/ny1251cap.pdf#page=15",
+              "label": "Library of Congress · HAER NY-138, 187–192"
+            }
+          ],
+          "daily": {
+            "ru": "Пассажир парома занимает место у борта. Несколько месяцев он различал на фоне неба прежде всего леса. А сегодня поворачивает голову вслед отблеску над рукой статуи.",
+            "en": "A commuter takes a spot at the ferry rail. For months it was the scaffolding that stood out against the sky. Today a glint above the statue’s hand makes him look back."
+          },
+          "place": {
+            "ru": "Остров Свободы в Нью-Йоркской гавани. Для этого ракурса лучше остаться на воде и смотреть вверх, от складок мантии к факелу.",
+            "en": "Liberty Island in New York Harbor. Stay on the water for this view and follow the folds of the robe up toward the torch."
+          },
+          "sources": [
+            {
+              "url": "https://www.nps.gov/stli/learn/historyculture/liberty-island-a-chronology.htm",
+              "label": "National Park Service · Liberty Island Chronology"
+            },
+            {
+              "url": "https://www.nps.gov/elis/learn/historyculture/history-of-the-statue-of-liberty.htm",
+              "label": "National Park Service · History of the Statue of Liberty"
+            },
+            {
+              "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1251/data/ny1251cap.pdf#page=15",
+              "label": "Library of Congress · HAER NY-138, 187–192"
+            }
+          ],
+          "artQuery": "Statue of Liberty restoration HAER NY-138 Jet Lowe 1985",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "25 ноября. На статую устанавливают новый факел.",
+                "en": "November 25. The new torch is installed."
+              },
+              "url": "https://www.nps.gov/elis/learn/historyculture/history-of-the-statue-of-liberty.htm",
+              "label": "National Park Service · History of the Statue of Liberty"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "17 декабря. Фотограф фиксирует рабочих, начинающих снимать леса у нового факела.",
+                "en": "December 17. A photograph records workers beginning to dismantle scaffolding around the new torch."
+              },
+              "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ny/ny1200/ny1251/data/ny1251cap.pdf#page=15",
+              "label": "Library of Congress · HAER NY-138, 187–192"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Год от Таймс-сквер до трибун",
+            "en": "From Times Square to the bleachers"
+          },
+          "summary": {
+            "ru": "В начале года весь город отсчитывает одни и те же секунды. В октябре он делится надвое: за титул в бейсболе борются сразу две нью-йоркские команды.",
+            "en": "At the start of the year the city counts down the same seconds. By October it has split down the middle, with two New York teams playing for baseball’s biggest prize."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "К встрече 2000 года на Таймс-сквер прежний алюминиевый шар сменили на новый, с хрустальными гранями и подсветкой.",
+                "en": "For the countdown to 2000, Times Square retired its aluminum ball in favor of a new illuminated crystal design."
+              },
+              "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+              "label": "Times Square Alliance · History of the Ball"
+            },
+            {
+              "text": {
+                "ru": "Впервые с 1956 года в Мировой серии встретились две команды Нью-Йорка. Такой финал называют Subway Series: между стадионами можно добраться на метро.",
+                "en": "For the first time since 1956, two New York teams met in the World Series. Fans call it a Subway Series: both ballparks are a subway ride away."
+              },
+              "url": "https://www.mlb.com/yankees/history/timeline-2000s",
+              "label": "New York Yankees · 2000s"
+            },
+            {
+              "text": {
+                "ru": "Решающий матч сыграли на поле «Метс», стадионе «Шей». Среди зрителей были болельщики обоих клубов.",
+                "en": "The series was decided at the Mets’ own Shea Stadium, with both sets of fans in the crowd."
+              },
+              "url": "https://www.mlb.com/mets/news/subway-series-most-memorable-moments?t=yankees-history-trivia",
+              "label": "MLB · Subway Series at Shea Stadium"
+            }
+          ],
+          "daily": {
+            "ru": "После матча вы выходите со стадиона и вливаетесь в очередь на поезд. В вагоне кто-то всё ещё обсуждает последний розыгрыш, а человек в кепке соперников молча разглядывает окно.",
+            "en": "After the game you join the line for the train. Someone in the carriage is still talking about the final play. A passenger in the other team’s cap stares quietly out of the window."
+          },
+          "place": {
+            "ru": "Стадион «Шей», Куинс. Прислушайтесь, как по-разному реагируют две половины трибун на последний аут.",
+            "en": "Shea Stadium, Queens. Listen for two very different reactions to the final out."
+          },
+          "sources": [
+            {
+              "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+              "label": "Times Square Alliance · History of the Ball"
+            },
+            {
+              "url": "https://www.mlb.com/yankees/history/timeline-2000s",
+              "label": "New York Yankees · 2000s"
+            },
+            {
+              "url": "https://www.mlb.com/mets/news/subway-series-most-memorable-moments?t=yankees-history-trivia",
+              "label": "MLB · Subway Series at Shea Stadium"
+            }
+          ],
+          "artQuery": "New York Times Square millennium 2000 crystal ball",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "1 января. Таймс-сквер встречает 2000 год с новым хрустальным шаром.",
+                "en": "January 1. Times Square rings in 2000 with a new crystal ball."
+              },
+              "url": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+              "label": "Times Square Alliance · History of the Ball"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "26 октября. «Янкиз» выигрывают серию у «Метс» в пяти матчах.",
+                "en": "October 26. The Yankees beat the Mets in five games."
+              },
+              "url": "https://www.mlb.com/yankees/history/timeline-2000s",
+              "label": "New York Yankees · 2000s"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "los-angeles",
+      "name": {
+        "ru": "Лос-Анджелес",
+        "en": "Los Angeles"
+      },
+      "country": {
+        "ru": "США",
+        "en": "United States"
+      },
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "summary": {
+        "ru": "В Лос-Анджелесе стоит смотреть под ноги. Здесь соседи сами подметали улицы, на тротуарах появлялись звёзды, а под Голливудским бульваром открылся почти театральный вход в метро.",
+        "en": "Look down as you explore Los Angeles. Residents once swept their own streets, stars appeared in the sidewalks, and a subway entrance beneath Hollywood Boulevard became a stage."
+      },
+      "journeys": [
+        {
+          "year": 1850,
+          "title": {
+            "ru": "Суббота с метлой",
+            "en": "Saturday with a broom"
+          },
+          "summary": {
+            "ru": "Город получил новый устав, а на улице всё по-старому. О том, где заканчивается участок одного соседа и начинается другой, в субботу можно догадаться по следам метлы.",
+            "en": "The city has a new charter, but Saturday routines look much the same. You can almost tell where one neighbor’s property ends and the next begins by the sweep of a broom."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "По истории городской дорожной службы, улицы тогда ещё не выровняли. По субботам жители убирали перед собственными домами сами.",
+                "en": "The city’s street service records that streets had yet to be graded. On Saturdays, people cleaned the stretches in front of their own properties."
+              },
+              "url": "https://streets.lacity.gov/about-us/history",
+              "label": "LA Bureau of Street Services · History"
+            },
+            {
+              "text": {
+                "ru": "Рядом со старой площадью уже стоял дом семьи Авила. Его построили в 1818 году, и в середине века здесь ещё жила Энкарнасьон Авила.",
+                "en": "The Avila family’s adobe house already stood near the old plaza. Built in 1818, it was still home to Encarnación Avila at mid-century."
+              },
+              "url": "https://elpueblo.lacity.gov/history-el-pueblo",
+              "label": "El Pueblo de Los Angeles · Avila Adobe"
+            }
+          ],
+          "daily": {
+            "ru": "В субботу утром хозяин дома выходит за порог с метлой. У соседа работа уже закончена: перед его дверью лежит аккуратная полоска чистой земли. Осталось смести мусор со своей стороны и отправиться на площадь.",
+            "en": "On Saturday morning a householder steps outside with a broom. His neighbor has finished, leaving a neat strip of bare earth by the door. He clears his own patch before heading to the plaza."
+          },
+          "place": {
+            "ru": "Старая площадь Лос-Анджелеса и дом Авила. Запомните этот дом: в 1930 году его спасение изменит всю улицу.",
+            "en": "The old plaza and the Avila Adobe. Remember this house: the campaign to save it will reshape the street in 1930."
+          },
+          "sources": [
+            {
+              "url": "https://streets.lacity.gov/about-us/history",
+              "label": "LA Bureau of Street Services · History"
+            },
+            {
+              "url": "https://elpueblo.lacity.gov/history-el-pueblo",
+              "label": "El Pueblo de Los Angeles · Avila Adobe"
+            },
+            {
+              "url": "https://parks.ca.gov/?page_id=23856",
+              "label": "California State Parks · Admission Day"
+            }
+          ],
+          "artQuery": "Los Angeles Plaza Avila Adobe 1850 lithograph",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "4 апреля. Лос-Анджелес получает статус муниципалитета по американскому праву.",
+                "en": "April 4. Los Angeles incorporates as an American city."
+              },
+              "url": "https://streets.lacity.gov/about-us/history",
+              "label": "LA Bureau of Street Services · History"
+            },
+            {
+              "scope": "country",
+              "text": {
+                "ru": "9 сентября. Калифорния становится 31-м штатом США.",
+                "en": "September 9. California becomes the 31st state in the Union."
+              },
+              "url": "https://parks.ca.gov/?page_id=23856",
+              "label": "California State Parks · Admission Day"
+            }
+          ]
+        },
+        {
+          "year": 1910,
+          "title": {
+            "ru": "Когда бульвар был Проспект-авеню",
+            "en": "When the boulevard was Prospect Avenue"
+          },
+          "summary": {
+            "ru": "На улице будущих кинопремьер уже ходит электрический трамвай. А если спросить дорогу до Голливудского бульвара, собеседник ещё может назвать его Проспект-авеню.",
+            "en": "Electric streetcars already run along the future home of movie premieres. Ask for directions to Hollywood Boulevard and someone might still call it Prospect Avenue."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Первые электрические рельсы на Проспект-авеню проложили в 1900 году. Название «Голливудский бульвар» появилось после объединения с Лос-Анджелесом.",
+                "en": "Electric tracks ran along Prospect Avenue by 1900. Its new name, Hollywood Boulevard, followed consolidation with Los Angeles."
+              },
+              "url": "https://planning.lacity.gov/odocument/74350ef7-7041-4c77-b5bb-6e3ca4e77dac/HollywoodRDP_HistoricResourcesSurveyReport_REV013020.pdf#page=17",
+              "label": "LA City Planning · Hollywood Historic Resources Survey"
+            },
+            {
+              "text": {
+                "ru": "Среди причин объединения были городская канализация и вода, которую рассчитывали получить из строившегося акведука.",
+                "en": "Access to the city’s sewers and the promise of water from the new aqueduct helped motivate the merger."
+              },
+              "url": "https://planning.lacity.gov/odocument/3d086c4a-249c-478a-bb66-3b23aa9619f6/ENV-2017-756-B.pdf#page=30",
+              "label": "LA City Planning · Hollywood consolidation"
+            },
+            {
+              "text": {
+                "ru": "В том же году Дэвид Уорк Гриффит снимал в Голливуде фильм «В старой Калифорнии».",
+                "en": "That same year D. W. Griffith filmed In Old California in Hollywood."
+              },
+              "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca4400/ca4414/data/ca4414data.pdf#page=8",
+              "label": "Library of Congress · Historic American Engineering Record"
+            }
+          ],
+          "daily": {
+            "ru": "В воскресенье пассажир покупает свежую газету перед поездкой. В вагоне он ещё раз сверяет адрес на записке и выглядывает в окно в поисках старого названия улицы.",
+            "en": "On Sunday a passenger buys a paper before setting out. Once aboard, he checks the address on a slip of paper and peers out of the window for the street’s old name."
+          },
+          "place": {
+            "ru": "Голливудский бульвар. На старых планах ищите эту же линию под названием Prospect Avenue.",
+            "en": "Hollywood Boulevard. On older maps, follow the same street under the name Prospect Avenue."
+          },
+          "sources": [
+            {
+              "url": "https://planning.lacity.gov/odocument/74350ef7-7041-4c77-b5bb-6e3ca4e77dac/HollywoodRDP_HistoricResourcesSurveyReport_REV013020.pdf#page=17",
+              "label": "LA City Planning · Hollywood Historic Resources Survey"
+            },
+            {
+              "url": "https://planning.lacity.gov/odocument/3d086c4a-249c-478a-bb66-3b23aa9619f6/ENV-2017-756-B.pdf#page=30",
+              "label": "LA City Planning · Hollywood consolidation"
+            },
+            {
+              "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/ca/ca4400/ca4414/data/ca4414data.pdf#page=8",
+              "label": "Library of Congress · Historic American Engineering Record"
+            },
+            {
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_rubidoux_ver01/data/sn85042462/00175035904/1910122501/1090.pdf#page=1",
+              "label": "Los Angeles Herald · 25 December 1910"
+            }
+          ],
+          "artQuery": "Hollywood Boulevard Prospect Avenue Los Angeles streetcar 1910",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "Голливуд перестаёт быть самостоятельным городом и становится частью Лос-Анджелеса.",
+                "en": "Hollywood ceases to be a separate city and joins Los Angeles."
+              },
+              "url": "https://planning.lacity.gov/odocument/3d086c4a-249c-478a-bb66-3b23aa9619f6/ENV-2017-756-B.pdf#page=30",
+              "label": "LA City Planning · Hollywood consolidation"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Воскресный Los Angeles Herald, цена в выпуске 25 декабря",
+                "en": "Sunday Los Angeles Herald, December 25 masthead"
+              },
+              "amount": {
+                "ru": "5 центов",
+                "en": "5¢"
+              },
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_rubidoux_ver01/data/sn85042462/00175035904/1910122501/1090.pdf#page=1",
+              "label": "Los Angeles Herald · 25 December 1910"
+            },
+            {
+              "item": {
+                "ru": "Тот же воскресный выпуск при продаже в поезде",
+                "en": "The same Sunday edition sold on a train"
+              },
+              "amount": {
+                "ru": "10 центов",
+                "en": "10¢"
+              },
+              "url": "https://tile.loc.gov/storage-services/service/ndnp/curiv/batch_curiv_rubidoux_ver01/data/sn85042462/00175035904/1910122501/1090.pdf#page=1",
+              "label": "Los Angeles Herald · 25 December 1910"
+            }
+          ]
+        },
+        {
+          "year": 1930,
+          "title": {
+            "ru": "Улица, которую решили сохранить",
+            "en": "The street they chose to save"
+          },
+          "summary": {
+            "ru": "По соседству со старой площадью уцелел дом Авила. Теперь вдоль Ольвера-стрит раскладывают товары ремесленники. Покупателям предлагают и вещи, и очень определённый образ прошлого.",
+            "en": "The Avila Adobe still stands beside the old plaza. Now craftspeople set out their wares along Olvera Street. Shoppers are offered objects to buy and a particular version of the past."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1928 году Кристин Стерлинг увидела на доме Авила предписание о сносе. Она собирала деньги на ремонт и пригласила на улицу ремесленников.",
+                "en": "In 1928 Christine Sterling saw a demolition notice on the Avila Adobe. She raised funds for repairs and invited craftspeople to the street."
+              },
+              "url": "https://elpueblo.lacity.gov/history-el-pueblo",
+              "label": "El Pueblo de Los Angeles · Avila Adobe"
+            },
+            {
+              "text": {
+                "ru": "Историки городской библиотеки отмечают, что Стерлинг показывала гостям романтизированную картину испанского и мексиканского прошлого города.",
+                "en": "The city library points out that Sterling presented visitors with a nostalgic version of the city’s Spanish and Mexican history."
+              },
+              "url": "https://www.lapl.org/hy/node/48182",
+              "label": "Los Angeles Public Library · Art in the Street"
+            },
+            {
+              "text": {
+                "ru": "В фотоколлекции Эль-Пуэбло сохранились виды рынка и местных праздничных шествий.",
+                "en": "The El Pueblo photograph collection documents the market and its local celebrations."
+              },
+              "url": "https://www.lapl.org/digital-library/el-pueblo-photo-collection",
+              "label": "Los Angeles Public Library · El Pueblo Collection"
+            }
+          ],
+          "daily": {
+            "ru": "Торговка расправляет ткань на прилавке и отступает на шаг: видно ли её работу из прохода? Покупатель сначала спрашивает о цене, потом о старом доме по соседству.",
+            "en": "A vendor smooths a cloth over her stand and steps back to see how her work looks from the aisle. A customer asks the price, then points to the old house next door."
+          },
+          "place": {
+            "ru": "Ольвера-стрит у дома Авила. Сравните её с остановкой 1850 года: прежний жилой дом стал центром рассказа о прошлом.",
+            "en": "Olvera Street by the Avila Adobe. Compare the 1850 stop: a family home has become the focus of a story about the city’s past."
+          },
+          "sources": [
+            {
+              "url": "https://elpueblo.lacity.gov/history-el-pueblo",
+              "label": "El Pueblo de Los Angeles · Avila Adobe"
+            },
+            {
+              "url": "https://www.lapl.org/hy/node/48182",
+              "label": "Los Angeles Public Library · Art in the Street"
+            },
+            {
+              "url": "https://www.lapl.org/digital-library/el-pueblo-photo-collection",
+              "label": "Los Angeles Public Library · El Pueblo Collection"
+            },
+            {
+              "url": "https://elpueblo.lacity.gov/articles/olvera-street",
+              "label": "El Pueblo de Los Angeles · Olvera Street"
+            }
+          ],
+          "artQuery": "Los Angeles Olvera Street vendors Avila Adobe 1930",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В пасхальное воскресенье Ольвера-стрит открывается как мексиканский рынок.",
+                "en": "On Easter Sunday, Olvera Street opens as a Mexican marketplace."
+              },
+              "url": "https://elpueblo.lacity.gov/articles/olvera-street",
+              "label": "El Pueblo de Los Angeles · Olvera Street"
+            }
+          ]
+        },
+        {
+          "year": 1960,
+          "title": {
+            "ru": "Первые имена под ногами",
+            "en": "The first names underfoot"
+          },
+          "summary": {
+            "ru": "На Голливудском бульваре есть повод замедлить шаг: тротуар превращается в список имён. Местами он ещё похож на стройку, но уже можно разыскивать любимых артистов.",
+            "en": "There’s a reason to slow down on Hollywood Boulevard. The sidewalk is becoming a list of names. Parts are still under construction, but the search for favorite performers can begin."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Ещё в 1958 году горожанам показали восемь пробных звёзд на углу с Хайленд-авеню. Среди них была звезда Джоан Вудворд.",
+                "en": "Eight demonstration stars went on display at Highland Avenue in 1958. Joanne Woodward’s was among them."
+              },
+              "url": "https://walkoffame.com/history/",
+              "label": "Hollywood Chamber of Commerce · Walk of Fame"
+            },
+            {
+              "text": {
+                "ru": "Организаторы Аллеи славы называют Стэнли Крамера первым, чью звезду уложили в постоянный тротуар в 1960 году.",
+                "en": "The Walk of Fame credits Stanley Kramer with the first star set into the permanent sidewalk in 1960."
+              },
+              "url": "https://walkoffame.com/walk-of-fame-mural/",
+              "label": "Hollywood Walk of Fame · Mural"
+            },
+            {
+              "text": {
+                "ru": "Городское управление общественных работ приняло готовую аллею только весной 1961 года. К тому времени на ней было 1 558 звёзд.",
+                "en": "The Board of Public Works accepted the completed Walk in spring 1961. By then it held 1,558 stars."
+              },
+              "url": "https://walkoffame.com/history/",
+              "label": "Hollywood Chamber of Commerce · Walk of Fame"
+            }
+          ],
+          "daily": {
+            "ru": "Двое друзей договорились встретиться у имени знакомого режиссёра. Один внимательно читает тротуар, другой разглядывает толпу в поисках приятеля. Они едва не проходят мимо друг друга.",
+            "en": "Two friends agree to meet at the name of a director they know. One studies the sidewalk, the other scans the crowd. They nearly walk straight past each other."
+          },
+          "place": {
+            "ru": "Угол Голливудского бульвара и Гауэр-стрит. Именно поблизости появилась постоянная звезда Стэнли Крамера.",
+            "en": "Hollywood Boulevard at Gower Street. Look near this junction for Stanley Kramer’s permanent star."
+          },
+          "sources": [
+            {
+              "url": "https://walkoffame.com/history/",
+              "label": "Hollywood Chamber of Commerce · Walk of Fame"
+            },
+            {
+              "url": "https://walkoffame.com/walk-of-fame-mural/",
+              "label": "Hollywood Walk of Fame · Mural"
+            },
+            {
+              "url": "https://www.jfklibrary.org/sites/default/files/2018-05/2006LegacyFall.pdf#page=11",
+              "label": "JFK Library · New Frontier Award"
+            }
+          ],
+          "artQuery": "Hollywood Walk of Fame Hollywood Boulevard Gower 1960",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "8 февраля. Начинаются работы на Аллее славы.",
+                "en": "February 8. Construction begins on the Walk of Fame."
+              },
+              "url": "https://walkoffame.com/history/",
+              "label": "Hollywood Chamber of Commerce · Walk of Fame"
+            },
+            {
+              "scope": "country",
+              "text": {
+                "ru": "15 июля. На съезде Демократической партии Джон Кеннеди выступает с речью о «новых рубежах», принимая выдвижение в президенты.",
+                "en": "July 15. John F. Kennedy introduces the New Frontier as he accepts the Democratic presidential nomination."
+              },
+              "url": "https://www.jfklibrary.org/sites/default/files/2018-05/2006LegacyFall.pdf#page=11",
+              "label": "JFK Library · New Frontier Award"
+            }
+          ]
+        },
+        {
+          "year": 1984,
+          "title": {
+            "ru": "Олимпийский марафон: женщины на старте",
+            "en": "A first finish for women marathoners"
+          },
+          "summary": {
+            "ru": "В день первого женского олимпийского марафона старт и финиш разделяют два города. Из Санта-Моники бегуньи направляются к трибунам «Колизея» в Лос-Анджелесе.",
+            "en": "The first women’s Olympic marathon starts in one city and finishes in another. Runners leave Santa Monica for the stands of the Coliseum in Los Angeles."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Марафон стартовал у колледжа Санта-Моники. Джоан Бенуа первой пересекла финишную черту в «Колизее» с результатом 2:24:52.",
+                "en": "The race started at Santa Monica College. Joan Benoit crossed the line first in the Coliseum in 2:24:52."
+              },
+              "url": "https://worldathletics.org/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles",
+              "label": "World Athletics · Joan Benoit"
+            },
+            {
+              "text": {
+                "ru": "В день марафона автобус № 710 из центра к Экспозишн-парку начинал ходить в шесть утра. На дорогу расписание отводило около двадцати минут.",
+                "en": "On marathon day, shuttle 710 from downtown to Exposition Park began at 6 a.m. Its timetable allowed about twenty minutes for the trip."
+              },
+              "url": "https://libraryarchives.metro.net/dpgtl/olympics/1984/1984-rtd-bus-service-guide-to-the-1984-olympics.pdf#page=5",
+              "label": "RTD · Olympic Service, Line 710"
+            },
+            {
+              "text": {
+                "ru": "«Колизей» принимал открытие летних Олимпийских игр уже во второй раз.",
+                "en": "The Coliseum hosted a Summer Olympic opening ceremony for the second time."
+              },
+              "url": "https://www.lacoliseum.com/timeline/xxiii-olympiad-opening-ceremony/",
+              "label": "Los Angeles Memorial Coliseum · XXIII Olympiad"
+            }
+          ],
+          "daily": {
+            "ru": "Зрительница разгибает сложенное расписание и проверяет номер автобуса на углу Первой и Спринг. На трибуне ей ещё долго видна только свободная дорожка. Первой о приближении бегуньи сообщает дальняя часть стадиона: там уже встали.",
+            "en": "A spectator unfolds her timetable and checks the bus number at First and Spring. For a long time all she can see from her seat is an empty track. The far side of the stadium gives the first sign that a runner is near: people are standing up."
+          },
+          "place": {
+            "ru": "Мемориальный колизей в Экспозишн-парке. Определите, откуда зрители могли первыми увидеть бегунью, появившуюся на стадионе.",
+            "en": "Los Angeles Memorial Coliseum in Exposition Park. Which seats would give you the first glimpse of a runner entering the stadium?"
+          },
+          "sources": [
+            {
+              "url": "https://worldathletics.org/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles",
+              "label": "World Athletics · Joan Benoit"
+            },
+            {
+              "url": "https://libraryarchives.metro.net/dpgtl/olympics/1984/1984-rtd-bus-service-guide-to-the-1984-olympics.pdf#page=5",
+              "label": "RTD · Olympic Service, Line 710"
+            },
+            {
+              "url": "https://www.lacoliseum.com/timeline/xxiii-olympiad-opening-ceremony/",
+              "label": "Los Angeles Memorial Coliseum · XXIII Olympiad"
+            },
+            {
+              "url": "https://libraryarchives.metro.net/dpgtl/olympics/1984/1984-rtd-bus-service-guide-to-the-1984-olympics.pdf#page=3",
+              "label": "RTD · Olympic Gold Pass"
+            }
+          ],
+          "artQuery": "Los Angeles Olympics Memorial Coliseum marathon 1984",
+          "events": [
+            {
+              "scope": "world",
+              "text": {
+                "ru": "5 августа. В Лос-Анджелесе разыгрывают первые олимпийские медали в женском марафоне.",
+                "en": "August 5. Los Angeles hosts the first Olympic medal race in the women’s marathon."
+              },
+              "url": "https://worldathletics.org/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles",
+              "label": "World Athletics · Joan Benoit"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Олимпийский автобус № 710 из центра, в одну сторону",
+                "en": "Olympic shuttle 710 from downtown, one way"
+              },
+              "amount": {
+                "ru": "2 доллара",
+                "en": "$2"
+              },
+              "url": "https://libraryarchives.metro.net/dpgtl/olympics/1984/1984-rtd-bus-service-guide-to-the-1984-olympics.pdf#page=5",
+              "label": "RTD · Olympic Service, Line 710"
+            },
+            {
+              "item": {
+                "ru": "Дневной проездной RTD Gold Pass на олимпийских маршрутах",
+                "en": "RTD Gold Pass for Olympic services, one day"
+              },
+              "amount": {
+                "ru": "10 долларов",
+                "en": "$10"
+              },
+              "url": "https://libraryarchives.metro.net/dpgtl/olympics/1984/1984-rtd-bus-service-guide-to-the-1984-olympics.pdf#page=3",
+              "label": "RTD · Olympic Gold Pass"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "В Голливуд на метро",
+            "en": "A subway ride through Hollywood"
+          },
+          "summary": {
+            "ru": "Там, где сорок лет назад показывали первые звёзды на тротуаре, теперь можно спуститься под землю. У входа на новую станцию сверху льётся свет, как на театральной сцене.",
+            "en": "Where stars appeared on the sidewalk four decades ago, you can now descend underground. Lights overhead turn the entrance to a new station into a stage."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На станции Hollywood/Highland подвесные проекторы показывают работы художников. Сквозь просветы в панелях стен и потолка виден каркас станции.",
+                "en": "At Hollywood/Highland, lights mounted on a suspended structure project images. Openings in the wall and ceiling panels reveal the station’s supports."
+              },
+              "url": "https://libraryarchives.metro.net/Press/PressReleases-2000/Pages%20from%20Press%20Releases%2020000001-95.pdf#page=1",
+              "label": "LA Metro · Hollywood/Highland station"
+            },
+            {
+              "text": {
+                "ru": "На новом участке Красной линии открылись три станции: Hollywood/Highland, Universal City и North Hollywood.",
+                "en": "Three stations opened on the Red Line extension: Hollywood/Highland, Universal City and North Hollywood."
+              },
+              "url": "https://libraryarchives.metro.net/Press/PressReleases-2000/2000-06-23-PR-north-hollywood-extension-dedicated.pdf#page=1",
+              "label": "LA Metro · North Hollywood extension, 23 June 2000"
+            },
+            {
+              "text": {
+                "ru": "Одновременно с продлением метро заработали первые два маршрута ускоренных автобусов Metro Rapid: 720 и 750.",
+                "en": "Two Metro Rapid bus routes, the 720 and 750, debuted alongside the subway extension."
+              },
+              "url": "https://thesourcearchives.metro.net/2009/12/30/a-decade-of-metro-milestones/",
+              "label": "LA Metro · A decade of milestones"
+            }
+          ],
+          "daily": {
+            "ru": "Семья выходит из дома без ключей от машины. Дети договариваются проехать до последней остановки и на обратном пути снова выйти у театральных огней станции. В эти выходные можно прокатиться ещё раз бесплатно.",
+            "en": "A family leaves the car keys at home. The children want to ride to the end of the line and stop back at the station with the theatrical lights. This weekend they can do it all again for free."
+          },
+          "place": {
+            "ru": "Станция Hollywood/Highland. По пути от звёзд на тротуаре к платформе посмотрите вверх, на подвешенные светильники.",
+            "en": "Hollywood/Highland station. On your way from the sidewalk stars to the platform, look up at the suspended lights."
+          },
+          "sources": [
+            {
+              "url": "https://libraryarchives.metro.net/Press/PressReleases-2000/Pages%20from%20Press%20Releases%2020000001-95.pdf#page=1",
+              "label": "LA Metro · Hollywood/Highland station"
+            },
+            {
+              "url": "https://libraryarchives.metro.net/Press/PressReleases-2000/2000-06-23-PR-north-hollywood-extension-dedicated.pdf#page=1",
+              "label": "LA Metro · North Hollywood extension, 23 June 2000"
+            },
+            {
+              "url": "https://thesourcearchives.metro.net/2009/12/30/a-decade-of-metro-milestones/",
+              "label": "LA Metro · A decade of milestones"
+            }
+          ],
+          "artQuery": "Los Angeles Hollywood Highland Red Line North Hollywood June 2000",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "24 июня. Красную линию до Норт-Голливуда открывают для пассажиров.",
+                "en": "June 24. The Red Line extension to North Hollywood opens to the public."
+              },
+              "url": "https://libraryarchives.metro.net/Press/PressReleases-2000/2000-06-23-PR-north-hollywood-extension-dedicated.pdf#page=1",
+              "label": "LA Metro · North Hollywood extension, 23 June 2000"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Проезд по Красной линии только в дни открытия 24 и 25 июня",
+                "en": "Red Line rides on opening weekend only, June 24 and 25"
+              },
+              "amount": {
+                "ru": "Бесплатно",
+                "en": "Free"
+              },
+              "url": "https://libraryarchives.metro.net/Press/PressReleases-2000/2000-06-23-PR-north-hollywood-extension-dedicated.pdf#page=1",
+              "label": "LA Metro · North Hollywood extension, 23 June 2000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rio-de-janeiro",
+      "name": {
+        "ru": "Рио-де-Жанейро",
+        "en": "Rio de Janeiro"
+      },
+      "country": {
+        "ru": "Бразилия",
+        "en": "Brazil"
+      },
+      "lat": -22.9068,
+      "lon": -43.1729,
+      "summary": {
+        "ru": "В Рио акведук становится виадуком для трамвая, а президентский дворец открывает двери как музей. Одна и та же история о португальской экспедиции появляется на медали и сто лет спустя на карнавале.",
+        "en": "An aqueduct becomes a tram viaduct and a presidential palace opens as a museum. The same Portuguese voyage figures on a medal and, a century later, in a carnival parade."
+      },
+      "journeys": [
+        {
+          "year": 1763,
+          "title": {
+            "ru": "Столица на пути золота",
+            "en": "A capital on the gold route"
+          },
+          "summary": {
+            "ru": "По дорогам из глубины Бразилии к порту идут караваны мулов. Золото движется в сторону моря, соль, вино и оливковое масло в обратную. Вслед за торговлей к бухте перемещается и правительство.",
+            "en": "Mule trains link Brazil’s interior to the port. Gold heads seaward; salt, wine and olive oil travel inland. Government follows the trade routes to the bay."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Близость к путям вывоза золота была одной из причин переноса столицы из Салвадора в Рио.",
+                "en": "Proximity to the gold routes helped shift the colonial capital from Salvador to Rio."
+              },
+              "url": "https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv13951.pdf#page=109",
+              "label": "IBGE · Geografia do Rio de Janeiro"
+            },
+            {
+              "text": {
+                "ru": "Участок у дворца уже был связан с золотом: там находились королевские склады и монетный двор.",
+                "en": "The palace site already had a connection to gold: it had housed royal warehouses and a mint."
+              },
+              "url": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/paco_nov2023_livretohistoria-_af.pdf#page=13",
+              "label": "IPHAN · História do Paço Imperial"
+            },
+            {
+              "text": {
+                "ru": "Знакомые арки Лапы служили частью водопровода. По ним вода из реки Кариока поступала к фонтану на площади Ларгу-да-Кариока.",
+                "en": "The arches at Lapa formed part of an aqueduct carrying water from the Carioca River to a fountain in Largo da Carioca."
+              },
+              "url": "https://www.rio.rj.gov.br/web/guest/exibeconteudo?id=841584",
+              "label": "Prefeitura do Rio · Arcos da Lapa"
+            }
+          ],
+          "daily": {
+            "ru": "Портовый служащий сверяет записи о грузе и ждёт людей с вьючными животными. У фонтана он останавливается передохнуть. Отсюда хорошо видно, что в городе есть и другой путь снабжения, высоко над улицей.",
+            "en": "A port clerk checks the cargo list as he waits for the mule drivers. He stops for a rest by the fountain. From here he can trace another of the city’s supply routes high above the street."
+          },
+          "place": {
+            "ru": "Дворец на нынешней площади Пятнадцатого ноября. Прежняя резиденция губернаторов в этом году становится дворцом вице-королей.",
+            "en": "The palace on today’s Praça XV de Novembro. The governors’ former residence becomes the palace of the viceroys this year."
+          },
+          "sources": [
+            {
+              "url": "https://www.ibge.gov.br/biblioteca/visualizacao/livros/liv13951.pdf#page=109",
+              "label": "IBGE · Geografia do Rio de Janeiro"
+            },
+            {
+              "url": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-cultural-paco-imperial/paco_nov2023_livretohistoria-_af.pdf#page=13",
+              "label": "IPHAN · História do Paço Imperial"
+            },
+            {
+              "url": "https://www.rio.rj.gov.br/web/guest/exibeconteudo?id=841584",
+              "label": "Prefeitura do Rio · Arcos da Lapa"
+            },
+            {
+              "url": "https://mineralis.cetem.gov.br/bitstream/cetem/2431/1/STA-117.pdf#page=11",
+              "label": "CETEM · Palácio dos Vice-Reis"
+            }
+          ],
+          "artQuery": "Rio de Janeiro 1763 Paço dos Vice-Reis planta",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В Рио переезжает администрация вице-королевства. Её принимает бывший губернаторский дворец.",
+                "en": "The viceregal administration moves to Rio and takes over the former governors’ palace."
+              },
+              "url": "https://mineralis.cetem.gov.br/bitstream/cetem/2431/1/STA-117.pdf#page=11",
+              "label": "CETEM · Palácio dos Vice-Reis"
+            }
+          ]
+        },
+        {
+          "year": 1822,
+          "title": {
+            "ru": "От петиции до короны",
+            "en": "From a petition to a crown"
+          },
+          "summary": {
+            "ru": "В январе жители Рио подписывают просьбу к принцу Педру остаться в Бразилии. Осенью в том же городе его провозгласят императором, а коронуют только в декабре.",
+            "en": "In January, residents of Rio sign a petition asking Prince Pedro to stay in Brazil. By autumn the same city will acclaim him as emperor. His coronation will have to wait until December."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Печатное объявление приглашало желающих подписать петицию на Руа-да-Ажуда, в дом 137.",
+                "en": "A printed notice directed people wishing to sign the petition to 137 Rua da Ajuda."
+              },
+              "url": "https://www.palaciotiradentes.rj.gov.br/noticias/muito-alem-do-ipiranga-o-rio-de-janeiro-na-independencia-do-brasil",
+              "label": "Palácio Tiradentes · O Rio na Independência"
+            },
+            {
+              "text": {
+                "ru": "Национальный архив Бразилии подчёркивает: январское решение принца остаться ещё не означало разрыва с Португалией.",
+                "en": "Brazil’s National Archives stresses that the prince’s January decision to stay did not yet mean a break with Portugal."
+              },
+              "url": "https://www.gov.br/arquivonacional/pt-br/sites_eventos/sites-tematicos-1/brasil-oitocentista/documentos/termo-de-vereacao-do-dia-9-de-janeiro-de-2022/",
+              "label": "Arquivo Nacional · Dia do Fico"
+            },
+            {
+              "text": {
+                "ru": "Одновременно в порту действовала пристань Валонгу. С 1811 года сюда привозили порабощённых африканцев. Независимость страны не означала их освобождения.",
+                "en": "Elsewhere in the port, the Valongo Wharf had received enslaved Africans since 1811. Independence for the country did not bring their freedom."
+              },
+              "url": "https://whc.unesco.org/en/list/1548/",
+              "label": "UNESCO · Valongo Wharf"
+            }
+          ],
+          "daily": {
+            "ru": "Вообразите, как в январе переписчик читает вслух адрес из объявления, пока сосед записывает цифры. Осенью они идут на Кампу-ди-Сантана. На этот раз объявление не приходится искать на бумаге: его слышит площадь.",
+            "en": "Imagine a copyist in January reading an address aloud while a neighbor writes down the number. In October they walk to Campo de Santana. This time the announcement reaches a whole square."
+          },
+          "place": {
+            "ru": "Кампу-ди-Сантана, нынешняя площадь Республики. Здесь провозгласили императора, а короновали его во дворцовой капелле.",
+            "en": "Campo de Santana, now Praça da República. The acclamation took place here; the coronation took place in the palace chapel."
+          },
+          "sources": [
+            {
+              "url": "https://www.palaciotiradentes.rj.gov.br/noticias/muito-alem-do-ipiranga-o-rio-de-janeiro-na-independencia-do-brasil",
+              "label": "Palácio Tiradentes · O Rio na Independência"
+            },
+            {
+              "url": "https://www.gov.br/arquivonacional/pt-br/sites_eventos/sites-tematicos-1/brasil-oitocentista/documentos/termo-de-vereacao-do-dia-9-de-janeiro-de-2022/",
+              "label": "Arquivo Nacional · Dia do Fico"
+            },
+            {
+              "url": "https://whc.unesco.org/en/list/1548/",
+              "label": "UNESCO · Valongo Wharf"
+            },
+            {
+              "url": "https://www.rio.rj.gov.br/dlstatic/10112/15227682/4380402/2022.12LivroPapeisdaIndependenciaMiolo.pdf#page=123",
+              "label": "Arquivo Geral da Cidade · Ata de aclamação"
+            },
+            {
+              "url": "https://dami.museuimperial.museus.gov.br/dami/handle/acervo/10273",
+              "label": "Museu Imperial · Coroa de D. Pedro I"
+            }
+          ],
+          "artQuery": "Debret Acclamation Pedro I Campo Santana Rio de Janeiro 1822",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "9 января. Педру решает остаться в Бразилии. Этот день вошёл в историю как Dia do Fico, день решения «Я остаюсь».",
+                "en": "January 9. Pedro decides to remain in Brazil. The date becomes known as Dia do Fico, after the words ‘I stay’."
+              },
+              "url": "https://www.gov.br/arquivonacional/pt-br/sites_eventos/sites-tematicos-1/brasil-oitocentista/documentos/termo-de-vereacao-do-dia-9-de-janeiro-de-2022/",
+              "label": "Arquivo Nacional · Dia do Fico"
+            },
+            {
+              "scope": "country",
+              "text": {
+                "ru": "12 октября. В Рио Педру провозглашают конституционным императором Бразилии.",
+                "en": "October 12. Pedro is acclaimed constitutional emperor of Brazil in Rio."
+              },
+              "url": "https://www.rio.rj.gov.br/dlstatic/10112/15227682/4380402/2022.12LivroPapeisdaIndependenciaMiolo.pdf#page=123",
+              "label": "Arquivo Geral da Cidade · Ata de aclamação"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "1 декабря. Во дворцовой капелле проходит коронация Педру I.",
+                "en": "December 1. Pedro I is crowned in the palace chapel."
+              },
+              "url": "https://dami.museuimperial.museus.gov.br/dami/handle/acervo/10273",
+              "label": "Museu Imperial · Coroa de D. Pedro I"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Монумент на ладони",
+            "en": "A monument in the palm of a hand"
+          },
+          "summary": {
+            "ru": "На площади Глория открывают памятник Педру Алваришу Кабралу. У него есть двойник диаметром всего 5,7 сантиметра: миниатюра на серебряной медали к четырёхсотлетию прибытия португальской экспедиции.",
+            "en": "A monument to Pedro Álvares Cabral is unveiled in Largo da Glória. Its double measures just 5.7 centimeters across: a silver medal commemorating four centuries since the arrival of the Portuguese expedition."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Монумент создал скульптор Родолфу Бернарделли. На медали памятник можно узнать по фигуре Кабрала со знаменем. Каталог Императорского музея указывает точный диаметр медали: 5,7 см.",
+                "en": "Rodolpho Bernardelli designed the monument. Cabral’s figure holding a flag makes the sculpture recognizable on the medal. The Imperial Museum catalog gives the medal’s diameter as 5.7 cm."
+              },
+              "url": "https://dami.museuimperial.museus.gov.br/handle/acervo/3735",
+              "label": "Museu Imperial · Medalha de 1900"
+            },
+            {
+              "text": {
+                "ru": "Фотограф Марк Феррес запечатлел праздник открытия памятника на площади Глория. Снимок хранится в Институте Морейры Саллеса.",
+                "en": "Photographer Marc Ferrez recorded the inauguration in Largo da Glória. The Instituto Moreira Salles holds his photograph."
+              },
+              "url": "https://brasilianafotografica.bn.gov.br/brasiliana/handle/20.500.12156.1/10511",
+              "label": "Brasiliana Fotográfica · Marc Ferrez, 1900"
+            },
+            {
+              "text": {
+                "ru": "Арки Лапы, по которым когда-то шла вода, с 1896 года несут электрические трамваи.",
+                "en": "The Lapa arches, once used to carry water, have carried electric trams since 1896."
+              },
+              "url": "https://portal.iphan.gov.br/uploads/atas/ata_da_84_reuniao_conselho_consultivo.pdf#page=52",
+              "label": "IPHAN · Aqueduto da Carioca"
+            }
+          ],
+          "daily": {
+            "ru": "Пассажир трамвая на секунду отрывается от газеты: дома остались внизу, вагон идёт над улицей. Позже на площади ему придётся встать на цыпочки, чтобы увидеть фигуру Кабрала над головами собравшихся.",
+            "en": "A tram passenger looks up from the paper. The houses have dropped away and the car is running above the street. Later in the square, he has to stand on tiptoe to see Cabral over the heads of the crowd."
+          },
+          "place": {
+            "ru": "Ларгу-да-Глория. Сравните силуэт памятника с медалью из собрания Императорского музея.",
+            "en": "Largo da Glória. Compare the outline of the monument with the medal in the Imperial Museum’s collection."
+          },
+          "sources": [
+            {
+              "url": "https://dami.museuimperial.museus.gov.br/handle/acervo/3735",
+              "label": "Museu Imperial · Medalha de 1900"
+            },
+            {
+              "url": "https://brasilianafotografica.bn.gov.br/brasiliana/handle/20.500.12156.1/10511",
+              "label": "Brasiliana Fotográfica · Marc Ferrez, 1900"
+            },
+            {
+              "url": "https://portal.iphan.gov.br/uploads/atas/ata_da_84_reuniao_conselho_consultivo.pdf#page=52",
+              "label": "IPHAN · Aqueduto da Carioca"
+            },
+            {
+              "url": "https://commons.wikimedia.org/wiki/File%3AInaugura%C3%A7%C3%A3o_do_monumento_em_homenagem_a_Pedro_Alvares_Cabral_%280074050cx005-02%29.jpg",
+              "label": "Instituto Moreira Salles · 0074050cx005-02"
+            }
+          ],
+          "artQuery": "Rio de Janeiro 1900 Inauguração do monumento em homenagem a Pedro Alvares Cabral 0074050cx005-02",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В Рио открывают памятник Кабралу. Фотографии торжества сохранились в музейной коллекции.",
+                "en": "Rio unveils the Cabral monument. Photographs of the ceremony survive in a museum collection."
+              },
+              "url": "https://commons.wikimedia.org/wiki/File%3AInaugura%C3%A7%C3%A3o_do_monumento_em_homenagem_a_Pedro_Alvares_Cabral_%280074050cx005-02%29.jpg",
+              "label": "Instituto Moreira Salles · 0074050cx005-02"
+            }
+          ]
+        },
+        {
+          "year": 1950,
+          "title": {
+            "ru": "Ничья, которой не случилось",
+            "en": "The draw that never came"
+          },
+          "summary": {
+            "ru": "Новому стадиону «Маракана» ровно месяц. В решающем матче чемпионата мира Бразилии достаточно ничьей. На трибунах пока не знают, что слово «Мараканасо» войдёт в историю футбола.",
+            "en": "The Maracanã is exactly one month old. A draw in the World Cup decider will do for Brazil. Nobody in the stands yet knows that the word Maracanazo will enter football history."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Первый гол в истории «Мараканы» забил бразилец Диди на открытии стадиона.",
+                "en": "Brazilian midfielder Didi scored the first goal at the Maracanã in its inaugural match."
+              },
+              "url": "https://brasilianafotografica.bn.gov.br/?p=42625",
+              "label": "Brasiliana Fotográfica · Maracanã"
+            },
+            {
+              "text": {
+                "ru": "Бразилия вела 1:0. Хуан Скьяффино сравнял счёт, а Альсидес Гиджа принёс Уругваю победу.",
+                "en": "Brazil led 1–0. Juan Schiaffino equalized and Alcides Ghiggia put Uruguay ahead for good."
+              },
+              "url": "https://inside.fifa.com/news/maracana-seven-momentous-matches-from-its-70-years",
+              "label": "FIFA · Matches at the Maracanã"
+            },
+            {
+              "text": {
+                "ru": "Журналист Жуан Масиму вспоминал, что ему было пятнадцать. Билеты на матчи для него и старшего брата покупал дядя.",
+                "en": "Journalist João Máximo recalled being fifteen at the time. His uncle bought match tickets for him and his older brother."
+              },
+              "url": "https://m.folha.uol.com.br/bbc/2011/10/993945-em-1950-cariocas-temiam-que-maracana-nao-ficasse-pronto.shtml",
+              "label": "BBC Brasil / Folha · João Máximo"
+            }
+          ],
+          "daily": {
+            "ru": "Входной билет сложен пополам, чтобы не выпал из кармана. После первого гола зритель рядом уже подсчитывает, сколько осталось до праздника. По дороге домой вы нащупываете в кармане тот же билет и решаете его сохранить.",
+            "en": "You fold the ticket in half so it stays in your pocket. After the first goal the man beside you is counting down to the celebration. Walking home, you touch the stub in your pocket and decide to keep it."
+          },
+          "place": {
+            "ru": "Стадион «Маракана». Окиньте взглядом трибуны и представьте, как много здесь изменилось всего за месяц со дня открытия.",
+            "en": "Maracanã Stadium. Look to the stands and picture how much had changed since opening day, just a month before."
+          },
+          "sources": [
+            {
+              "url": "https://brasilianafotografica.bn.gov.br/?p=42625",
+              "label": "Brasiliana Fotográfica · Maracanã"
+            },
+            {
+              "url": "https://inside.fifa.com/news/maracana-seven-momentous-matches-from-its-70-years",
+              "label": "FIFA · Matches at the Maracanã"
+            },
+            {
+              "url": "https://m.folha.uol.com.br/bbc/2011/10/993945-em-1950-cariocas-temiam-que-maracana-nao-ficasse-pronto.shtml",
+              "label": "BBC Brasil / Folha · João Máximo"
+            },
+            {
+              "url": "https://www.rj.gov.br/casacivil/sites/default/files/arquivos_paginas/08.%20Anexo%20VII%20-%20Manual%20de%20Instala%C3%A7%C3%A3o.pdf#page=7",
+              "label": "Governo do Rio · Estádio Maracanã"
+            },
+            {
+              "url": "https://www.fifa.com/en/articles/uruguay-brazil-1950-maracanazo",
+              "label": "FIFA · 1950, Maracanazo"
+            },
+            {
+              "url": "https://www.folhavitoria.com.br/esportes/dono-de-bilhete-da-copa-de-50-perde-ingressos-para-final/",
+              "label": "Folha Vitória · Bilhete de 1950"
+            }
+          ],
+          "artQuery": "Rio de Janeiro Maracanã 1950 Brasil Uruguai Arquivo Nacional",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "16 июня. В Рио открывают «Маракану».",
+                "en": "June 16. The Maracanã opens in Rio."
+              },
+              "url": "https://www.rj.gov.br/casacivil/sites/default/files/arquivos_paginas/08.%20Anexo%20VII%20-%20Manual%20de%20Instala%C3%A7%C3%A3o.pdf#page=7",
+              "label": "Governo do Rio · Estádio Maracanã"
+            },
+            {
+              "scope": "world",
+              "text": {
+                "ru": "16 июля. Уругвай обыгрывает Бразилию со счётом 2:1 и становится чемпионом мира.",
+                "en": "July 16. Uruguay beats Brazil 2–1 to win the World Cup."
+              },
+              "url": "https://www.fifa.com/en/articles/uruguay-brazil-1950-maracanazo",
+              "label": "FIFA · 1950, Maracanazo"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Билет недорогой категории на матч Бразилия — Уругвай, по рассказу владельца",
+                "en": "Lower-priced Brazil–Uruguay ticket, recalled by its holder"
+              },
+              "amount": {
+                "ru": "30 крузейро",
+                "en": "30 cruzeiros"
+              },
+              "url": "https://www.folhavitoria.com.br/esportes/dono-de-bilhete-da-copa-de-50-perde-ingressos-para-final/",
+              "label": "Folha Vitória · Bilhete de 1950"
+            }
+          ]
+        },
+        {
+          "year": 1960,
+          "title": {
+            "ru": "Дворец меняет назначение",
+            "en": "A new life for the palace"
+          },
+          "summary": {
+            "ru": "Федеральная столица переезжает в Бразилиа. В Рио остаётся дворец Катете. За один год он успеет побыть и резиденцией правительства, и музеем собственной истории.",
+            "en": "The federal capital moves to Brasília, leaving the Catete Palace behind in Rio. In a single year it serves as both a seat of government and a museum of its own history."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Бывший федеральный округ стал штатом Гуанабара. Рио перестал быть столицей страны, но остался столицей нового штата.",
+                "en": "The former Federal District became the state of Guanabara. Rio ceased to be the national capital but became the new state capital."
+              },
+              "url": "https://www.cl.df.gov.br/historia-e-memoria-giro-pela-historia",
+              "label": "Câmara Legislativa do DF · Giro pela História"
+            },
+            {
+              "text": {
+                "ru": "Указ о создании музея датирован 8 марта. Будущее дворца решили ещё до официального переезда столицы.",
+                "en": "The decree creating the museum is dated March 8. The palace’s future was settled before the official transfer of the capital."
+              },
+              "url": "https://museudarepublica.museus.gov.br/o-museu/",
+              "label": "Museu da República · Palácio do Catete"
+            },
+            {
+              "text": {
+                "ru": "На фотографии открытия музея Мануэла Роберту Лопеса Майи гости заполняют парадный зал под люстрами.",
+                "en": "In Manoel Roberto Lopes Maia’s photograph of the museum opening, guests fill the state room beneath its chandeliers."
+              },
+              "url": "https://museudarepublica.museus.gov.br/wp-content/uploads/2019/01/republica-em-arquivo_.pdf#page=15",
+              "label": "Museu da República · Salão Nobre, 1960"
+            }
+          ],
+          "daily": {
+            "ru": "В ноябре жительница района проходит знакомой дорогой вдоль дворца, но на этот раз сворачивает к входу. Под потолком большого зала она замечает росписи, которых с улицы никогда не видела.",
+            "en": "In November a local woman takes her usual route past the palace, then turns toward the entrance. High above the main hall she spots paintings she could never see from the street."
+          },
+          "place": {
+            "ru": "Дворец Катете, ныне Музей Республики. От входа мысленно пройдите в парадный зал, знакомый по снимку 1960 года.",
+            "en": "The Catete Palace, now the Museum of the Republic. Trace a path from the entrance to the state room in the 1960 photograph."
+          },
+          "sources": [
+            {
+              "url": "https://www.cl.df.gov.br/historia-e-memoria-giro-pela-historia",
+              "label": "Câmara Legislativa do DF · Giro pela História"
+            },
+            {
+              "url": "https://museudarepublica.museus.gov.br/o-museu/",
+              "label": "Museu da República · Palácio do Catete"
+            },
+            {
+              "url": "https://museudarepublica.museus.gov.br/wp-content/uploads/2019/01/republica-em-arquivo_.pdf#page=15",
+              "label": "Museu da República · Salão Nobre, 1960"
+            }
+          ],
+          "artQuery": "Rio de Janeiro Palácio do Catete Museu da República 1960",
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "21 апреля. Бразилиа официально становится новой федеральной столицей.",
+                "en": "April 21. Brasília formally becomes the new federal capital."
+              },
+              "url": "https://www.cl.df.gov.br/historia-e-memoria-giro-pela-historia",
+              "label": "Câmara Legislativa do DF · Giro pela História"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "15 ноября. Во дворце Катете открывается Музей Республики.",
+                "en": "November 15. The Museum of the Republic opens in the Catete Palace."
+              },
+              "url": "https://museudarepublica.museus.gov.br/o-museu/",
+              "label": "Museu da República · Palácio do Catete"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "История в ритме самбы",
+            "en": "History in samba time"
+          },
+          "summary": {
+            "ru": "Сто лет назад Рио отметил прибытие экспедиции Кабрала памятником и медалью. К пятисотлетию свой рассказ о том же событии готовит школа самбы «Императриз Леополдиненсе».",
+            "en": "A century ago Rio commemorated Cabral’s voyage with a monument and medal. For the 500th anniversary, the samba school Imperatriz Leopoldinense tells the story in a parade."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В названии карнавальной постановки дату прибытия Кабрала в апреле шутливо отсчитали от карнавала.",
+                "en": "The parade’s title playfully measured Cabral’s April arrival by its distance from carnival."
+              },
+              "url": "https://liesa.globo.com/downloads/publicacoes/ensaio-geral/EG_36.pdf#page=57",
+              "label": "LIESA · Ensaio Geral 36"
+            },
+            {
+              "text": {
+                "ru": "Автором сюжета и постановщиком была Роза Магальяйнс. Карточка выступления насчитывает четыре тысячи участников, в том числе триста музыкантов ударной группы.",
+                "en": "Rosa Magalhães devised the theme and directed the parade. The event record lists 4,000 participants, including 300 percussionists."
+              },
+              "url": "https://galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2000/",
+              "label": "Galeria do Samba · Imperatriz, 2000"
+            },
+            {
+              "text": {
+                "ru": "Для «Императриз» это вторая из трёх побед подряд под руководством Розы Магальяйнс: в 1999, 2000 и 2001 годах.",
+                "en": "It was the middle of three straight wins for Imperatriz under Magalhães, in 1999, 2000 and 2001."
+              },
+              "url": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/funarte-expressa-pesar-pelo-falecimento-da-carnavalesca-rosa-magalhaes",
+              "label": "Funarte · Rosa Magalhães"
+            }
+          ],
+          "daily": {
+            "ru": "В рядах школы поправляют костюмы и ждут своей очереди. С трибуны сначала слышны ударные, потом становятся различимы отдельные фигуры. Дома вы всё ещё отбиваете ритм пальцами по столу.",
+            "en": "The performers adjust their costumes and wait their turn. In the stands you hear the drums before you can pick out individual figures. Back home you’re still tapping the rhythm on the table."
+          },
+          "place": {
+            "ru": "Самбодром на улице Маркиза ди Сапукаи. Чтобы увидеть, как изменился язык праздника за век, вернитесь к Рио 1900 года.",
+            "en": "The Sambadrome on Marquês de Sapucaí. Return to Rio in 1900 to see how the language of commemoration has changed over a century."
+          },
+          "sources": [
+            {
+              "url": "https://liesa.globo.com/downloads/publicacoes/ensaio-geral/EG_36.pdf#page=57",
+              "label": "LIESA · Ensaio Geral 36"
+            },
+            {
+              "url": "https://galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2000/",
+              "label": "Galeria do Samba · Imperatriz, 2000"
+            },
+            {
+              "url": "https://www.gov.br/funarte/pt-br/assuntos/noticias/todas-noticias/funarte-expressa-pesar-pelo-falecimento-da-carnavalesca-rosa-magalhaes",
+              "label": "Funarte · Rosa Magalhães"
+            },
+            {
+              "url": "https://galeriadosamba.com.br/carnaval/2000/resultado/",
+              "label": "Galeria do Samba · Carnaval de 2000"
+            },
+            {
+              "url": "https://dami.museuimperial.museus.gov.br/handle/acervo/3735",
+              "label": "Museu Imperial · Medalha de 1900"
+            }
+          ],
+          "artQuery": "Rio de Janeiro Carnaval Imperatriz Leopoldinense Sapucaí 2000",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "6 марта. «Императриз» выходит на самбодром четвёртой в программе этого вечера.",
+                "en": "March 6. Imperatriz is the fourth school to parade that evening."
+              },
+              "url": "https://galeriadosamba.com.br/escolas-de-samba/imperatriz-leopoldinense/2000/",
+              "label": "Galeria do Samba · Imperatriz, 2000"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "По итогам карнавала школа занимает первое место в высшей группе.",
+                "en": "The final standings put the school first in the top division."
+              },
+              "url": "https://galeriadosamba.com.br/carnaval/2000/resultado/",
+              "label": "Galeria do Samba · Carnaval de 2000"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

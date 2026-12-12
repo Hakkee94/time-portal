@@ -1,0 +1,2964 @@
+{
+  "cities": [
+    {
+      "slug": "paris",
+      "name": {
+        "ru": "Париж",
+        "en": "Paris"
+      },
+      "country": {
+        "ru": "Франция",
+        "en": "France"
+      },
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "summary": {
+        "ru": "В Париже история меняет масштаб. Крепость умещается на ладони в виде сувенира, Эйфелева башня превращает город в карту, а на решётке школы искусств можно прочесть целую эпоху.",
+        "en": "Paris keeps changing the scale of things. A fortress becomes a souvenir, the Eiffel Tower turns a city into a map, and the railings of an art school tell the story of a generation."
+      },
+      "journeys": [
+        {
+          "year": 1789,
+          "title": {
+            "ru": "Крепость по частям",
+            "en": "A fortress in pieces"
+          },
+          "summary": {
+            "ru": "Бастилию разбирают. Один и тот же камень может оказаться в кладке нового дома или на столе в виде крошечной крепости. Оба пути оставят след в городе.",
+            "en": "The Bastille is coming down. A block of its stone might end up in the wall of a house or on a desk as a tiny fortress. Both routes leave their mark on Paris."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "После взятия Бастилии в 1789 году её разборкой занялся подрядчик Пьер-Франсуа Паллуа. Большая часть камня пошла на парижские стройки.",
+                "en": "After the fall of the Bastille in 1789, contractor Pierre-François Palloy undertook its demolition. Most of the stone went to building sites in Paris."
+              },
+              "url": "https://carnavalet.paris.fr/en/collections/scale-model-bastille",
+              "label": "Musée Carnavalet · La Bastille"
+            },
+            {
+              "text": {
+                "ru": "Из части камня мастера вырезали модели самой Бастилии. Один такой экземпляр хранит музей Карнавале.",
+                "en": "Craftsmen carved models of the Bastille from some of its own stone. One survives in the Musée Carnavalet."
+              },
+              "url": "https://carnavalet.paris.fr/en/collections/scale-model-bastille",
+              "label": "Musée Carnavalet · La Bastille"
+            },
+            {
+              "text": {
+                "ru": "На картине Юбера Робера руины намеренно увеличены. По этому живописному виду нельзя судить о точных размерах крепости.",
+                "en": "Hubert Robert deliberately enlarged the ruins in his painting. It is a poor guide to the actual size of the fortress."
+              },
+              "url": "https://www.carnavalet.paris.fr/en/collections/bastille-early-days-its-demolition",
+              "label": "Musée Carnavalet · Hubert Robert"
+            }
+          ],
+          "place": {
+            "ru": "Бастилия",
+            "en": "Bastille"
+          },
+          "daily": {
+            "ru": "Утром подмастерье сортирует камни. Крупные отложит для стройки. В мастерской его ждёт другая задача: как передать толщину башни, когда между её зубцами едва помещается кончик резца?",
+            "en": "An apprentice sorts stone in the morning, setting aside big blocks for builders. Back at the workshop he faces a different puzzle: how to suggest a massive tower when a chisel barely fits between its battlements?"
+          },
+          "artQuery": "Hubert Robert Bastille démolition 1789",
+          "sources": [
+            {
+              "url": "https://carnavalet.paris.fr/en/collections/scale-model-bastille",
+              "label": "Musée Carnavalet · La Bastille"
+            },
+            {
+              "url": "https://www.carnavalet.paris.fr/en/collections/bastille-early-days-its-demolition",
+              "label": "Musée Carnavalet · Hubert Robert"
+            }
+          ]
+        },
+        {
+          "year": 1889,
+          "title": {
+            "ru": "Париж в прокатный бинокль",
+            "en": "Paris through rented binoculars"
+          },
+          "summary": {
+            "ru": "Снизу павильоны Всемирной выставки кажутся отдельным городом из железа, керамики и цветного стекла. Поднимись на башню: между её опорами проглянет план выставки, а за Сеной покажется холм Трокадеро.",
+            "en": "At ground level the World’s Fair looks like a city of its own, built of iron, ceramics and coloured glass. Climb the tower and a plan of the fair emerges between the girders, with the hill of the Trocadéro across the Seine."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Выставка отмечала столетие Французской революции. Среди новинок, которые здесь показывали широкой публике, были электрические устройства и телефон.",
+                "en": "The fair marked the centenary of the French Revolution. Among the inventions on show to a wide public were electrical devices and the telephone."
+              },
+              "url": "https://www.toureiffel.paris/en/news/130-years/taking-stock-1889-worlds-fair",
+              "label": "Tour Eiffel · Exposition universelle 1889"
+            },
+            {
+              "text": {
+                "ru": "У первых посетителей ещё не было выбора между лестницей и лифтом. По данным оператора башни, лифты заработали 26 мая.",
+                "en": "The first visitors had no choice between stairs and lifts. The tower operator dates the start of lift service to 26 May."
+              },
+              "url": "https://www.toureiffel.paris/en/news/visit/take-stairs-and-discover-eiffel-tower-new-way",
+              "label": "Tour Eiffel · Escaliers et ascenseurs"
+            },
+            {
+              "text": {
+                "ru": "На первой площадке работали четыре ресторана, в том числе русский. На самой башне можно было сфотографироваться или взять напрокат бинокль.",
+                "en": "The first floor had four restaurants, including a Russian one. Visitors could pose for a photograph or rent binoculars on the tower."
+              },
+              "url": "https://www.toureiffel.paris/en/the-monument/universal-exhibition",
+              "label": "Tour Eiffel · Champ-de-Mars"
+            }
+          ],
+          "place": {
+            "ru": "Марсово поле и Эйфелева башня",
+            "en": "Champ de Mars and the Eiffel Tower"
+          },
+          "daily": {
+            "ru": "У входа две подруги считают деньги. Если подняться на башню, придётся сэкономить на обеде. На первой площадке они проходят мимо ресторанов и берут напрокат бинокль. Внизу одна пытается найти павильон, из которого они вышли утром. Другая всё ещё ищет свой дом.",
+            "en": "Two friends count their coins at the gate. A trip up the tower means a cheaper lunch. On the first platform they walk past the restaurants and rent binoculars. One tries to pick out the pavilion they left this morning; the other is still looking for her house."
+          },
+          "artQuery": "Eiffel Tower Paris Exposition 1889 Champ de Mars Trocadero",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "15 мая башня открылась для публики. Первые посетители поднимались пешком.",
+                "en": "On 15 May the tower opened to the public. Its first visitors climbed the stairs."
+              },
+              "url": "https://www.toureiffel.paris/en/news/visit/take-stairs-and-discover-eiffel-tower-new-way",
+              "label": "Tour Eiffel · Escaliers et ascenseurs"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "10 июля президент Франции Сади Карно посетил башню и наградил служащих башни и работников типографии Le Figaro.",
+                "en": "On 10 July French president Sadi Carnot visited and gave money to the tower staff and to the printers of Le Figaro."
+              },
+              "url": "https://www.toureiffel.paris/en/the-monument/universal-exhibition",
+              "label": "Tour Eiffel · Champ-de-Mars"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Вход на выставку",
+                "en": "Admission to the fair"
+              },
+              "amount": {
+                "ru": "1 франк",
+                "en": "1 franc"
+              },
+              "url": "https://www.toureiffel.paris/en/news/130-years/taking-stock-1889-worlds-fair",
+              "label": "Tour Eiffel · Exposition universelle 1889"
+            },
+            {
+              "item": {
+                "ru": "Доплата за подъём на башню по обзору выставки",
+                "en": "Tower ascent supplement in the fair history"
+              },
+              "amount": {
+                "ru": "5 франков",
+                "en": "5 francs"
+              },
+              "url": "https://www.toureiffel.paris/en/news/130-years/taking-stock-1889-worlds-fair",
+              "label": "Tour Eiffel · Exposition universelle 1889"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.toureiffel.paris/en/news/130-years/taking-stock-1889-worlds-fair",
+              "label": "Tour Eiffel · Exposition universelle 1889"
+            },
+            {
+              "url": "https://www.toureiffel.paris/en/news/visit/take-stairs-and-discover-eiffel-tower-new-way",
+              "label": "Tour Eiffel · Escaliers et ascenseurs"
+            },
+            {
+              "url": "https://www.toureiffel.paris/en/the-monument/universal-exhibition",
+              "label": "Tour Eiffel · Champ-de-Mars"
+            }
+          ]
+        },
+        {
+          "year": 1920,
+          "title": {
+            "ru": "Книга без посредника",
+            "en": "A book within reach"
+          },
+          "summary": {
+            "ru": "В бывшем особняке читатель сам подходит к полке. Для Парижа это непривычное приглашение: потянись за одним справочником, и рядом, возможно, обнаружится книга, которую ты не знал как спросить.",
+            "en": "In a former mansion, readers can walk right up to the shelves. It is an unusual invitation in Paris: reach for a reference book and you may find another you never knew how to ask for."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Основу открывшейся в 1920 году библиотеки составили книги и журналы, которые американские библиотеки передавали военным США в годы Первой мировой войны.",
+                "en": "The library opened in 1920. Its first collection drew on books and magazines that American libraries had donated to US service personnel during the First World War."
+              },
+              "url": "https://americanlibraryinparis.org/history/",
+              "label": "American Library in Paris · History"
+            },
+            {
+              "text": {
+                "ru": "В справочном зале читателям разрешили самим брать тома с полок. Такой доступ был во Франции редкостью.",
+                "en": "Readers could take volumes directly from the reference room shelves, an uncommon arrangement in France."
+              },
+              "url": "https://americanlibraryinparis.org/timeline/reference-room-circa-1920-2/",
+              "label": "American Library in Paris · Reference room"
+            },
+            {
+              "text": {
+                "ru": "К декабрю в библиотеке было 5 000 подписчиков.",
+                "en": "By December the library had 5,000 subscribers."
+              },
+              "url": "https://americanlibraryinparis.org/timeline/circulation-desk-of-the-library-circa-1920/",
+              "label": "American Library in Paris · 1920"
+            }
+          ],
+          "place": {
+            "ru": "Американская библиотека, улица Элизе, 10",
+            "en": "American Library, 10 rue de l’Élysée"
+          },
+          "daily": {
+            "ru": "Переводчица приходит проверить одно слово. Соседний том открывается на старой карте, и она задерживается до обеда. На выходе записывает два названия: в следующий раз начнёт прямо с них.",
+            "en": "A translator comes to check a single word. The next volume falls open at an old map and she stays until lunch. On the way out she notes two titles to start with next time."
+          },
+          "artQuery": "American Library in Paris reference room 1920 rue de l Elysée",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "20 мая учреждена Американская библиотека в Париже.",
+                "en": "The American Library in Paris was established on 20 May."
+              },
+              "url": "https://americanlibraryinparis.org/history/",
+              "label": "American Library in Paris · History"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Вступительный взнос",
+                "en": "Joining fee"
+              },
+              "amount": {
+                "ru": "100 франков",
+                "en": "100 francs"
+              },
+              "url": "https://americanlibraryinparis.org/timeline/circulation-desk-of-the-library-circa-1920/",
+              "label": "American Library in Paris · 1920"
+            },
+            {
+              "item": {
+                "ru": "Годовой взнос, отдельно от вступительного",
+                "en": "Annual dues, separate from the joining fee"
+              },
+              "amount": {
+                "ru": "100 франков",
+                "en": "100 francs"
+              },
+              "url": "https://americanlibraryinparis.org/timeline/circulation-desk-of-the-library-circa-1920/",
+              "label": "American Library in Paris · 1920"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://americanlibraryinparis.org/history/",
+              "label": "American Library in Paris · History"
+            },
+            {
+              "url": "https://americanlibraryinparis.org/timeline/reference-room-circa-1920-2/",
+              "label": "American Library in Paris · Reference room"
+            },
+            {
+              "url": "https://americanlibraryinparis.org/timeline/circulation-desk-of-the-library-circa-1920/",
+              "label": "American Library in Paris · 1920"
+            }
+          ]
+        },
+        {
+          "year": 1944,
+          "title": {
+            "ru": "Талоны после освобождения",
+            "en": "Coupons after liberation"
+          },
+          "summary": {
+            "ru": "Париж освобождён от немецкой оккупации. На улицах празднуют, но для обычной покупки по-прежнему нужны и деньги, и талоны. Два разных ритма перемен помещаются в одном дне.",
+            "en": "Paris has been liberated from German occupation. The streets are full of celebrations, yet an ordinary purchase still takes both money and ration coupons. Change moves at two speeds in a single day."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "К освобождению Парижа в 1944 году движение транспорта было нарушено, а продукты доставляли с трудом.",
+                "en": "By the liberation of Paris in 1944, transport had broken down and food supplies were difficult to obtain."
+              },
+              "url": "https://www.museeliberation-leclerc-moulin.paris.fr/le-musee/la-liberation-de-paris",
+              "label": "Musée de la Libération de Paris"
+            },
+            {
+              "text": {
+                "ru": "Талон определял долю покупателя и не заменял оплату. Система нормирования пережила освобождение.",
+                "en": "A coupon established a buyer’s allowance but did not replace payment. Rationing outlasted liberation."
+              },
+              "url": "https://www.museeliberation-leclerc-moulin.paris.fr/ressources/ressource-pour-les-scolaires/portefeuille-de-tickets-de-rationnement-de-maurice",
+              "label": "Musée de la Libération · Rationnement"
+            },
+            {
+              "text": {
+                "ru": "Марсель д’Эйи, Жермен де Дуглас и Марсель Пужоль сняли освобождение Парижа для себя, без редакционного задания.",
+                "en": "Marcelle d’Heilly, Germaine de Douglas and Marcelle Poujol photographed the liberation for themselves, without a press assignment."
+              },
+              "url": "https://www.museeliberation-leclerc-moulin.paris.fr/actualites/femmes-photographes-de-la-liberation-de-paris",
+              "label": "Musée de la Libération · Photographes"
+            }
+          ],
+          "place": {
+            "ru": "Парижские лавки и Елисейские Поля",
+            "en": "Paris shops and the Champs-Élysées"
+          },
+          "daily": {
+            "ru": "Перед выходом женщина кладёт в карман кошелёк с талонами. По пути за продуктами она останавливается перед толпой, достаёт камеру и наводит резкость на лица соседей. Плёнку посмотрит позже.",
+            "en": "A woman slips a wallet of coupons into her pocket. On the way to shop she pauses at the edge of a crowd, takes out her camera and focuses on the faces of her neighbours. The film will have to wait."
+          },
+          "artQuery": "Libération Paris 1944 civilians Champs Elysées streets",
+          "sources": [
+            {
+              "url": "https://www.museeliberation-leclerc-moulin.paris.fr/le-musee/la-liberation-de-paris",
+              "label": "Musée de la Libération de Paris"
+            },
+            {
+              "url": "https://www.museeliberation-leclerc-moulin.paris.fr/ressources/ressource-pour-les-scolaires/portefeuille-de-tickets-de-rationnement-de-maurice",
+              "label": "Musée de la Libération · Rationnement"
+            },
+            {
+              "url": "https://www.museeliberation-leclerc-moulin.paris.fr/actualites/femmes-photographes-de-la-liberation-de-paris",
+              "label": "Musée de la Libération · Photographes"
+            }
+          ]
+        },
+        {
+          "year": 1968,
+          "title": {
+            "ru": "Улица читает стену",
+            "en": "The street reads a wall"
+          },
+          "summary": {
+            "ru": "У парижской Школы изящных искусств взгляд цепляется за листы на ограде. Во время майских протестов один плакат умещает в нескольких словах спор, который продолжается на тротуаре.",
+            "en": "Sheets of paper catch the eye on the railings of the Paris art school. During the May protests a poster can compress into a few words an argument that carries on across the pavement."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Фотография Гёсты Виландера от 15 мая показывает прохожих, читающих плакаты на стене и ограде школы.",
+                "en": "Gösta Wilander’s photograph of 15 May shows passers-by reading posters on the school wall and railings."
+              },
+              "url": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/mai-68-a-l-ecole-nationale-superieure-des-beaux-arts-14-rue-bonaparte-6eme",
+              "label": "Paris Musées · Gösta Wilander"
+            },
+            {
+              "text": {
+                "ru": "В коллекции школы сохранился плакат «Порядок царит». В конце мая Народная мастерская отпечатала его методом шелкографии.",
+                "en": "The school holds a poster titled “Order Reigns”. The Popular Workshop produced the screen print in late May."
+              },
+              "url": "https://beauxartsparis.fr/en/node/1986",
+              "label": "Beaux-Arts de Paris · Atelier populaire"
+            }
+          ],
+          "place": {
+            "ru": "Улица Бонапарта, 14",
+            "en": "14 rue Bonaparte"
+          },
+          "daily": {
+            "ru": "По дороге на занятия студентка замечает у решётки знакомого. Они спорят о надписи и отступают на другую сторону улицы. Издалека рисунок понятен, а мелкую строку уже не разобрать.",
+            "en": "On her way to class a student spots a friend at the railings. They argue over a caption and step across the street. The image still makes sense at a distance, but the fine print has disappeared."
+          },
+          "artQuery": "Paris Mai 1968 atelier populaire Beaux Arts affiches",
+          "sources": [
+            {
+              "url": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/mai-68-a-l-ecole-nationale-superieure-des-beaux-arts-14-rue-bonaparte-6eme",
+              "label": "Paris Musées · Gösta Wilander"
+            },
+            {
+              "url": "https://beauxartsparis.fr/en/node/1986",
+              "label": "Beaux-Arts de Paris · Atelier populaire"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Метро под стеклянными бусами",
+            "en": "A necklace for the Métro"
+          },
+          "summary": {
+            "ru": "У Комеди Франсез вместо привычной вывески метро над лестницей расцвели разноцветные стеклянные бусы. В новом веке у скульптуры есть будничное назначение: указывать дорогу к поезду.",
+            "en": "Near the Comédie-Française, coloured glass beads bloom over a stairway into the Métro. A sculpture for the new millennium has an everyday job: showing people the way to a train."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Жан-Мишель Отониель создал «Киоск полуночников» в 2000 году из бусин муранского стекла.",
+                "en": "Jean-Michel Othoniel made Le Kiosque des Noctambules in 2000 using beads of Murano glass."
+              },
+              "url": "https://parisjetaime.com/eng/article/balade-du-palais-royal-a-la-place-vendome-a789",
+              "label": "Paris je t’aime · Palais-Royal"
+            },
+            {
+              "text": {
+                "ru": "Это один из входов на станцию «Пале-Рояль — Музей Лувра».",
+                "en": "It marks an entrance to Palais Royal – Musée du Louvre station."
+              },
+              "url": "https://www.ratp.fr/decouvrir/culture-et-sport/culture/station-tuileries",
+              "label": "RATP · Art et métro"
+            },
+            {
+              "text": {
+                "ru": "Линии киоска отсылают к узорам Эктора Гимара, автора знаменитых входов в метро в стиле модерн.",
+                "en": "The curves echo the designs of Hector Guimard, known for his Art Nouveau Métro entrances."
+              },
+              "url": "https://www.petitpalais.paris.fr/sites/default/files/content/press-kits/dp_othoniel.pdf",
+              "label": "Petit Palais · Jean-Michel Othoniel"
+            }
+          ],
+          "place": {
+            "ru": "Пале-Рояль, площадь Колетт",
+            "en": "Palais-Royal, Place Colette"
+          },
+          "daily": {
+            "ru": "Утром пассажир проходит под бусами не глядя. Вечером он ждёт подругу у входа и успевает заметить, как свет меняет цвет стекла. Теперь место встречи можно описать без адреса.",
+            "en": "A commuter walks beneath the beads without looking up. Waiting there for a friend that evening, he has time to watch the light change the colour of the glass. He can now describe their meeting place without an address."
+          },
+          "artQuery": "Paris Place Colette kiosque Noctambules 2000",
+          "sources": [
+            {
+              "url": "https://parisjetaime.com/eng/article/balade-du-palais-royal-a-la-place-vendome-a789",
+              "label": "Paris je t’aime · Palais-Royal"
+            },
+            {
+              "url": "https://www.ratp.fr/decouvrir/culture-et-sport/culture/station-tuileries",
+              "label": "RATP · Art et métro"
+            },
+            {
+              "url": "https://www.petitpalais.paris.fr/sites/default/files/content/press-kits/dp_othoniel.pdf",
+              "label": "Petit Palais · Jean-Michel Othoniel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "london",
+      "name": {
+        "ru": "Лондон",
+        "en": "London"
+      },
+      "country": {
+        "ru": "Великобритания",
+        "en": "United Kingdom"
+      },
+      "lat": 51.5074,
+      "lon": -0.1278,
+      "summary": {
+        "ru": "Лондон умеет менять назначение зданий прямо на глазах. В парке вырастает дворец из стекла, в метро разворачивают постели, а бывший машинный зал принимает первое произведение искусства.",
+        "en": "London has a gift for finding new uses for space. A glass palace rises in a park, bedding appears in the Underground and a former turbine hall welcomes its first work of art."
+      },
+      "journeys": [
+        {
+          "year": 1666,
+          "title": {
+            "ru": "Сыр в саду",
+            "en": "Cheese in the garden"
+          },
+          "summary": {
+            "ru": "Великий пожар меняет очертания Лондона. Дневник одного горожанина задаёт иной масштаб: что спасать в доме, если всё взять с собой нельзя?",
+            "en": "The Great Fire is changing the outline of London. One resident’s diary brings the story down to a smaller scale. What do you save when you cannot carry everything?"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В Лондоне XVII века ходили пешком и пользовались речными лодками. Экипаж могли позволить себе состоятельные люди.",
+                "en": "In 17th-century London people went on foot or took a boat on the river. The wealthy could afford a coach."
+              },
+              "url": "https://www.londonmuseum.org.uk/schools-communities/schools/resources/the-great-fire-of-london/",
+              "label": "London Museum · Great Fire"
+            },
+            {
+              "text": {
+                "ru": "Сэмюэл Пипс закопал в саду вино и пармезан. Его дом на Ситинг-лейн уцелел.",
+                "en": "Samuel Pepys buried wine and Parmesan in his garden. His home in Seething Lane survived the fire."
+              },
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/samuel-pepys/",
+              "label": "London Museum · Samuel Pepys"
+            }
+          ],
+          "place": {
+            "ru": "Ситинг-лейн, Сити",
+            "en": "Seething Lane, City of London"
+          },
+          "daily": {
+            "ru": "Женщина укладывает в узел бельё и семейные бумаги. У двери снова развязывает: если придётся идти пешком до реки, ноша слишком тяжела. С собой остаётся только то, что помещается в руках.",
+            "en": "A woman ties linen and family papers in a bundle. At the door she unties it again: it is too heavy to carry all the way to the river. She keeps only what will fit in her arms."
+          },
+          "artQuery": "Great Fire London 1666 painting Thames panorama",
+          "sources": [
+            {
+              "url": "https://www.londonmuseum.org.uk/schools-communities/schools/resources/the-great-fire-of-london/",
+              "label": "London Museum · Great Fire"
+            },
+            {
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/samuel-pepys/",
+              "label": "London Museum · Samuel Pepys"
+            }
+          ]
+        },
+        {
+          "year": 1851,
+          "title": {
+            "ru": "Вязы под стеклянной крышей",
+            "en": "Elms under glass"
+          },
+          "summary": {
+            "ru": "У дворца Всемирной выставки необычный масштаб. Под прозрачной крышей поместились взрослые вязы. В галереях неподалёку от локомотива можно увидеть целую улицу миниатюрных домов для пчёл.",
+            "en": "The Great Exhibition building is on a remarkable scale. Full-grown elm trees fit under its glass roof. In the galleries, alongside a locomotive, there is even a collection of tiny houses for bees."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Садовник и архитектор Джозеф Пакстон спроектировал здание, под крышей которого сохранили большие вязы. На стройку ушло девять месяцев.",
+                "en": "Gardener and architect Joseph Paxton designed a building tall enough to enclose mature elms. Construction took nine months."
+              },
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/what-was-great-exhibition-1851/",
+              "label": "London Museum · Great Exhibition"
+            },
+            {
+              "text": {
+                "ru": "Для посетителей экспонаты распределили по странам и четырём разделам: сырьё, машины, промышленные изделия и изящные искусства.",
+                "en": "Visitors found exhibits organised by country and by four divisions: raw materials, machinery, manufactured goods and fine arts."
+              },
+              "url": "https://albert.rct.uk/explore/themes/great-exhibition-of-1851/the-exhibition",
+              "label": "Royal Collection Trust · 1851"
+            },
+            {
+              "text": {
+                "ru": "Показывали и алмаз Кохинур, и ульи Джона Милтона, и кран, с помощью которого строили сам дворец.",
+                "en": "The displays ranged from the Koh-i-Noor diamond and John Milton’s beehives to the crane used to build the palace."
+              },
+              "url": "https://albert.rct.uk/explore/themes/great-exhibition-of-1851/the-exhibition",
+              "label": "Royal Collection Trust · 1851"
+            },
+            {
+              "text": {
+                "ru": "В Лондонском архиве сохранилась карикатура на толпу у входа в первый день дешёвых билетов.",
+                "en": "The London Archives holds a cartoon of the crush at the entrance on the first cheap admission day."
+              },
+              "url": "https://www.thelondonarchives.org/blog/the-great-exhibition",
+              "label": "The London Archives · Great Exhibition"
+            }
+          ],
+          "place": {
+            "ru": "Гайд-парк, Хрустальный дворец",
+            "en": "Hyde Park, Crystal Palace"
+          },
+          "daily": {
+            "ru": "Столяр отложил шиллинг на вход и выбрал будний день. Сначала он заглядывает под выставленные столы, чтобы рассмотреть соединения ножек. За витриной с ульями в форме домов задерживается дольше, чем у знаменитого алмаза.",
+            "en": "A joiner has saved a shilling and picked a weekday. First he peers under the tables on display to see how the legs are joined. The beehives shaped like little houses hold his attention longer than the famous diamond."
+          },
+          "artQuery": "Great Exhibition 1851 Hyde Park Crystal Palace interior Joseph Nash",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "1 мая королева Виктория и принц Альберт с детьми присутствовали на открытии.",
+                "en": "Queen Victoria, Prince Albert and their children attended the opening on 1 May."
+              },
+              "url": "https://albert.rct.uk/explore/themes/great-exhibition-of-1851/the-exhibition",
+              "label": "Royal Collection Trust · 1851"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "11 октября выставка закрылась для публики. Заключительная церемония состоялась 15 октября.",
+                "en": "The exhibition closed to the public on 11 October. The final ceremony followed on 15 October."
+              },
+              "url": "https://albert.rct.uk/explore/themes/great-exhibition-of-1851/the-exhibition",
+              "label": "Royal Collection Trust · 1851"
+            }
+          ],
+          "prices": [
+            {
+              "item": {
+                "ru": "Льготный вход с понедельника по четверг после введения «шиллинговых дней»",
+                "en": "Monday to Thursday admission once “shilling days” began"
+              },
+              "amount": {
+                "ru": "1 шиллинг",
+                "en": "1 shilling"
+              },
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/what-was-great-exhibition-1851/",
+              "label": "London Museum · Great Exhibition"
+            },
+            {
+              "item": {
+                "ru": "Дневной билет в зависимости от дня недели",
+                "en": "Day ticket depending on the day of the week"
+              },
+              "amount": {
+                "ru": "1–5 шиллингов",
+                "en": "1–5 shillings"
+              },
+              "url": "https://albert.rct.uk/explore/themes/great-exhibition-of-1851/the-exhibition",
+              "label": "Royal Collection Trust · 1851"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/what-was-great-exhibition-1851/",
+              "label": "London Museum · Great Exhibition"
+            },
+            {
+              "url": "https://albert.rct.uk/explore/themes/great-exhibition-of-1851/the-exhibition",
+              "label": "Royal Collection Trust · 1851"
+            },
+            {
+              "url": "https://www.thelondonarchives.org/blog/the-great-exhibition",
+              "label": "The London Archives · Great Exhibition"
+            }
+          ]
+        },
+        {
+          "year": 1888,
+          "title": {
+            "ru": "Цена разговора",
+            "en": "The price of talking"
+          },
+          "summary": {
+            "ru": "На спичечной фабрике разговор с соседкой мог стоить части заработка. В 1888 году работницы Боу сделали условия своего труда предметом разговора всего города.",
+            "en": "At a match factory, talking to a neighbour could cost a worker part of her pay. In 1888 the women of Bow made their working conditions a subject of conversation across London."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На фабрике Bryant & May в Боу работниц могли оштрафовать за неубранную скамью, грязные ноги или разговор.",
+                "en": "At Bryant & May in Bow, workers could be fined for an untidy bench, dirty feet or talking."
+              },
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/match-girls-strike-1888/",
+              "label": "London Museum · Bryant & May"
+            },
+            {
+              "text": {
+                "ru": "В июле около 1 400 работников фабрики, в основном женщин, вышли на забастовку. Она длилась три недели.",
+                "en": "In July around 1,400 factory workers, most of them women, walked out. The strike lasted three weeks."
+              },
+              "url": "https://www.english-heritage.org.uk/visit/blue-plaques/match-girls-strike/",
+              "label": "English Heritage · Bow"
+            },
+            {
+              "text": {
+                "ru": "Среди результатов забастовки были отмена штрафов и вычетов за рабочие материалы, а также новый порядок рассмотрения жалоб.",
+                "en": "The strike ended fines and deductions for work materials and brought in a procedure for handling grievances."
+              },
+              "url": "https://edm.parliament.uk/early-day-motion/56721/matchgirls-industrial-action-1888",
+              "label": "UK Parliament · Matchgirls industrial action"
+            }
+          ],
+          "place": {
+            "ru": "Боу, Ист-Энд",
+            "en": "Bow, East End"
+          },
+          "daily": {
+            "ru": "После смены две работницы сравнивают заработок. Одна перечисляет вычеты, другая считает, сколько осталось на неделю. Возле ворот к ним присоединяются ещё несколько женщин с тем же вопросом.",
+            "en": "Two workers compare pay after their shift. One lists deductions, the other works out what is left for the week. At the gate several more women join them with the same question."
+          },
+          "artQuery": "Bryant May matchgirls strike Bow 1888 women",
+          "sources": [
+            {
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/match-girls-strike-1888/",
+              "label": "London Museum · Bryant & May"
+            },
+            {
+              "url": "https://www.english-heritage.org.uk/visit/blue-plaques/match-girls-strike/",
+              "label": "English Heritage · Bow"
+            },
+            {
+              "url": "https://edm.parliament.uk/early-day-motion/56721/matchgirls-industrial-action-1888",
+              "label": "UK Parliament · Matchgirls industrial action"
+            }
+          ]
+        },
+        {
+          "year": 1940,
+          "title": {
+            "ru": "Ночлег под городом",
+            "en": "A bed beneath the city"
+          },
+          "summary": {
+            "ru": "В Лондоне военных лет привычная дорога на работу и место для сна могут оказаться в одном пространстве. На снимке Билла Брандта вдоль тоннеля лежат укрывшиеся здесь люди.",
+            "en": "In wartime London, the route to work and a place to sleep can be the same space. A photograph by Bill Brandt shows people asleep along a tunnel."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Поначалу лондонцы использовали станции метро как убежища без официального разрешения.",
+                "en": "Londoners initially took shelter in Underground stations without official permission."
+              },
+              "url": "https://www.londonmuseum.org.uk/blog/blitz-underground-how-war-artists-saw-tube-shelters/",
+              "label": "London Museum · War artists"
+            },
+            {
+              "text": {
+                "ru": "Фотография Билла Брандта из коллекции Лондонского музея запечатлела в 1940 году людей, спящих в тоннеле у станции Ливерпуль-стрит.",
+                "en": "Bill Brandt’s 1940 photograph in the London Museum collection records people sleeping in a tunnel near Liverpool Street station."
+              },
+              "url": "https://www.londonmuseum.org.uk/collections/v/object-515052/liverpool-street-station-underground-shelter-during-the-blitz/",
+              "label": "London Museum · Bill Brandt"
+            }
+          ],
+          "place": {
+            "ru": "Метро у Ливерпуль-стрит",
+            "en": "Underground near Liverpool Street"
+          },
+          "daily": {
+            "ru": "Семья расстилает одеяло и складывает пальто вместо подушек. Мать проверяет, под рукой ли школьная сумка. Завтра утром всё придётся свернуть и понести наверх.",
+            "en": "A family spreads a blanket and folds coats into pillows. A mother checks that a school bag is within reach. In the morning everything will have to be rolled up and carried back upstairs."
+          },
+          "artQuery": "London Underground shelter 1940 Liverpool Street civilians",
+          "sources": [
+            {
+              "url": "https://www.londonmuseum.org.uk/blog/blitz-underground-how-war-artists-saw-tube-shelters/",
+              "label": "London Museum · War artists"
+            },
+            {
+              "url": "https://www.londonmuseum.org.uk/collections/v/object-515052/liverpool-street-station-underground-shelter-during-the-blitz/",
+              "label": "London Museum · Bill Brandt"
+            }
+          ]
+        },
+        {
+          "year": 1966,
+          "title": {
+            "ru": "Примерочная для новой музыки",
+            "en": "A fitting room for pop"
+          },
+          "summary": {
+            "ru": "В Сохо музыку можно услышать ещё до покупки пластинки. Владелец бутика приглашает группу играть в магазине, а музыкантам нужна одежда, по которой их узнают со сцены.",
+            "en": "In Soho you can hear the music before buying the record. A boutique owner books a band to play in the shop, and the musicians want clothes that fans will recognise on stage."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1966 году обложка журнала Time представила Лондон центром молодёжной культуры. Некоторые бутики платили музыкантам за выступления в зале.",
+                "en": "A 1966 Time cover celebrated London as a centre of youth culture. Some boutiques paid musicians to perform in the shop."
+              },
+              "url": "https://www.londonmuseum.org.uk/blog/music-icons-soho-fashion-streets-the-swinging-60s/",
+              "label": "London Museum · Soho"
+            },
+            {
+              "text": {
+                "ru": "В Челси магазин Мэри Куант Bazaar привлекал взгляды манекенами в необычных позах. Внутри продавали в том числе шарфы, колготки и украшения.",
+                "en": "In Chelsea, Mary Quant’s Bazaar caught the eye with mannequins in unusual poses. The shop sold scarves, tights and jewellery among other things."
+              },
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-mary-quant-revolutionised-1960s-fashion/",
+              "label": "London Museum · Mary Quant"
+            }
+          ],
+          "place": {
+            "ru": "Карнаби-стрит и Кингс-роуд",
+            "en": "Carnaby Street and King’s Road"
+          },
+          "daily": {
+            "ru": "После работы подруги примеряют яркие шарфы. Одну интересует цена, другую занятно одетый манекен. Домой они уходят без покупки, но с идеей, как переделать воротник старого пальто.",
+            "en": "After work two friends try on bright scarves. One studies the prices, the other a striking mannequin. They go home empty-handed but with an idea for altering an old coat collar."
+          },
+          "artQuery": "London Carnaby Street 1966 fashion boutiques",
+          "sources": [
+            {
+              "url": "https://www.londonmuseum.org.uk/blog/music-icons-soho-fashion-streets-the-swinging-60s/",
+              "label": "London Museum · Soho"
+            },
+            {
+              "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-mary-quant-revolutionised-1960s-fashion/",
+              "label": "London Museum · Mary Quant"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "По пандусу к искусству",
+            "en": "A ramp into art"
+          },
+          "summary": {
+            "ru": "На южном берегу Темзы открывается галерея, у которой осталась труба электростанции. Внутрь ведёт длинный спуск. Пока глаза привыкают к масштабу зала, первая встреча с архитектурой уже состоялась.",
+            "en": "On the south bank of the Thames a new gallery has kept the chimney of a power station. The long descent inside is a first encounter with architecture, before your eyes have even adjusted to the scale of the hall."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Галерею Тейт Модерн разместили в бывшей электростанции Бэнксайд.",
+                "en": "Tate Modern occupies the former Bankside Power Station."
+              },
+              "url": "https://historicengland.org.uk/education/schools-resources/educational-images/tate-modern-bankside-power-station-london-nmr-21450-04",
+              "label": "Historic England · Bankside"
+            },
+            {
+              "text": {
+                "ru": "Архитекторы Herzog & de Meuron задумали западный пандус и как вход, и как место встречи. В мае 2000 года в Турбинном зале открылась их выставка.",
+                "en": "Herzog & de Meuron designed the west ramp as both an entrance and a meeting place. Their exhibition opened in the Turbine Hall in May 2000."
+              },
+              "url": "https://www.herzogdemeuron.com/projects/126-tate-modern/?trk=public_post_comment-text",
+              "label": "Herzog & de Meuron · Tate Modern"
+            }
+          ],
+          "place": {
+            "ru": "Бэнксайд, Тейт Модерн",
+            "en": "Bankside, Tate Modern"
+          },
+          "daily": {
+            "ru": "Друзья условились встретиться у входа. Один ждёт у реки, другой спустился по пандусу. Увидев наконец друг друга, они идут вдоль Турбинного зала, всё ещё обсуждая само здание.",
+            "en": "Two friends arrange to meet at the entrance. One waits by the river; the other has taken the ramp down. Finally reunited, they walk along the Turbine Hall still talking about the building itself."
+          },
+          "artQuery": "Tate Modern Turbine Hall London Bankside 2000",
+          "sources": [
+            {
+              "url": "https://historicengland.org.uk/education/schools-resources/educational-images/tate-modern-bankside-power-station-london-nmr-21450-04",
+              "label": "Historic England · Bankside"
+            },
+            {
+              "url": "https://www.herzogdemeuron.com/projects/126-tate-modern/?trk=public_post_comment-text",
+              "label": "Herzog & de Meuron · Tate Modern"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "berlin",
+      "name": {
+        "ru": "Берлин",
+        "en": "Berlin"
+      },
+      "country": {
+        "ru": "Германия",
+        "en": "Germany"
+      },
+      "lat": 52.52,
+      "lon": 13.405,
+      "summary": {
+        "ru": "У Берлина несколько карт. Железная дорога соединяет окраины, закон меняет границы за один день, а на Бернауэр-штрассе однажды разделительная линия проходит между домом и тротуаром.",
+        "en": "Berlin has several maps. A railway links its edges, a law redraws its limits in a day, and on Bernauer Strasse a dividing line once ran between a house and its pavement."
+      },
+      "journeys": [
+        {
+          "year": 1871,
+          "title": {
+            "ru": "Поезд, в который не сесть",
+            "en": "A train you cannot board"
+          },
+          "summary": {
+            "ru": "Берлин стал столицей Германской империи. На окраине есть своя большая новость: по первому участку будущей кольцевой дороги уже идут составы. Только пассажирам пока рано искать кассу.",
+            "en": "Berlin has become the capital of the German Empire. On the outskirts there is another piece of news: trains are running on the first stretch of the future ring railway. It is too soon to look for a ticket office."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1871 году Берлин получил статус имперской столицы. В последующие десятилетия в городе открывалось множество предприятий.",
+                "en": "Berlin became the imperial capital in 1871. Many new businesses opened in the decades that followed."
+              },
+              "url": "https://www.berlin.de/en/history/8479394-8619314-the-imperial-capital.en.html",
+              "label": "Berlin.de · Imperial capital"
+            },
+            {
+              "text": {
+                "ru": "Первый участок будущей кольцевой линии носил название «Соединительная железная дорога». Поначалу по нему шли только грузы.",
+                "en": "The first section of the future Ringbahn was called the connecting railway. Initially it carried freight only."
+              },
+              "url": "https://sbahn.berlin/aktuelles/artikel/150-jahre-ringbahn-was-fuer-ein-jubilaeum/",
+              "label": "S-Bahn Berlin · Ringbahn"
+            }
+          ],
+          "place": {
+            "ru": "От Моабита до Шёнеберга",
+            "en": "Moabit to Schöneberg"
+          },
+          "daily": {
+            "ru": "Работник склада в Моабите сверяет накладную с пометками на ящиках. До Шёнеберга теперь есть железнодорожная связь, но сам он после смены, как обычно, отправится домой пешком.",
+            "en": "A warehouse worker in Moabit checks the delivery note against marks on the crates. There is now a rail connection to Schöneberg, but when his shift ends he will still walk home as usual."
+          },
+          "artQuery": "Berlin 1871 Moabit Eisenbahn Schöneberg Ringbahn",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "17 июля началось движение между Моабитом и Шёнебергом.",
+                "en": "Service between Moabit and Schöneberg began on 17 July."
+              },
+              "url": "https://sbahn.berlin/aktuelles/artikel/150-jahre-ringbahn-was-fuer-ein-jubilaeum/",
+              "label": "S-Bahn Berlin · Ringbahn"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.berlin.de/en/history/8479394-8619314-the-imperial-capital.en.html",
+              "label": "Berlin.de · Imperial capital"
+            },
+            {
+              "url": "https://sbahn.berlin/aktuelles/artikel/150-jahre-ringbahn-was-fuer-ein-jubilaeum/",
+              "label": "S-Bahn Berlin · Ringbahn"
+            }
+          ]
+        },
+        {
+          "year": 1920,
+          "title": {
+            "ru": "Стать берлинцем за ночь",
+            "en": "A Berliner overnight"
+          },
+          "summary": {
+            "ru": "Жителям Шарлоттенбурга не пришлось никуда переезжать, чтобы стать берлинцами. Осенью граница столицы пересекла их порог на бумаге. На улице за окном всё осталось на месте.",
+            "en": "Charlottenburg residents did not have to move to become Berliners. In autumn the capital crossed their threshold on paper. Outside the window the street looked exactly the same."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "1 октября закон объединил восемь городов, включая сам Берлин, а также сельские общины и поместья. Население Большого Берлина составило около 3,8 миллиона.",
+                "en": "On 1 October the law brought together eight towns including Berlin itself, along with rural communities and estates. Greater Berlin had some 3.8 million residents."
+              },
+              "url": "https://www.berlin.de/en/history/8481401-8619314-greater-berlin-act.en.html",
+              "label": "Berlin.de · Greater Berlin Act"
+            },
+            {
+              "text": {
+                "ru": "Среди прежде самостоятельных городов были Шарлоттенбург, Шпандау и Кёпеник. Новую территорию разделили на 20 административных районов.",
+                "en": "Charlottenburg, Spandau and Köpenick had been independent towns. The expanded city was divided into 20 administrative districts."
+              },
+              "url": "https://www.berlin.de/politische-bildung/politikportal/politik-in-berlin/hauptverwaltung-und-bezirksverwaltung/entstehung-und-entwicklung-der-bezirke/",
+              "label": "Berlin.de · Bezirke"
+            }
+          ],
+          "place": {
+            "ru": "Шарлоттенбург",
+            "en": "Charlottenburg"
+          },
+          "daily": {
+            "ru": "Утром хозяйка пансиона пишет новому постояльцу, как добраться. Она перечитывает строку адреса, добавляет название большого города и оставляет прежнее объяснение, у какого дома свернуть.",
+            "en": "A boarding-house owner writes directions for a new guest. She rereads the address, adds the name of the larger city and leaves her instructions on where to turn just as they were."
+          },
+          "artQuery": "Gross Berlin 1920 map Charlottenburg",
+          "sources": [
+            {
+              "url": "https://www.berlin.de/en/history/8481401-8619314-greater-berlin-act.en.html",
+              "label": "Berlin.de · Greater Berlin Act"
+            },
+            {
+              "url": "https://www.berlin.de/politische-bildung/politikportal/politik-in-berlin/hauptverwaltung-und-bezirksverwaltung/entstehung-und-entwicklung-der-bezirke/",
+              "label": "Berlin.de · Bezirke"
+            }
+          ]
+        },
+        {
+          "year": 1936,
+          "title": {
+            "ru": "За олимпийскими флагами",
+            "en": "Behind the Olympic flags"
+          },
+          "summary": {
+            "ru": "На фотографиях Берлина много флагов. Понять, что происходило в городе, помогает и то, чего нет в кадре: на время Игр нацистские власти убрали многие антисемитские надписи. Преследования продолжались.",
+            "en": "Berlin photographs show plenty of flags. What is absent from the frame also tells a story. Nazi authorities temporarily removed many antisemitic signs for the Games. Persecution continued."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "К летним Играм построили новый стадион и олимпийскую деревню. На домах и памятниках появились олимпийские и нацистские флаги.",
+                "en": "A new stadium and an Olympic village were built for the Summer Games. Olympic and Nazi flags hung from homes and monuments."
+              },
+              "url": "https://encyclopedia.ushmm.org/content/en/gallery/the-nazi-olympics-berlin-1936-photographs",
+              "label": "US Holocaust Memorial Museum · Berlin 1936"
+            },
+            {
+              "text": {
+                "ru": "Нацистский режим использовал Игры для пропаганды. Скрывая признаки дискриминации от гостей, власти продолжали преследовать евреев и рома.",
+                "en": "The Nazi regime used the Games as propaganda. While concealing signs of discrimination from visitors, the authorities continued to persecute Jews and Roma."
+              },
+              "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-olympics-berlin-1936",
+              "label": "US Holocaust Memorial Museum · Olympic Games"
+            }
+          ],
+          "place": {
+            "ru": "Олимпийский стадион и улицы Берлина",
+            "en": "Olympic Stadium and the streets of Berlin"
+          },
+          "daily": {
+            "ru": "В берлинской семье рассматривают снимок стадиона. На обороте дочь пишет, что здесь видит, и отдельно записывает то, о чём по открытке нельзя догадаться. Эти списки совсем разные.",
+            "en": "A Berlin family examines a picture of the stadium. On the back a daughter writes what she can see, then notes what a postcard could never tell a visitor. The two lists are very different."
+          },
+          "artQuery": "Berlin 1936 Olympic stadium exterior architecture",
+          "sources": [
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/gallery/the-nazi-olympics-berlin-1936-photographs",
+              "label": "US Holocaust Memorial Museum · Berlin 1936"
+            },
+            {
+              "url": "https://encyclopedia.ushmm.org/content/en/article/the-nazi-olympics-berlin-1936",
+              "label": "US Holocaust Memorial Museum · Olympic Games"
+            }
+          ]
+        },
+        {
+          "year": 1961,
+          "title": {
+            "ru": "Между домом и тротуаром",
+            "en": "Between house and pavement"
+          },
+          "summary": {
+            "ru": "На Бернауэр-штрассе раздел города можно измерить шириной шага. Дом стоит в одном секторе, а тротуар у его дверей уже в другом. Строительство стены превратило привычные встречи в проблему.",
+            "en": "On Bernauer Strasse the division of the city can be measured in a single step. A house stands in one sector, its doorstep faces a pavement in another. The building of the Wall disrupted everyday meetings."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На южной стороне улицы жилые дома относились к советскому сектору, а тротуар перед ними к французскому.",
+                "en": "The houses on the south side belonged to the Soviet sector, but the pavement in front was in the French sector."
+              },
+              "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bernauer-strasse-649692.en.php",
+              "label": "Berlin.de · Bernauer Straße"
+            },
+            {
+              "text": {
+                "ru": "Стена разлучила семьи и друзей по разные стороны границы между районами Веддинг и Митте.",
+                "en": "The Wall separated relatives and friends across the border between Wedding and Mitte."
+              },
+              "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse",
+              "label": "Stiftung Berliner Mauer"
+            },
+            {
+              "text": {
+                "ru": "Бранденбургские ворота оказались в закрытой зоне, недоступной для жителей обеих частей города.",
+                "en": "The Brandenburg Gate was left inside a restricted area that residents of neither half of the city could visit."
+              },
+              "url": "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+              "label": "Berlin.de · Brandenburger Tor"
+            }
+          ],
+          "place": {
+            "ru": "Бернауэр-штрассе",
+            "en": "Bernauer Strasse"
+          },
+          "daily": {
+            "ru": "У женщины на столе два конверта. Один нужно отправить родственнику в другой город. Второй предназначен подруге, которой совсем недавно можно было просто занести записку по дороге за покупками.",
+            "en": "A woman has two envelopes on her table. One goes to a relative in another town. The other is for a friend who, until recently, could have been handed a note on the way to the shops."
+          },
+          "artQuery": "Bernauer Strasse street Berlin 1961 houses",
+          "sources": [
+            {
+              "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bernauer-strasse-649692.en.php",
+              "label": "Berlin.de · Bernauer Straße"
+            },
+            {
+              "url": "https://www.stiftung-berliner-mauer.de/en/berlin-wall-memorial/historical-site/bernauer-strasse",
+              "label": "Stiftung Berliner Mauer"
+            },
+            {
+              "url": "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+              "label": "Berlin.de · Brandenburger Tor"
+            }
+          ]
+        },
+        {
+          "year": 1989,
+          "title": {
+            "ru": "Как далеко до другой стороны?",
+            "en": "How far is the other side?"
+          },
+          "summary": {
+            "ru": "Новость о переменах приходит с экрана телевизора. У перехода на Борнхольмер-штрассе уже собираются люди. В Берлине меняется само значение слова «рядом»: противоположный конец моста снова в нескольких минутах ходьбы.",
+            "en": "News of a change arrives on the television screen. People are gathering at the Bornholmer Strasse crossing. In Berlin the meaning of “nearby” is changing: the far end of the bridge is once again just a few minutes away."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "На пресс-конференции Гюнтер Шабовски преждевременно объявил о новом порядке выезда для граждан ГДР. Журналисты услышали, что он действует немедленно.",
+                "en": "At a press conference Günter Schabowski announced new travel rules for East German citizens prematurely. Journalists understood that they took effect immediately."
+              },
+              "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+              "label": "Berlin.de · Opening of the Wall"
+            },
+            {
+              "text": {
+                "ru": "Телеканал ARD вынес новость об открытии границы в начало выпуска. К переходам пришли жители Восточного Берлина.",
+                "en": "West German broadcaster ARD led its bulletin with news of an open border. East Berliners made their way to the crossings."
+              },
+              "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+              "label": "Berlin.de · Opening of the Wall"
+            },
+            {
+              "text": {
+                "ru": "На Борнхольмер-штрассе люди попали в Западный Берлин по мосту Бёзебрюкке. Бранденбургские ворота открылись позже.",
+                "en": "At Bornholmer Strasse, people walked into West Berlin across the Bösebrücke. The Brandenburg Gate opened later."
+              },
+              "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-647238.php",
+              "label": "Berlin.de · Bornholmer Straße"
+            }
+          ],
+          "place": {
+            "ru": "Борнхольмер-штрассе и мост Бёзебрюкке",
+            "en": "Bornholmer Strasse and the Bösebrücke bridge"
+          },
+          "daily": {
+            "ru": "Двое соседей спорят, правильно ли расслышали новости. Один достаёт из записной книжки адрес сестры на западе и переписывает его на клочок бумаги. У моста они замолкают. Никто из них не помнит, давно ли они в последний раз ходили этой дорогой.",
+            "en": "Two neighbours debate whether they heard the news correctly. One copies his sister’s address in the West from a notebook onto a scrap of paper. At the bridge they fall silent. Neither can remember when they last walked this way."
+          },
+          "artQuery": "Berlin 1989 Bornholmer Strasse Bösebrücke November opening borders",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "9 ноября жители Берлина пересекли границу на Борнхольмер-штрассе.",
+                "en": "On 9 November Berliners crossed the border at Bornholmer Strasse."
+              },
+              "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-647238.php",
+              "label": "Berlin.de · Bornholmer Straße"
+            },
+            {
+              "scope": "city",
+              "text": {
+                "ru": "22 декабря открылись Бранденбургские ворота.",
+                "en": "The Brandenburg Gate opened on 22 December."
+              },
+              "url": "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+              "label": "Berlin.de · Brandenburger Tor"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html",
+              "label": "Berlin.de · Opening of the Wall"
+            },
+            {
+              "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-647238.php",
+              "label": "Berlin.de · Bornholmer Straße"
+            },
+            {
+              "url": "https://www.berlin.de/en/attractions-and-sights/3560266-3104052-brandenburg-gate.en.html",
+              "label": "Berlin.de · Brandenburger Tor"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Площадь под парусом",
+            "en": "A square under sail"
+          },
+          "summary": {
+            "ru": "Над площадью между новыми зданиями натянуто полотнище. Снизу крыша напоминает огромный раскрытый зонт. Место встречи здесь можно назначить двумя словами: под куполом.",
+            "en": "Fabric stretches high above a plaza between new buildings. From below the roof looks like an enormous open umbrella. A meeting place here needs only three words: under the canopy."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "14 июня открылся Sony Center на Потсдамской площади. Комплекс спроектировал архитектор Хельмут Ян.",
+                "en": "The Sony Center opened at Potsdamer Platz on 14 June. Architect Helmut Jahn designed the complex."
+              },
+              "url": "https://www.das-center-am-potsdamer-platz.de/en/press/factsheet/",
+              "label": "Das Center · Potsdamer Platz"
+            },
+            {
+              "text": {
+                "ru": "Полосы ткани закреплены на стальном кольце, которое опирается на соседние здания.",
+                "en": "Strips of fabric are anchored to a steel ring supported by the surrounding buildings."
+              },
+              "url": "https://www.berlin.de/sehenswuerdigkeiten/3560868-3558930-center-am-potsdamer-platz.html",
+              "label": "Berlin.de · Sony Center"
+            }
+          ],
+          "place": {
+            "ru": "Потсдамская площадь",
+            "en": "Potsdamer Platz"
+          },
+          "daily": {
+            "ru": "Двое друзей идут в кино. Оба пришли заранее, один обходит двор в поисках хорошей точки для снимка, а второй пытается понять, где заканчивается одно здание и начинается другое.",
+            "en": "Two friends are early for the cinema. One walks around the courtyard looking for a camera angle; the other tries to tell where one building ends and the next begins."
+          },
+          "artQuery": "Berlin Potsdamer Platz 2000 Sony Center Dach",
+          "sources": [
+            {
+              "url": "https://www.das-center-am-potsdamer-platz.de/en/press/factsheet/",
+              "label": "Das Center · Potsdamer Platz"
+            },
+            {
+              "url": "https://www.berlin.de/sehenswuerdigkeiten/3560868-3558930-center-am-potsdamer-platz.html",
+              "label": "Berlin.de · Sony Center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rome",
+      "name": {
+        "ru": "Рим",
+        "en": "Rome"
+      },
+      "country": {
+        "ru": "Италия",
+        "en": "Italy"
+      },
+      "lat": 41.9028,
+      "lon": 12.4964,
+      "summary": {
+        "ru": "На одном склоне в Риме можно найти и улицу над мастерскими, и церковь, которую разобрали и перенесли. Спроси, какой этаж здесь первый, и придётся уточнить век.",
+        "en": "One Roman hillside holds a street above old workshops and the site of a church dismantled and moved elsewhere. To ask which floor is at ground level, you first need to name a century."
+      },
+      "journeys": [
+        {
+          "year": 100,
+          "title": {
+            "ru": "Что ещё не успели построить",
+            "en": "A skyline still to come"
+          },
+          "summary": {
+            "ru": "Перед тобой Рим Траяна, но без его знаменитой колонны. Если хочется увидеть город за сенатскими речами, загляни в обычный жилой квартал. Внизу открывают лавки, а на верхних этажах уже слышны шаги соседей.",
+            "en": "It is Trajan’s Rome, but his famous column is missing. For a glimpse of city life beyond the speeches of senators, turn into a residential street. Shopkeepers are opening up below; upstairs you can hear the neighbours moving about."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Курия Юлия на Форуме служила залом заседаний сената. Вид здания менялся: сегодняшний облик нельзя целиком переносить в 100 год.",
+                "en": "The Curia Julia on the Forum served as a meeting place for the Senate. The building changed over time, so its present appearance cannot simply be projected back to AD 100."
+              },
+              "url": "https://www.turismoroma.it/en/places/curia-iulia-church-santadriano",
+              "label": "Turismo Roma · Curia Iulia"
+            },
+            {
+              "text": {
+                "ru": "Плиний Младший произнёс хвалебную речь в честь Траяна. Жанр важен: оратор прославлял императора, а не давал независимую оценку его правления.",
+                "en": "Pliny the Younger delivered a speech in praise of Trajan. Its genre matters: the speaker was celebrating an emperor, not offering an independent assessment of his reign."
+              },
+              "url": "https://arts.st-andrews.ac.uk/panegyric/",
+              "label": "University of St Andrews · Latin Panegyric"
+            },
+            {
+              "text": {
+                "ru": "Инсулами называли многоквартирные дома. На примере более поздней инсулы II века у Капитолия видны лавки внизу и тесные квартиры наверху.",
+                "en": "An insula was a block of flats. A later, second-century example by the Capitoline Hill preserves the layout of shops below and cramped apartments above."
+              },
+              "url": "https://www.turismoroma.it/en/places/ara-coeli-insula",
+              "label": "Turismo Roma · Insula dell’Ara Coeli"
+            },
+            {
+              "text": {
+                "ru": "Большие термы Траяна откроются в 109 году. Они ещё не часть сегодняшнего маршрута.",
+                "en": "Trajan’s great baths will be dedicated in AD 109. They are not yet a stop on this walk."
+              },
+              "url": "https://www.turismoroma.it/it/luoghi/terme-di-traiano",
+              "label": "Turismo Roma · Terme di Traiano"
+            },
+            {
+              "text": {
+                "ru": "Форум Траяна открыли в 112 году. Колонну завершили ещё через год.",
+                "en": "Trajan’s Forum opened in AD 112. The column was completed a year later."
+              },
+              "url": "https://mercatiditraiano.it/en/infopage/foro-di-traiano",
+              "label": "Mercati di Traiano · Foro di Traiano"
+            }
+          ],
+          "place": {
+            "ru": "Римский форум и склон Капитолия",
+            "en": "Roman Forum and the Capitoline slope"
+          },
+          "daily": {
+            "ru": "Утром мальчик сбегает по лестнице к отцу в мастерскую. К полудню нужно отнести заказ на другую сторону Форума. На обратном пути он замедляет шаг у Курии: туда идут люди, чьих речей он не услышит. Вечером ему опять вверх по лестнице, мимо дверей других семей.",
+            "en": "A boy runs downstairs to his father’s workshop. By noon he must carry an order across the Forum. On the way back he slows outside the Curia, watching men go in to make speeches he will never hear. In the evening he climbs back up past the doors of the other families."
+          },
+          "artQuery": "Rome Roman Forum Curia Iulia Capitoline archaeological ruins",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "В сентябре и октябре 100 года Плиний Младший занимал должность консула. Его вступление в должность стало поводом для речи о Траяне.",
+                "en": "Pliny the Younger served as consul in September and October of AD 100. Taking office was the occasion for his tribute to Trajan."
+              },
+              "url": "https://dcc.dickinson.edu/pliny-letters/intro/life-of-pliny",
+              "label": "Dickinson College · Life of Pliny"
+            }
+          ],
+          "historicalName": {
+            "ru": "Рома",
+            "en": "Roma"
+          },
+          "sources": [
+            {
+              "url": "https://www.turismoroma.it/en/places/curia-iulia-church-santadriano",
+              "label": "Turismo Roma · Curia Iulia"
+            },
+            {
+              "url": "https://arts.st-andrews.ac.uk/panegyric/",
+              "label": "University of St Andrews · Latin Panegyric"
+            },
+            {
+              "url": "https://www.turismoroma.it/en/places/ara-coeli-insula",
+              "label": "Turismo Roma · Insula dell’Ara Coeli"
+            },
+            {
+              "url": "https://www.turismoroma.it/it/luoghi/terme-di-traiano",
+              "label": "Turismo Roma · Terme di Traiano"
+            },
+            {
+              "url": "https://mercatiditraiano.it/en/infopage/foro-di-traiano",
+              "label": "Mercati di Traiano · Foro di Traiano"
+            },
+            {
+              "url": "https://dcc.dickinson.edu/pliny-letters/intro/life-of-pliny",
+              "label": "Dickinson College · Life of Pliny"
+            }
+          ]
+        },
+        {
+          "year": 1500,
+          "title": {
+            "ru": "Дверь, которую разбирают",
+            "en": "A doorway opened by masons"
+          },
+          "summary": {
+            "ru": "Паломнику достаточно переступить порог. Чтобы этот шаг стал возможен, каменщикам пришлось разобрать кладку. Юбилейный год превращает одну из дверей римской базилики в цель долгого пути.",
+            "en": "A pilgrim only has to cross a threshold. Before that step was possible, masons had to take down a wall. The Jubilee has turned one doorway into the destination of a long journey."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "При Александре VI Святые врата в базилике Святого Петра открыли в канун Рождества 1499 года к юбилею 1500 года. Снаружи проём закрывала стена.",
+                "en": "Under Alexander VI the Holy Door at St Peter’s was opened on Christmas Eve 1499 for the Jubilee of 1500. A wall had sealed the opening on the outside."
+              },
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_14121999_porta-santa_en.html",
+              "label": "Vaticano · La Porta Santa"
+            },
+            {
+              "text": {
+                "ru": "Церемония закрытия состоялась уже 6 января 1501 года. В раствор при кладке помещали золотые и серебряные монеты.",
+                "en": "The closing ceremony took place on 6 January 1501. Gold and silver coins were set into the mortar."
+              },
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20010106_chiusura_en.html",
+              "label": "Vaticano · Chiusura della Porta Santa"
+            }
+          ],
+          "place": {
+            "ru": "Базилика Святого Петра",
+            "en": "St Peter’s Basilica"
+          },
+          "daily": {
+            "ru": "Путник рано выходит к базилике. У порога он снимает дорожную сумку с плеча и прижимает к себе, чтобы пропустить соседа. Вечером рисует знакомым контур проёма и объясняет, почему поспешил именно в этом году.",
+            "en": "A traveller sets out early for the basilica. At the threshold he gathers his bag to his chest to let someone pass. That evening he sketches the opening for friends and explains why he hurried to get here this year."
+          },
+          "artQuery": "Old Saint Peters Basilica Vatican 1500 Rome drawing",
+          "sources": [
+            {
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_14121999_porta-santa_en.html",
+              "label": "Vaticano · La Porta Santa"
+            },
+            {
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20010106_chiusura_en.html",
+              "label": "Vaticano · Chiusura della Porta Santa"
+            }
+          ]
+        },
+        {
+          "year": 1870,
+          "title": {
+            "ru": "Когда улица стала рекой",
+            "en": "When the street became a river"
+          },
+          "summary": {
+            "ru": "Пока Рим готовится к роли столицы, Тибр выходит из берегов. О масштабе перемен рассказывают и большая городская история, и простая необходимость отнести еду соседям наверх.",
+            "en": "As Rome prepares to become a capital, the Tiber overflows. There is the great political story of a city in transition, and the immediate need to get food upstairs to the neighbours."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Художник Элиу Веддер видел разлив Тибра в 1870 году. В воспоминаниях его жены упомянуты жители, которым доставляли еду на верхние этажи.",
+                "en": "Artist Elihu Vedder witnessed the Tiber flood of 1870. His wife recalled food being taken to people stranded on upper floors."
+              },
+              "url": "https://www.museodiroma.it/it/opera/la-piena-del-tevere-del-1870",
+              "label": "Museo di Roma · Elihu Vedder"
+            },
+            {
+              "text": {
+                "ru": "В 1870 году Рим перешёл под власть Итальянского королевства. Столицей город официально стал в следующем году.",
+                "en": "Rome came under the Kingdom of Italy in 1870. It formally became the capital the following year."
+              },
+              "url": "https://www.museodiroma.it/node/1008813",
+              "label": "Museo di Roma · Nascita di una capitale"
+            }
+          ],
+          "place": {
+            "ru": "От площади дель Пополо к мосту Мильвио",
+            "en": "Piazza del Popolo to Ponte Milvio"
+          },
+          "daily": {
+            "ru": "Хозяйка лавки переносит с нижней полки бумагу и ткань. К обеду внизу уже вода. Разложив вещи на лестничной площадке, она пытается по окнам напротив понять, кто ещё остался в доме.",
+            "en": "A shopkeeper moves paper and cloth off her lowest shelf. By lunchtime water covers the floor. With her goods spread across the landing, she scans the windows opposite to see who is still at home."
+          },
+          "artQuery": "Elihu Vedder La piena del Tevere 1870 Rome",
+          "sources": [
+            {
+              "url": "https://www.museodiroma.it/it/opera/la-piena-del-tevere-del-1870",
+              "label": "Museo di Roma · Elihu Vedder"
+            },
+            {
+              "url": "https://www.museodiroma.it/node/1008813",
+              "label": "Museo di Roma · Nascita di una capitale"
+            }
+          ]
+        },
+        {
+          "year": 1930,
+          "title": {
+            "ru": "Что исчезает за фасадом",
+            "en": "What a façade leaves out"
+          },
+          "summary": {
+            "ru": "В Риме фашистского периода античные арки становятся всё заметнее. Чтобы показать их целиком и проложить новую улицу, разбирают постройки, которые веками стояли рядом. Город теряет один слой, обнажая другой.",
+            "en": "In Fascist-era Rome, ancient arches are coming into view. To expose them and lay out a new street, buildings that stood beside them for centuries are being taken apart. One layer of the city is being lost to reveal another."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "С 1926 по 1932 год город восстанавливал театр Марцелла, убирая в том числе постройки, занявшие его помещения.",
+                "en": "Between 1926 and 1932 the city restored the Theatre of Marcellus, clearing out structures that had occupied some of its rooms."
+              },
+              "url": "https://www.turismoroma.it/it/luoghi/teatro-di-marcello",
+              "label": "Turismo Roma · Teatro di Marcello"
+            },
+            {
+              "text": {
+                "ru": "Прокладка Виа-дель-Маре изменила застройку между театром и площадью Уста Истины.",
+                "en": "The opening of Via del Mare changed the street pattern between the theatre and Piazza della Bocca della Verità."
+              },
+              "url": "https://www.turismoroma.it/it/luoghi/casina-dei-pierleoni",
+              "label": "Turismo Roma · Via del Mare"
+            },
+            {
+              "text": {
+                "ru": "Церковь Санта-Рита разобрали в 1928 году. На другом месте её собрали только в 1937–1940 годах.",
+                "en": "The church of Santa Rita was dismantled in 1928. It would not be reassembled on a different site until 1937–40."
+              },
+              "url": "https://www.turismoroma.it/it/node/49",
+              "label": "Turismo Roma · Sala Santa Rita"
+            }
+          ],
+          "place": {
+            "ru": "Театр Марцелла",
+            "en": "Theatre of Marcellus"
+          },
+          "daily": {
+            "ru": "По дороге на работу переплётчик обычно сворачивал у небольшой церкви. Теперь ориентир исчез. У театра он на мгновение останавливается: с этой стороны прежде нельзя было разглядеть весь ряд арок.",
+            "en": "A bookbinder used to turn at a little church on his way to work. Now his landmark is gone. At the theatre he stops for a moment: he could never see the whole row of arches from here before."
+          },
+          "artQuery": "Roma Teatro di Marcello via del Mare lavori 1930",
+          "sources": [
+            {
+              "url": "https://www.turismoroma.it/it/luoghi/teatro-di-marcello",
+              "label": "Turismo Roma · Teatro di Marcello"
+            },
+            {
+              "url": "https://www.turismoroma.it/it/luoghi/casina-dei-pierleoni",
+              "label": "Turismo Roma · Via del Mare"
+            },
+            {
+              "url": "https://www.turismoroma.it/it/node/49",
+              "label": "Turismo Roma · Sala Santa Rita"
+            }
+          ]
+        },
+        {
+          "year": 1960,
+          "title": {
+            "ru": "Квартиры после финиша",
+            "en": "Homes beyond the finish line"
+          },
+          "summary": {
+            "ru": "Главный вопрос для архитекторов Олимпийской деревни: кто здесь поселится после отъезда спортсменов? Желтоватый кирпич, длинные полосы окон и проходы под домами выдают будущий жилой район.",
+            "en": "Who will move in when the athletes go home? That question shaped the Olympic Village. Golden brick, long bands of windows and open spaces under the buildings hint at the neighbourhood to come."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Олимпийскую деревню строили в 1958–1959 годах для участников римских Игр 1960 года, включая тренеров и журналистов.",
+                "en": "Built in 1958–59, the Olympic Village housed participants in the Rome Games of 1960, including coaches and press staff."
+              },
+              "url": "https://www.turismoroma.it/en/node/5216",
+              "label": "Turismo Roma · Olympic Village"
+            },
+            {
+              "text": {
+                "ru": "Вместо временного поселения выбрали постоянные дома. После Игр квартиры распределили по конкурсу среди государственных служащих.",
+                "en": "Permanent homes were chosen over temporary accommodation. After the Games the flats were allocated to government employees through a selection process."
+              },
+              "url": "https://www.turismoroma.it/it/node/5216",
+              "label": "Turismo Roma · Villaggio Olimpico"
+            }
+          ],
+          "place": {
+            "ru": "Олимпийская деревня",
+            "en": "Olympic Village"
+          },
+          "daily": {
+            "ru": "Утром тренер ведёт команду короткой дорогой между опорами домов. На обратном пути спортсмены ищут свой подъезд по деревьям. Через окна видно, как в соседней квартире уже собирают чемоданы.",
+            "en": "A coach leads the team on a morning shortcut between the columns under the buildings. On their return the athletes use the trees to find their entrance. Through a window they see the people next door already packing."
+          },
+          "artQuery": "Roma villaggio olimpico 1960 pilotis",
+          "sources": [
+            {
+              "url": "https://www.turismoroma.it/en/node/5216",
+              "label": "Turismo Roma · Olympic Village"
+            },
+            {
+              "url": "https://www.turismoroma.it/it/node/5216",
+              "label": "Turismo Roma · Villaggio Olimpico"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Четыре порога",
+            "en": "Four thresholds"
+          },
+          "summary": {
+            "ru": "Обычно на карте Рима отмечают площади и фонтаны. В юбилейном году у паломника другая карта: четыре базилики и в каждой Святые врата. Спустя пять веков после юбилея Александра VI маршрут вновь связывает город.",
+            "en": "A map of Rome might pick out squares and fountains. In the Jubilee year a pilgrim’s map marks four basilicas, each with a Holy Door. Five centuries after Alexander VI’s Jubilee, the route binds the city together again."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "К юбилею 2000 года Иоанн Павел II впервые в истории этой традиции лично открыл Святые врата всех четырёх главных базилик Рима.",
+                "en": "For the Jubilee of 2000, John Paul II became the first pope to open the Holy Doors of all four major Roman basilicas in person."
+              },
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_14121999_porta-santa_en.html",
+              "label": "Vaticano · La Porta Santa"
+            },
+            {
+              "text": {
+                "ru": "Юбилей начался в канун Рождества 1999 года и завершился 6 января 2001 года.",
+                "en": "The Jubilee began on Christmas Eve 1999 and ended on 6 January 2001."
+              },
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20010106_chiusura_en.html",
+              "label": "Vaticano · Chiusura della Porta Santa"
+            }
+          ],
+          "place": {
+            "ru": "Базилика Санта-Мария-Маджоре",
+            "en": "Santa Maria Maggiore"
+          },
+          "daily": {
+            "ru": "Паломница складывает карту так, чтобы остались видны две базилики. Первую она посетит с семьёй, а до второй пройдёт одна. К вечеру на бумаге появляется карандашная линия через несколько кварталов.",
+            "en": "A pilgrim folds her map to keep two basilicas in view. She will visit the first with her family and walk to the second alone. By evening a pencil line runs across several blocks."
+          },
+          "artQuery": "Rome Great Jubilee 2000 Santa Maria Maggiore pilgrims",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "1 января церемония прошла в Санта-Мария-Маджоре, 18 января в Сан-Паоло-фуори-ле-Мура.",
+                "en": "The ceremony took place at Santa Maria Maggiore on 1 January and at St Paul Outside the Walls on 18 January."
+              },
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_14121999_porta-santa_en.html",
+              "label": "Vaticano · La Porta Santa"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_14121999_porta-santa_en.html",
+              "label": "Vaticano · La Porta Santa"
+            },
+            {
+              "url": "https://www.vatican.va/news_services/liturgy/documents/ns_lit_doc_20010106_chiusura_en.html",
+              "label": "Vaticano · Chiusura della Porta Santa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vienna",
+      "name": {
+        "ru": "Вена",
+        "en": "Vienna"
+      },
+      "country": {
+        "ru": "Австрия",
+        "en": "Austria"
+      },
+      "lat": 48.2082,
+      "lon": 16.3738,
+      "summary": {
+        "ru": "Вену можно разглядывать по деталям: дорожки на склоне Шёнбрунна, золотые листья на куполе Сецессиона, узкий каталог в руках посетителя. С 2000 года у города есть и музей, который нужно слушать.",
+        "en": "Read Vienna in small details: the paths on the hill at Schönbrunn, gold leaves on the Secession dome, a narrow exhibition catalogue in a visitor’s hand. Since 2000 there has been a museum to listen to as well."
+      },
+      "journeys": [
+        {
+          "year": 1780,
+          "title": {
+            "ru": "Дворцовый сад открывает ворота",
+            "en": "The palace garden opens its gates"
+          },
+          "summary": {
+            "ru": "У подножия холма завершают фонтан, а наверху уже стоит Глориетта. Парк, который Мария Терезия обустраивала для двора, становится местом прогулок венцев.",
+            "en": "A fountain is taking shape below the Gloriette on the hill. The park laid out for Maria Theresa’s court is becoming a place for the people of Vienna to take a walk."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Парк Шёнбрунна открыли для публики примерно в 1779 году. Точной даты музей не называет.",
+                "en": "Schönbrunn dates the opening of the park to the public to around 1779, without specifying an exact day."
+              },
+              "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/gardens/palm-house",
+              "label": "Schloss Schönbrunn · Park"
+            },
+            {
+              "text": {
+                "ru": "Вместо сложной системы террас для подъёма к Глориетте выбрали простые зигзагообразные дорожки.",
+                "en": "Simple zigzag paths up to the Gloriette replaced a more elaborate plan for terraces."
+              },
+              "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/gardens/history/the-gardens-during-the-reign-of-maria-theresa",
+              "label": "Schloss Schönbrunn · Maria Theresia"
+            },
+            {
+              "text": {
+                "ru": "Землю под чашу фонтана Нептуна начали выбирать в 1776 году. Работы завершили через четыре года, незадолго до смерти Марии Терезии.",
+                "en": "Excavation for the Neptune Fountain began in 1776. Work ended four years later, shortly before Maria Theresa died."
+              },
+              "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/tour-of-the-palace/neptune-fountain",
+              "label": "Schloss Schönbrunn · Neptunbrunnen"
+            }
+          ],
+          "place": {
+            "ru": "Шёнбрунн, фонтан Нептуна",
+            "en": "Schönbrunn, Neptune Fountain"
+          },
+          "daily": {
+            "ru": "Семья выходит на прогулку. Дети выбирают прямой путь к фонтану, отец настаивает на подъёме по дорожке. С каждым поворотом дворец внизу кажется меньше, а узор сада виден яснее.",
+            "en": "A family sets out for a walk. The children head straight for the fountain, but their father insists on taking the path uphill. With each turn the palace grows smaller and the pattern of the garden becomes clearer."
+          },
+          "artQuery": "Schönbrunn Neptune Fountain Gloriette Vienna 1780 engraving",
+          "sources": [
+            {
+              "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/gardens/palm-house",
+              "label": "Schloss Schönbrunn · Park"
+            },
+            {
+              "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/gardens/history/the-gardens-during-the-reign-of-maria-theresa",
+              "label": "Schloss Schönbrunn · Maria Theresia"
+            },
+            {
+              "url": "https://www.schoenbrunn.at/en/about-schoenbrunn/the-palace/tour-of-the-palace/neptune-fountain",
+              "label": "Schloss Schönbrunn · Neptunbrunnen"
+            }
+          ]
+        },
+        {
+          "year": 1850,
+          "title": {
+            "ru": "Восемь районов Вены",
+            "en": "A Vienna of eight districts"
+          },
+          "summary": {
+            "ru": "Чтобы понять новый план Вены, придётся забыть нынешнюю нумерацию районов. В этом году Виден и будущий Маргаретен оказались в одном, четвёртом районе.",
+            "en": "To read Vienna’s new map, set aside today’s district numbers. This year Wieden and the future Margareten belong together in the fourth district."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В 1850 году к Вене присоединили 34 предместья внутри линии укреплений Линиенваль.",
+                "en": "In 1850 Vienna incorporated 34 suburbs inside the Linienwall, the outer line of fortifications."
+              },
+              "url": "https://repositum.tuwien.at/bitstream/20.500.12708/5356/2/Wieser%20Mathias%20-%202019%20-%20Die%20Entwicklung%20des%20Gruenderzeitviertels%20-%20Evaluierung...pdf",
+              "label": "TU Wien · Mathias Wieser"
+            },
+            {
+              "text": {
+                "ru": "Внутренний город и предместья составили восемь районов. Границы новых районов не повторяли старое деление.",
+                "en": "The inner city and suburbs made up eight districts. Their boundaries did not follow the older divisions."
+              },
+              "url": "https://www.panoptikum.wien/exponate/BezirksgeschichteTeilI.html",
+              "label": "Panoptikum Margareten · Bezirksgeschichte"
+            }
+          ],
+          "place": {
+            "ru": "Виден и Маргаретен",
+            "en": "Wieden and Margareten"
+          },
+          "daily": {
+            "ru": "Переписчик муниципальных бумаг размечает страницы для новых районов. Рука привычно выводит старое название пригорода. Он оставляет его на полях: соседи ещё долго будут спрашивать дорогу по старой памяти.",
+            "en": "A municipal copyist rules pages for the new districts. His hand falls into the habit of writing an old suburb’s name. He keeps it in the margin: neighbours will go on asking directions that way for a while."
+          },
+          "artQuery": "Vienna Wien Stadtplan Vorstädte 1850 Wieden",
+          "sources": [
+            {
+              "url": "https://repositum.tuwien.at/bitstream/20.500.12708/5356/2/Wieser%20Mathias%20-%202019%20-%20Die%20Entwicklung%20des%20Gruenderzeitviertels%20-%20Evaluierung...pdf",
+              "label": "TU Wien · Mathias Wieser"
+            },
+            {
+              "url": "https://www.panoptikum.wien/exponate/BezirksgeschichteTeilI.html",
+              "label": "Panoptikum Margareten · Bezirksgeschichte"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Каталог шириной с ладонь",
+            "en": "A catalogue the width of a palm"
+          },
+          "summary": {
+            "ru": "Золотой купол виден издалека. У входа в зал прикладного искусства посетитель получает вещь, к которой можно применить тот же вопрос, что и к экспонатам: удобно ли ею пользоваться?",
+            "en": "A golden dome is visible from a distance. At the arts and crafts show a visitor handles an object that raises the same question as the exhibits themselves: is it easy to use?"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Йозеф Мария Ольбрих построил выставочное здание с куполом из листьев в 1897–1898 годах для нового объединения художников.",
+                "en": "Joseph Maria Olbrich built the exhibition hall with its dome of leaves in 1897–98 for a new association of artists."
+              },
+              "url": "https://www.wien.info/en/art-culture/art-nouveau/secession-357940",
+              "label": "WienTourismus · Secession"
+            },
+            {
+              "text": {
+                "ru": "Восьмая выставка Сецессиона была посвящена международному прикладному искусству. Она шла с 3 ноября по 27 декабря 1900 года.",
+                "en": "The eighth Secession exhibition presented international arts and crafts from 3 November to 27 December 1900."
+              },
+              "url": "https://secession.at/digital_archive_exhibition/14",
+              "label": "Secession · VIII. Ausstellung"
+            },
+            {
+              "text": {
+                "ru": "Закрытый каталог имел размеры 8 × 31 см, раскрытый 16 × 31 см. Эти размеры сохранились в архиве Сецессиона.",
+                "en": "The Secession archive records a catalogue measuring 8 × 31 cm closed and 16 × 31 cm open."
+              },
+              "url": "https://secession.at/digital_archive/5384",
+              "label": "Secession · Katalog 1900"
+            }
+          ],
+          "place": {
+            "ru": "Выставочный дом Венского сецессиона",
+            "en": "Vienna Secession building"
+          },
+          "daily": {
+            "ru": "Ученик типографа разворачивает высокий узкий каталог. В одной руке держать удобно, а вот в карман он не входит. По пути домой ученик мысленно перекраивает лист, стараясь не потерять ни одной строки.",
+            "en": "A printer’s apprentice opens the tall, narrow catalogue. It is easy to hold in one hand but too long for a pocket. On the way home he redesigns the page in his head, trying not to lose a single line."
+          },
+          "artQuery": "Wien Secession 1900 Olbrich Künstlerhaus exterior",
+          "sources": [
+            {
+              "url": "https://www.wien.info/en/art-culture/art-nouveau/secession-357940",
+              "label": "WienTourismus · Secession"
+            },
+            {
+              "url": "https://secession.at/digital_archive_exhibition/14",
+              "label": "Secession · VIII. Ausstellung"
+            },
+            {
+              "url": "https://secession.at/digital_archive/5384",
+              "label": "Secession · Katalog 1900"
+            }
+          ]
+        },
+        {
+          "year": 1918,
+          "title": {
+            "ru": "Толпа перед парламентом",
+            "en": "A crowd outside Parliament"
+          },
+          "summary": {
+            "ru": "На плёнке люди сходятся к зданию парламента. Одни хотят услышать о рождении республики, другие пришли сказать, какой она должна быть. По одной фотографии различить их невозможно.",
+            "en": "On film people converge on Parliament. Some want to witness the birth of a republic; others have come to say what it should be like. A still photograph cannot tell them apart."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "21 октября собралось Временное национальное собрание Германской Австрии. 30 октября оно сформировало правительство Карла Реннера.",
+                "en": "The Provisional National Assembly of German-Austria first met on 21 October. On 30 October it formed a government under Karl Renner."
+              },
+              "url": "https://hdgoe.at/republic_founding",
+              "label": "Haus der Geschichte Österreich · 1918"
+            },
+            {
+              "text": {
+                "ru": "Кинохроника 12 ноября сохранила сбор людей на Рингштрассе перед парламентом в день провозглашения республики.",
+                "en": "Film from 12 November shows people gathering on the Ringstrasse outside Parliament on the day the republic was proclaimed."
+              },
+              "url": "https://audio.hdgoe.at/democracy/stops/1/",
+              "label": "Haus der Geschichte Österreich · Film"
+            }
+          ],
+          "place": {
+            "ru": "Рингштрассе, парламент",
+            "en": "Ringstrasse, Parliament"
+          },
+          "daily": {
+            "ru": "Наборщик пытается разглядеть ступени через плечо соседа. В типографию он возвращается с двумя версиями услышанного и ждёт письменного текста, прежде чем собирать заголовок.",
+            "en": "A typesetter tries to see the steps over a neighbour’s shoulder. Back at the print shop he has two versions of what he heard. He waits for a written account before setting the headline."
+          },
+          "artQuery": "Wien Republik 1918 Parliament Ringstrasse",
+          "events": [
+            {
+              "scope": "country",
+              "text": {
+                "ru": "11 ноября император Карл отказался от участия в государственных делах. На следующий день была провозглашена республика.",
+                "en": "Emperor Charles withdrew from affairs of state on 11 November. The republic was proclaimed the following day."
+              },
+              "url": "https://hdgoe.at/republic_founding",
+              "label": "Haus der Geschichte Österreich · 1918"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://hdgoe.at/republic_founding",
+              "label": "Haus der Geschichte Österreich · 1918"
+            },
+            {
+              "url": "https://audio.hdgoe.at/democracy/stops/1/",
+              "label": "Haus der Geschichte Österreich · Film"
+            }
+          ]
+        },
+        {
+          "year": 1955,
+          "title": {
+            "ru": "У фотографии другой звук",
+            "en": "A picture with the wrong soundtrack"
+          },
+          "summary": {
+            "ru": "Знаменитую фразу Леопольда Фигля об освобождении Австрии часто связывают с кадрами на балконе Бельведера. Если прослушать записи отдельно, история звучит иначе.",
+            "en": "Leopold Figl’s famous declaration of Austrian freedom is often associated with footage of the Belvedere balcony. Listen to the recordings separately and a different story emerges."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "15 мая в Бельведере представители четырёх союзных держав и министр иностранных дел Австрии Леопольд Фигль подписали Государственный договор.",
+                "en": "On 15 May the foreign ministers of the four Allied powers and Austria’s Leopold Figl signed the State Treaty at the Belvedere."
+              },
+              "url": "https://hdgoe.at/state_treaty",
+              "label": "Haus der Geschichte Österreich · 1955"
+            },
+            {
+              "text": {
+                "ru": "Перед дворцом собрались тысячи людей.",
+                "en": "Thousands of people gathered outside the palace."
+              },
+              "url": "https://hdgoe.at/warum-ein-sektkorken-mehr-sein-kann-als-ein-flaschenverschluss",
+              "label": "Haus der Geschichte Österreich · Belvedere"
+            },
+            {
+              "text": {
+                "ru": "Сохранились две радиозаписи фразы Фигля: из здания Бельведера и с площади Штефансплац. Ни одна не сделана на балконе.",
+                "en": "Two radio recordings place Figl’s words inside the Belvedere and on Stephansplatz. Neither was made on the balcony."
+              },
+              "url": "https://hdgoe.at/es-funkt_nachhall_3",
+              "label": "Haus der Geschichte Österreich · ORF"
+            }
+          ],
+          "place": {
+            "ru": "Верхний Бельведер",
+            "en": "Upper Belvedere"
+          },
+          "daily": {
+            "ru": "Семья ставит радиоприёмник ближе к открытому окну. Позднее, увидев хронику, слушатели пытаются установить, в какой момент человек на балконе произнёс знакомые слова. На плёнке такого момента нет.",
+            "en": "A family moves the radio closer to an open window. Later, watching the newsreel, they try to spot the moment the man on the balcony spoke those familiar words. The film contains no such moment."
+          },
+          "artQuery": "Wien Staatsvertrag 1955 Oberes Belvedere balcony Figl",
+          "sources": [
+            {
+              "url": "https://hdgoe.at/state_treaty",
+              "label": "Haus der Geschichte Österreich · 1955"
+            },
+            {
+              "url": "https://hdgoe.at/warum-ein-sektkorken-mehr-sein-kann-als-ein-flaschenverschluss",
+              "label": "Haus der Geschichte Österreich · Belvedere"
+            },
+            {
+              "url": "https://hdgoe.at/es-funkt_nachhall_3",
+              "label": "Haus der Geschichte Österreich · ORF"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Дворец для слуха",
+            "en": "A palace for the ear"
+          },
+          "summary": {
+            "ru": "У музыкальной Вены появился новый адрес. В старом дворце теперь можно исследовать сам звук. Историю музыки здесь осваивают не только перед витриной.",
+            "en": "Vienna has a new musical address. In an old palace visitors can explore sound itself. Learning music history here takes more than looking into a display case."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В июне 2000 года в Вене открылся Дом музыки, интерактивный музей музыки и звука.",
+                "en": "Vienna’s House of Music opened in June 2000 as an interactive museum of music and sound."
+              },
+              "url": "https://www.wienholding.at/tools/uploads/folderbroschueren/WienHolding-Kultur-DE.pdf",
+              "label": "Wien Holding · Kultur"
+            },
+            {
+              "text": {
+                "ru": "Музей занял бывший дворец эрцгерцога Карла. Здесь жил Отто Николаи, основавший Венский филармонический оркестр в 1842 году.",
+                "en": "The museum occupies the former palace of Archduke Charles. Otto Nicolai, who founded the Vienna Philharmonic in 1842, once lived here."
+              },
+              "url": "https://www.ots.at/presseaussendung/OTS_20100527_OTS0069/wien-holding-haus-der-musik-feiert-10-geburtstag",
+              "label": "Wien Holding · Haus der Musik"
+            }
+          ],
+          "place": {
+            "ru": "Дом музыки, Зайлерштетте",
+            "en": "House of Music, Seilerstätte"
+          },
+          "daily": {
+            "ru": "После посещения музея брат с сестрой идут молча до следующего угла. Один считает шаги, другая прислушивается к эху во дворе. Дома они пытаются воспроизвести услышанный ритм на кухонном столе.",
+            "en": "After the museum a brother and sister walk in silence to the next corner. One counts footsteps, the other listens for an echo in a courtyard. At home they try to tap out the rhythm on the kitchen table."
+          },
+          "artQuery": "Haus der Musik Vienna Seilerstätte Palais Erzherzog Karl 2000",
+          "sources": [
+            {
+              "url": "https://www.wienholding.at/tools/uploads/folderbroschueren/WienHolding-Kultur-DE.pdf",
+              "label": "Wien Holding · Kultur"
+            },
+            {
+              "url": "https://www.ots.at/presseaussendung/OTS_20100527_OTS0069/wien-holding-haus-der-musik-feiert-10-geburtstag",
+              "label": "Wien Holding · Haus der Musik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "prague",
+      "name": {
+        "ru": "Прага",
+        "en": "Prague"
+      },
+      "country": {
+        "ru": "Чехия",
+        "en": "Czechia"
+      },
+      "lat": 50.0755,
+      "lon": 14.4378,
+      "summary": {
+        "ru": "Пражскую историю иногда проще услышать, чем увидеть. У окна канцелярии спорят о правах, из открытых окон звучит радио, а на Вацлавской площади вместо колокольчиков звенят связки ключей.",
+        "en": "Some of Prague’s history is easier to hear than see. An argument about rights in a royal office, radios playing through open windows and the sound of keys ringing across Wenceslas Square."
+      },
+      "journeys": [
+        {
+          "year": 1618,
+          "title": {
+            "ru": "Окно королевской канцелярии",
+            "en": "A window in the royal chancery"
+          },
+          "summary": {
+            "ru": "В Праге спорят о том, какие права гарантированы протестантам. Конфликт между частью чешской знати и властью Габсбургов выходит за пределы дворцовых кабинетов и меняет историю Европы.",
+            "en": "Prague is divided over the rights guaranteed to Protestants. A dispute between members of the Bohemian nobility and the Habsburg authorities spills out of the palace offices and changes the course of European history."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Старый королевский дворец служил местом собраний чешских сословий. Здесь же были канцелярии и хранилища.",
+                "en": "The Old Royal Palace hosted meetings of the Bohemian Estates. It also housed offices and repositories."
+              },
+              "url": "https://www.hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/old-royal-palace-10332",
+              "label": "Pražský hrad · Old Royal Palace"
+            },
+            {
+              "text": {
+                "ru": "Пражская дефенестрация 1618 года стала началом Чешского восстания и одним из поводов для Тридцатилетней войны. Участники спора по-разному понимали гарантии религиозной свободы.",
+                "en": "The Prague Defenestration of 1618 sparked the Bohemian Revolt and helped trigger the Thirty Years’ War. The dispute involved conflicting views of guarantees of religious freedom."
+              },
+              "url": "https://english.radio.cz/defenestration-prague-400-years-8159929",
+              "label": "Radio Prague · Defenestration"
+            }
+          ],
+          "place": {
+            "ru": "Старый королевский дворец, Пражский Град",
+            "en": "Old Royal Palace, Prague Castle"
+          },
+          "daily": {
+            "ru": "Переписчик сверяет два экземпляра королевской грамоты. Одну и ту же фразу просят прочитать вслух ещё раз. Буквы совпадают, а смысл спорящие понимают по-разному.",
+            "en": "A copyist compares two versions of a royal charter. He is asked to read the same passage aloud once more. Every letter matches, but the listeners cannot agree on what the words mean."
+          },
+          "artQuery": "Prague Castle Old Royal Palace Bohemia 1618 engraving",
+          "sources": [
+            {
+              "url": "https://www.hrad.cz/en/prague-castle-for-visitors/objects-for-visitors/old-royal-palace-10332",
+              "label": "Pražský hrad · Old Royal Palace"
+            },
+            {
+              "url": "https://english.radio.cz/defenestration-prague-400-years-8159929",
+              "label": "Radio Prague · Defenestration"
+            }
+          ]
+        },
+        {
+          "year": 1850,
+          "title": {
+            "ru": "Новое имя старого квартала",
+            "en": "A new name for an old quarter"
+          },
+          "summary": {
+            "ru": "На карте появляется название Йозефов. Попробуй мысленно убрать с современной открытки неоготические детали Майзеловой синагоги: в городе середины XIX века здание ещё выглядит иначе.",
+            "en": "The name Josefov appears on the map. Imagine removing the Gothic Revival details from a modern postcard of the Maisel Synagogue. The building still looks different in this mid-century city."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "До 1850 года Йозефов называли Еврейским городом.",
+                "en": "Until 1850 Josefov was known as the Jewish Town."
+              },
+              "url": "https://www.jewishmuseum.cz/pamatky-a-expozice/pamatky/zidovske-mesto/",
+              "label": "Židovské muzeum v Praze · Josefov"
+            },
+            {
+              "text": {
+                "ru": "В 1850 году квартал вошёл в административный состав Праги.",
+                "en": "In 1850 the district came under the city administration of Prague."
+              },
+              "url": "https://www.praha1.cz/mestska-cast/pro-turisty/praha-1/",
+              "label": "Městská část Praha 1"
+            },
+            {
+              "text": {
+                "ru": "Майзелову синагогу перестраивали в 1862–1864 годах. Знакомый сегодня неоготический облик она получила позднее, при обновлении Йозефова.",
+                "en": "The Maisel Synagogue underwent alterations in 1862–64. Its familiar Gothic Revival appearance came later, during the redevelopment of Josefov."
+              },
+              "url": "https://www.jewishmuseum.cz/en/explore/sites/maisel-synagogue/",
+              "label": "Jewish Museum in Prague · Maisel"
+            }
+          ],
+          "place": {
+            "ru": "Йозефов, Майзелова синагога",
+            "en": "Josefov, Maisel Synagogue"
+          },
+          "daily": {
+            "ru": "Хозяин лавки объясняет приезжему дорогу до синагоги. Сначала называет квартал по привычке, затем добавляет новое имя. Гость записывает оба названия рядом, чтобы ещё раз спросить на следующем повороте.",
+            "en": "A shopkeeper gives a visitor directions to the synagogue. First he names the neighbourhood out of habit, then adds the new name. The visitor writes both side by side in case he needs to ask again."
+          },
+          "artQuery": "Prague Josefov Jewish Town Maisel Synagogue old engraving",
+          "sources": [
+            {
+              "url": "https://www.jewishmuseum.cz/pamatky-a-expozice/pamatky/zidovske-mesto/",
+              "label": "Židovské muzeum v Praze · Josefov"
+            },
+            {
+              "url": "https://www.praha1.cz/mestska-cast/pro-turisty/praha-1/",
+              "label": "Městská část Praha 1"
+            },
+            {
+              "url": "https://www.jewishmuseum.cz/en/explore/sites/maisel-synagogue/",
+              "label": "Jewish Museum in Prague · Maisel"
+            }
+          ]
+        },
+        {
+          "year": 1918,
+          "title": {
+            "ru": "Новость идёт по городу",
+            "en": "News travels across Prague"
+          },
+          "summary": {
+            "ru": "Объявление независимости Чехословакии связано в Праге сразу с несколькими адресами. У одного здания есть балкон, у другой площади памятник. Новость становится общей, когда её повторяют в толпе.",
+            "en": "Prague associates the announcement of Czechoslovak independence with more than one address. There is a balcony at one and a statue at another. The news becomes public as people pass it through the crowd."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "6 января в Общественном доме приняли Декларацию трёх королей с призывом создать независимую Чехословакию.",
+                "en": "The Three Kings Declaration calling for an independent Czechoslovakia was adopted at Municipal House on 6 January."
+              },
+              "url": "https://prague.eu/en/objevujte/municipal-house-obecni-dum",
+              "label": "Prague City Tourism · Obecní dům"
+            },
+            {
+              "text": {
+                "ru": "28 октября в Общественном доме объявили о независимости Чехословакии.",
+                "en": "Czechoslovak independence was announced at Municipal House on 28 October."
+              },
+              "url": "https://english.radio.cz/prague-symphony-orchestra-mark-republic-anniversary-smetanas-my-country-8867060",
+              "label": "Radio Prague · Municipal House"
+            },
+            {
+              "text": {
+                "ru": "На Вацлавской площади независимость провозгласили у памятника святому Вацлаву.",
+                "en": "On Wenceslas Square independence was proclaimed by the statue of St Wenceslas."
+              },
+              "url": "https://prague.eu/en/objevujte/wenceslas-square-vaclavske-namesti/",
+              "label": "Prague City Tourism · Václavské náměstí"
+            }
+          ],
+          "place": {
+            "ru": "Общественный дом и Вацлавская площадь",
+            "en": "Municipal House and Wenceslas Square"
+          },
+          "daily": {
+            "ru": "Служащая выходит из конторы и слышит только конец объявления. По дороге на Вацлавскую площадь она спрашивает у встречных, что произошло. К вечеру уже сама пересказывает новость родным.",
+            "en": "A clerk leaves her office in time to hear only the end of an announcement. On the way to Wenceslas Square she asks passers-by what happened. By evening she is telling the story to her family."
+          },
+          "artQuery": "Prague 1918 October national independence Vaclavske namesti",
+          "sources": [
+            {
+              "url": "https://prague.eu/en/objevujte/municipal-house-obecni-dum",
+              "label": "Prague City Tourism · Obecní dům"
+            },
+            {
+              "url": "https://english.radio.cz/prague-symphony-orchestra-mark-republic-anniversary-smetanas-my-country-8867060",
+              "label": "Radio Prague · Municipal House"
+            },
+            {
+              "url": "https://prague.eu/en/objevujte/wenceslas-square-vaclavske-namesti/",
+              "label": "Prague City Tourism · Václavské náměstí"
+            }
+          ]
+        },
+        {
+          "year": 1968,
+          "title": {
+            "ru": "Когда изменился голос радио",
+            "en": "When radio found a new voice"
+          },
+          "summary": {
+            "ru": "Пражскую весну можно проследить по тому, о чём разрешалось говорить в эфире. Редакция обсуждает реформы, слушатели откликаются из разных стран. Вторжение войск под руководством СССР обрывает этот опыт свободы.",
+            "en": "One way to follow the Prague Spring is to listen for what can be said on air. Editors debate reforms and listeners respond from abroad. The Soviet-led invasion cuts short this experiment in freedom."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Весной 1968 года после решения об отмене цензуры сотрудники Пражского радио получили возможность свободнее говорить о реформах Александра Дубчека.",
+                "en": "In spring 1968 a decision to lift censorship allowed Radio Prague staff to speak more freely about Alexander Dubček’s reforms."
+              },
+              "url": "https://english.radio.cz/microphones-against-tanks-voice-freedom-airwaves-and-invasion-meant-silence-it-3-8889748",
+              "label": "Radio Prague · Prague Spring"
+            },
+            {
+              "text": {
+                "ru": "Вторжение войск под руководством СССР было направлено против реформ Пражской весны. Здание Чехословацкого радио стало одним из центров событий.",
+                "en": "The Soviet-led invasion sought to suppress the reforms of the Prague Spring. The Czechoslovak Radio building became a focal point of events."
+              },
+              "url": "https://english.radio.cz/1968-invasion-when-hope-was-crushed-soviet-tanks-8153143",
+              "label": "Radio Prague · 1968"
+            }
+          ],
+          "place": {
+            "ru": "Редакция Пражского радио",
+            "en": "Radio Prague newsroom"
+          },
+          "daily": {
+            "ru": "Слушатель ставит рядом с приёмником тетрадь. Вчера в ней были частоты и часы передач. Сегодня на полях появляются имена и вопросы, которые хочется отправить редакции.",
+            "en": "A listener puts a notebook beside the radio. Yesterday it contained frequencies and programme times. Today the margins fill with names and questions to send to the editors."
+          },
+          "artQuery": "Prague 1968 Czechoslovak Radio newsroom Prague Spring",
+          "sources": [
+            {
+              "url": "https://english.radio.cz/microphones-against-tanks-voice-freedom-airwaves-and-invasion-meant-silence-it-3-8889748",
+              "label": "Radio Prague · Prague Spring"
+            },
+            {
+              "url": "https://english.radio.cz/1968-invasion-when-hope-was-crushed-soviet-tanks-8153143",
+              "label": "Radio Prague · 1968"
+            }
+          ]
+        },
+        {
+          "year": 1989,
+          "title": {
+            "ru": "Как звучит площадь",
+            "en": "The sound of a square"
+          },
+          "summary": {
+            "ru": "Звук, который обычно слышен только у собственной двери, заполняет площадь. Участники Бархатной революции поднимают над головой связки ключей. Между выступлениями слышно, как звенит металл.",
+            "en": "A sound normally heard only at your own front door fills a square. Demonstrators in the Velvet Revolution hold their keys above their heads. Between speeches you can hear metal ringing."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Звон ключей и скандирование лозунгов слышны в записях протестов, которые привели к падению коммунистического режима.",
+                "en": "The rattle of keys and chanted slogans can be heard in recordings of the protests that brought down communist rule."
+              },
+              "url": "https://english.radio.cz/soundtrack-velvet-revolution-8541640",
+              "label": "Radio Prague · Velvet Revolution"
+            },
+            {
+              "text": {
+                "ru": "С балкона на Вацлавской площади Марта Кубишова спела «Молитву для Марты». Певице почти двадцать лет запрещали публичные выступления.",
+                "en": "Marta Kubišová sang “A Prayer for Marta” from a balcony on Wenceslas Square. She had been barred from public performance for nearly twenty years."
+              },
+              "url": "https://english.radio.cz/a-song-becomes-symbol-revolution-8582676",
+              "label": "Radio Prague · Marta Kubišová"
+            }
+          ],
+          "place": {
+            "ru": "Вацлавская площадь",
+            "en": "Wenceslas Square"
+          },
+          "daily": {
+            "ru": "По дороге с работы женщина нащупывает ключи в кармане. Перед площадью снимает со связки тяжёлый брелок. Позже, открывая дома дверь, она вспоминает, как крохотный звук стал таким громким.",
+            "en": "Walking home from work, a woman feels for her keys. Near the square she takes the heavy fob off the ring. Later, unlocking her door, she wonders how such a small sound became so loud."
+          },
+          "artQuery": "Velvet Revolution Prague Wenceslas Square 1989 keys",
+          "sources": [
+            {
+              "url": "https://english.radio.cz/soundtrack-velvet-revolution-8541640",
+              "label": "Radio Prague · Velvet Revolution"
+            },
+            {
+              "url": "https://english.radio.cz/a-song-becomes-symbol-revolution-8582676",
+              "label": "Radio Prague · Marta Kubišová"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Кто ползёт по башне?",
+            "en": "Who is climbing the tower?"
+          },
+          "summary": {
+            "ru": "Над крышами Жижкова видны гигантские младенцы. В год, когда Прага носит звание европейского города культуры, телебашня превратилась в выставочную площадку.",
+            "en": "Giant babies have appeared above the rooftops of Žižkov. In Prague’s year as a European City of Culture, a television tower has become an exhibition space."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Художник Давид Черны вспоминал, что в 2000 году жил в Жижкове, а Прага участвовала в программе европейских городов культуры.",
+                "en": "Artist David Černý recalled living in Žižkov in 2000, when Prague was one of the European Cities of Culture."
+              },
+              "url": "https://english.radio.cz/david-cerny-personally-i-would-rather-not-do-political-art-8075579",
+              "label": "Radio Prague · David Černý"
+            },
+            {
+              "text": {
+                "ru": "Скульптуры Черны впервые установили на башне в 2000 году. После демонтажа их вернули по просьбам публики.",
+                "en": "Černý’s sculptures first went up on the tower in 2000. After their removal they were brought back by popular demand."
+              },
+              "url": "https://english.radio.cz/zizkov-tv-tower-celebrates-its-15th-anniversary-8610577",
+              "label": "Radio Prague · Žižkov"
+            },
+            {
+              "text": {
+                "ru": "На наружной поверхности башни можно насчитать десять фигур.",
+                "en": "Ten figures can be counted on the outside of the tower."
+              },
+              "url": "https://prague.eu/en/objevujte/prague-tv-tower-zizkov-television-tower/",
+              "label": "Prague City Tourism · Žižkov"
+            }
+          ],
+          "place": {
+            "ru": "Жижковская телебашня",
+            "en": "Žižkov Television Tower"
+          },
+          "daily": {
+            "ru": "Ребёнок в трамвае первым замечает одну фигуру. Пока взрослые разглядывают башню, она скрывается за домом. На следующем перекрёстке все снова тянутся к окну и начинают считать сначала.",
+            "en": "A child on a tram is first to spot a figure. As the adults look up, a building hides the tower. At the next junction everyone leans towards the window and starts counting again."
+          },
+          "artQuery": "Žižkov Television Tower Černý Prague babies 2000",
+          "sources": [
+            {
+              "url": "https://english.radio.cz/david-cerny-personally-i-would-rather-not-do-political-art-8075579",
+              "label": "Radio Prague · David Černý"
+            },
+            {
+              "url": "https://english.radio.cz/zizkov-tv-tower-celebrates-its-15th-anniversary-8610577",
+              "label": "Radio Prague · Žižkov"
+            },
+            {
+              "url": "https://prague.eu/en/objevujte/prague-tv-tower-zizkov-television-tower/",
+              "label": "Prague City Tourism · Žižkov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "barcelona",
+      "name": {
+        "ru": "Барселона",
+        "en": "Barcelona"
+      },
+      "country": {
+        "ru": "Испания",
+        "en": "Spain"
+      },
+      "lat": 41.3851,
+      "lon": 2.1734,
+      "summary": {
+        "ru": "В Барселоне у каждого проспекта есть предыстория. Под крышей рынка сохранились старые улицы, а дорога к морю ведёт через квартал, где жили участники Олимпиады.",
+        "en": "In Barcelona every avenue has a backstory. Streets survive beneath a market roof, and the way to the sea leads through a neighbourhood built to house Olympic athletes."
+      },
+      "journeys": [
+        {
+          "year": 1714,
+          "title": {
+            "ru": "Улицы под будущим рынком",
+            "en": "Streets beneath a future market"
+          },
+          "summary": {
+            "ru": "Улицы, по которым сейчас можно пройти от двери до двери, однажды окажутся под полом рынка. После поражения Барселоны в войне за испанское наследство часть квартала исчезнет с карты.",
+            "en": "Streets where neighbours can walk from door to door will one day lie under a market floor. After Barcelona’s defeat in the War of the Spanish Succession, part of this neighbourhood will disappear from the map."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "После капитуляции города в 1714 году часть Эль-Борна снесли, чтобы освободить место для цитадели. Под бывшим рынком сохранились остатки домов и улиц.",
+                "en": "After the city surrendered in 1714, part of El Born was demolished to make room for a citadel. Remains of houses and streets survive under the former market."
+              },
+              "url": "https://patrimoni.gencat.cat/en/node/1398",
+              "label": "Patrimoni Cultural · El Born"
+            },
+            {
+              "text": {
+                "ru": "На месте площади Фоссар-де-лес-Моререс находилось кладбище, где хоронили погибших при осаде города.",
+                "en": "The site now known as Fossar de les Moreres was a burial ground for people who died during the siege."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1216/the-fossar-de-les-moreres.html",
+              "label": "Turisme de Barcelona · Fossar de les Moreres"
+            }
+          ],
+          "place": {
+            "ru": "Рибера, Эль-Борн",
+            "en": "La Ribera, El Born"
+          },
+          "daily": {
+            "ru": "Жительница Риберы называет ребёнку приметы дороги к родственникам: два поворота, высокий порог и соседний двор. Когда такие улочки исчезают, вместе с ними теряется и этот способ объяснить дорогу.",
+            "en": "A mother in La Ribera teaches a child the way to a relative’s house: two turns, a high doorstep and the next courtyard. When streets like these vanish, so does this way of giving directions."
+          },
+          "artQuery": "Barcelona El Born La Ribera archaeological remains 1714",
+          "sources": [
+            {
+              "url": "https://patrimoni.gencat.cat/en/node/1398",
+              "label": "Patrimoni Cultural · El Born"
+            },
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1216/the-fossar-de-les-moreres.html",
+              "label": "Turisme de Barcelona · Fossar de les Moreres"
+            }
+          ]
+        },
+        {
+          "year": 1888,
+          "title": {
+            "ru": "Арка навстречу гостям",
+            "en": "An arch to welcome the world"
+          },
+          "summary": {
+            "ru": "Красная кирпичная арка открывает путь на Всемирную выставку. За ней бульвар уводит в парк на месте прежней цитадели. Здесь даже здание ресторана похоже на замок.",
+            "en": "A red brick arch marks the route to the Universal Exhibition. Beyond it a boulevard leads to a park on the site of the former citadel. Even the restaurant looks like a castle."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Жозеп Виласека выбрал для входной арки выставки красный кирпич. Орнаменты отсылали к испанскому стилю неомудехар.",
+                "en": "Josep Vilaseca chose red brick for the exhibition gateway. Its ornament drew on Spain’s Neo-Mudéjar style."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1211/arc-de-triomf.html",
+              "label": "Turisme de Barcelona · Arc de Triomf"
+            },
+            {
+              "text": {
+                "ru": "Жозеп Фонсере приспособил парк к нуждам выставки. Луис Доменек-и-Монтанер спроектировал выставочный ресторан, известный как «Замок трёх драконов».",
+                "en": "Josep Fontserè adapted the park for the exhibition. Lluís Domènech i Montaner designed the fair’s restaurant, known as the Castle of the Three Dragons."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/671/parc-de-la-ciutadella.html",
+              "label": "Turisme de Barcelona · Ciutadella"
+            }
+          ],
+          "place": {
+            "ru": "Триумфальная арка и парк Сьютаделья",
+            "en": "Arc de Triomf and Ciutadella Park"
+          },
+          "daily": {
+            "ru": "Гость назначает встречу у арки. Пока спутник задерживается, он сравнивает скульптуры на фасадах, а потом идёт к парку. Отыскать ресторан с названием «Замок трёх драконов» оказывается проще, чем знакомого в толпе.",
+            "en": "A visitor arranges to meet a friend by the arch. While he waits he compares the sculpted façades, then walks on to the park. The Castle of the Three Dragons restaurant proves easier to find than a friend in the crowd."
+          },
+          "artQuery": "Arc de Triomf Exposición Universal Barcelona 1888",
+          "sources": [
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1211/arc-de-triomf.html",
+              "label": "Turisme de Barcelona · Arc de Triomf"
+            },
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/671/parc-de-la-ciutadella.html",
+              "label": "Turisme de Barcelona · Ciutadella"
+            }
+          ]
+        },
+        {
+          "year": 1929,
+          "title": {
+            "ru": "Выставка поднимается на холм",
+            "en": "A fair climbs the hill"
+          },
+          "summary": {
+            "ru": "В 1888 году выставку встречала кирпичная арка. Теперь нужно поднять взгляд выше: над фонтаном на Монжуике стоит дворец. Маршрут Международной выставки разворачивается по склону.",
+            "en": "In 1888 a brick arch greeted visitors to the fair. This time look up: a palace stands above a fountain on Montjuïc. The International Exhibition unfolds across the hillside."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Национальный дворец стал центральным зданием Международной выставки 1929 года. Сейчас здесь находится Национальный музей искусства Каталонии.",
+                "en": "The Palau Nacional was the centrepiece of the 1929 International Exhibition. It now houses the National Art Museum of Catalonia."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/534/parc-de-montjuic.html",
+              "label": "Turisme de Barcelona · Montjuïc"
+            },
+            {
+              "text": {
+                "ru": "Карлес Буигас создал для выставки Магический фонтан. Его расположили там, где до 1928 года стояли Четыре колонны Пуч-и-Кадафалка.",
+                "en": "Carles Buïgas created the Magic Fountain for the fair. It occupied the site of Puig i Cadafalch’s Four Columns, removed in 1928."
+              },
+              "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain",
+              "label": "Ajuntament de Barcelona · Font Màgica"
+            },
+            {
+              "text": {
+                "ru": "На предыдущей выставке, в 1888 году, вход в главный выставочный комплекс обозначал кирпичный Арк-де-Триомф Жузепа Виласеки.",
+                "en": "At the earlier 1888 exhibition, Josep Vilaseca’s brick Arc de Triomf marked the entrance to the main exhibition grounds."
+              },
+              "url": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/93572/1/19811.pdf#page=20",
+              "label": "Ajuntament de Barcelona · El Modernisme català, entre dues exposicions"
+            }
+          ],
+          "place": {
+            "ru": "Монжуик, Национальный дворец",
+            "en": "Montjuïc, Palau Nacional"
+          },
+          "daily": {
+            "ru": "Двое посетителей спорят о лучшем виде. Один хочет поскорее добраться до дворца и посмотреть на город сверху. Другой медлит у фонтана: из-за воды вся панорама меняется каждую минуту.",
+            "en": "Two visitors disagree about the best view. One wants to reach the palace and look down on the city. The other lingers by the fountain: the water makes the whole scene change from minute to minute."
+          },
+          "artQuery": "Barcelona 1929 Exposición Internacional Montjuïc Palau Nacional magic fountain",
+          "sources": [
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/534/parc-de-montjuic.html",
+              "label": "Turisme de Barcelona · Montjuïc"
+            },
+            {
+              "url": "https://www.barcelona.cat/en/what-to-do-in-bcn/magic-fountain",
+              "label": "Ajuntament de Barcelona · Font Màgica"
+            },
+            {
+              "url": "https://bcnroc.ajuntament.barcelona.cat/jspui/bitstream/11703/93572/1/19811.pdf#page=20",
+              "label": "Ajuntament de Barcelona · El Modernisme català, entre dues exposicions"
+            }
+          ]
+        },
+        {
+          "year": 1936,
+          "title": {
+            "ru": "Кто ведёт городской транспорт",
+            "en": "Who runs the city’s transport?"
+          },
+          "summary": {
+            "ru": "В начале гражданской войны городской транспорт останавливается. Когда движение возобновляется, у перевозчиков меняется порядок управления. За обычной поездкой теперь стоит опыт рабочего самоуправления.",
+            "en": "City transport comes to a halt as the Spanish Civil War begins. When services resume, a different management system is in place. An ordinary journey now depends on an experiment in worker self-management."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "После перерыва в движении транспортный профсоюз решил передать барселонские предприятия в коллективное управление.",
+                "en": "After the interruption to services, the transport union decided to collectivise Barcelona’s transport companies."
+              },
+              "url": "https://historia.tmb.cat/100-anys-xarxa-bus/en/chronology/",
+              "label": "TMB · Cronologia"
+            },
+            {
+              "text": {
+                "ru": "По истории перевозчика TMB, в период самоуправления улучшали частоту движения и снижали тарифы. Единый билет для всех видов транспорта обсуждался как проект.",
+                "en": "According to transport operator TMB, worker management pursued more frequent services and lower fares. A common ticket across modes was proposed, not reported as an existing pass."
+              },
+              "url": "https://fundacio.tmb.cat/documents/79790/91956/100anysbus.pdf/d7d341a8-5cb2-4c2e-bde0-ba064b78f6c1?t=1464859084000",
+              "label": "Fundació TMB · 100 anys de bus, pp. 14–15"
+            }
+          ],
+          "place": {
+            "ru": "Автобусные и трамвайные линии",
+            "en": "Bus and tram routes"
+          },
+          "daily": {
+            "ru": "У остановки пассажирка ждёт знакомый автобус. Она следит за интервалом между машинами, потому что впереди пересадка. По пути слышит спор, удастся ли когда-нибудь ездить на разном транспорте с одним билетом.",
+            "en": "A passenger waits for a familiar bus. She watches the gap between vehicles because she has a connection to make. On board she hears a debate about whether one ticket might someday cover several kinds of transport."
+          },
+          "artQuery": "Barcelona tram tramvies autobús 1936 transport públic",
+          "sources": [
+            {
+              "url": "https://historia.tmb.cat/100-anys-xarxa-bus/en/chronology/",
+              "label": "TMB · Cronologia"
+            },
+            {
+              "url": "https://fundacio.tmb.cat/documents/79790/91956/100anysbus.pdf/d7d341a8-5cb2-4c2e-bde0-ba064b78f6c1?t=1464859084000",
+              "label": "Fundació TMB · 100 anys de bus, pp. 14–15"
+            }
+          ]
+        },
+        {
+          "year": 1992,
+          "title": {
+            "ru": "Район с выходом к морю",
+            "en": "A neighbourhood by the sea"
+          },
+          "summary": {
+            "ru": "Город готовится к Играм у самой воды. За дорогой к жилым корпусам видны мачты, а за ними открывается пляж. По этому маршруту будут гулять и после окончания соревнований.",
+            "en": "The city prepares for the Games at the water’s edge. Beyond the road to the apartment blocks are masts and a beach. This is a walk that will outlast the competitions."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В районе Сан-Марти для участников Игр построили целый жилой квартал. У берега появились новые общественные пространства.",
+                "en": "An entire residential quarter was built for the athletes in Sant Martí, with new public spaces along the waterfront."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/2217/vila-olimpica.html",
+              "label": "Turisme de Barcelona · Vila Olímpica"
+            },
+            {
+              "text": {
+                "ru": "В Олимпийском порту проходили соревнования по парусному спорту.",
+                "en": "The Olympic Port hosted sailing events."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/589/port-olimpic.html",
+              "label": "Turisme de Barcelona · Port Olímpic"
+            },
+            {
+              "text": {
+                "ru": "Пляж Мар-Белья появился в результате преобразования побережья к Играм 1992 года.",
+                "en": "Mar Bella beach was created as part of the waterfront redevelopment for the 1992 Games."
+              },
+              "url": "https://guia.barcelona.cat/en/detall/platja-de-la-mar-bella_92086030400.html",
+              "label": "Ajuntament de Barcelona · Mar Bella"
+            }
+          ],
+          "place": {
+            "ru": "Олимпийская деревня, Сан-Марти",
+            "en": "Vila Olímpica, Sant Martí"
+          },
+          "daily": {
+            "ru": "После тренировки спортсмен решает дойти до воды. Сначала ищет свой корпус, чтобы оставить сумку, потом выбирает путь к порту на глаз, по верхушкам мачт. В обратную сторону ориентироваться труднее.",
+            "en": "An athlete decides to walk to the water after practice. First he finds his block to drop off a bag, then follows the tips of the masts towards the harbour. The route is harder to trace in reverse."
+          },
+          "artQuery": "Barcelona 1992 Vila Olímpica Port Olímpic seafront",
+          "sources": [
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/2217/vila-olimpica.html",
+              "label": "Turisme de Barcelona · Vila Olímpica"
+            },
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/589/port-olimpic.html",
+              "label": "Turisme de Barcelona · Port Olímpic"
+            },
+            {
+              "url": "https://guia.barcelona.cat/en/detall/platja-de-la-mar-bella_92086030400.html",
+              "label": "Ajuntament de Barcelona · Mar Bella"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Бульвар без бронзового кота",
+            "en": "A boulevard before the bronze cat"
+          },
+          "summary": {
+            "ru": "В Равале появился широкий променад. На новых табличках уже другое название, а знаменитого бронзового кота, у которого позже станут встречаться, здесь пока нет.",
+            "en": "El Raval has a broad new promenade. Street signs carry a new name, but the bronze cat that will become a meeting place has yet to arrive."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В сентябре 2000 года газета El País сообщала, что указатели улиц Кадена и Сант-Жерони уступили место табличкам нового бульвара.",
+                "en": "In September 2000 El País reported that signs for Cadena and Sant Jeroni streets had given way to those of the new promenade."
+              },
+              "url": "https://elpais.com/diario/2000/09/21/catalunya/969498461_850215.html?outputType=amp",
+              "label": "El País · 21.09.2000"
+            },
+            {
+              "text": {
+                "ru": "Для бульвара между улицами Сант-Пау и Оспиталь снесли часть старой застройки.",
+                "en": "Part of the old neighbourhood was demolished to create the promenade between Sant Pau and Hospital streets."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1246/rambla-del-raval.html",
+              "label": "Turisme de Barcelona · El Raval"
+            },
+            {
+              "text": {
+                "ru": "Бронзовый кот Фернандо Ботеро обрёл здесь постоянное место лишь в 2003 году.",
+                "en": "Fernando Botero’s bronze cat only found a permanent home here in 2003."
+              },
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1226/cat-fernando-botero.html",
+              "label": "Turisme de Barcelona · Fernando Botero"
+            }
+          ],
+          "place": {
+            "ru": "Рамбла-дель-Раваль",
+            "en": "Rambla del Raval"
+          },
+          "daily": {
+            "ru": "Утром владелец магазина выходит на порог и замечает прохожих, рассматривающих новые таблички. До обеда он несколько раз объясняет, где была старая улица. Вечером правит адрес на вывеске.",
+            "en": "A shopkeeper steps outside and notices people studying the new signs. Before lunch he has explained the whereabouts of the old street several times. That evening he changes the address on his sign."
+          },
+          "artQuery": "Barcelona Rambla del Raval septiembre 2000 paseo",
+          "sources": [
+            {
+              "url": "https://elpais.com/diario/2000/09/21/catalunya/969498461_850215.html?outputType=amp",
+              "label": "El País · 21.09.2000"
+            },
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1246/rambla-del-raval.html",
+              "label": "Turisme de Barcelona · El Raval"
+            },
+            {
+              "url": "https://bid.barcelonaturisme.com/wv3/en/page/1226/cat-fernando-botero.html",
+              "label": "Turisme de Barcelona · Fernando Botero"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "amsterdam",
+      "name": {
+        "ru": "Амстердам",
+        "en": "Amsterdam"
+      },
+      "country": {
+        "ru": "Нидерланды",
+        "en": "Netherlands"
+      },
+      "lat": 52.3676,
+      "lon": 4.9041,
+      "summary": {
+        "ru": "В городе каналов вода держит в напряжении архитекторов и разносчиков питьевой воды. На площади Дам строят ратушу на сваях, а в старых доках столетия спустя начинают новую жизнь целые улицы.",
+        "en": "In a city of canals, both architects and water carriers have to think about water. A town hall rises on piles in Dam Square; centuries later whole streets find a new home in former docks."
+      },
+      "journeys": [
+        {
+          "year": 1650,
+          "title": {
+            "ru": "Дворец, который строили для города",
+            "en": "A palace built for the city"
+          },
+          "summary": {
+            "ru": "На площади Дам идёт строительство. То, что сегодня называют Королевским дворцом, задумано как ратуша. Самую трудоёмкую часть этого здания прохожий почти не увидит: под площадью скрыт целый лес свай.",
+            "en": "Construction is under way on Dam Square. Today’s Royal Palace is being built as a town hall. A passer-by will barely see one of its greatest engineering feats: a forest of piles hidden beneath the square."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Старой ратуши уже не хватало растущему торговому городу. Новую заложили в 1648 году, а торжественно открыли в 1655-м.",
+                "en": "The old town hall could no longer serve the growing trading city. The foundation stone of its replacement was laid in 1648 and the inauguration followed in 1655."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/1648-stadhuis",
+              "label": "Stadsarchief Amsterdam · Stadhuis"
+            },
+            {
+              "text": {
+                "ru": "Здание Якоба ван Кампена опирается на 13 659 деревянных свай. Для отделки из-за рубежа везли песчаник и мрамор.",
+                "en": "Jacob van Campen’s building rests on 13,659 wooden piles. Sandstone and marble were imported for the surfaces."
+              },
+              "url": "https://www.paleisamsterdam.nl/en/discover-palace/new-town-hall-amsterdam/",
+              "label": "Koninklijk Paleis Amsterdam · Town Hall"
+            }
+          ],
+          "place": {
+            "ru": "Площадь Дам",
+            "en": "Dam Square"
+          },
+          "daily": {
+            "ru": "Ученик каменщика пробует сосчитать доставленные блоки. На пути домой он пытается представить уже готовый фасад. Задумка архитектора кажется ещё смелее, если вспомнить, насколько мягок здесь грунт.",
+            "en": "A mason’s apprentice tries to count the stone blocks delivered to the site. Walking home, he imagines the finished façade. The architect’s design seems bolder still when he thinks about the softness of the ground."
+          },
+          "artQuery": "Amsterdam Dam square new town hall construction 1650 drawing",
+          "sources": [
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/1648-stadhuis",
+              "label": "Stadsarchief Amsterdam · Stadhuis"
+            },
+            {
+              "url": "https://www.paleisamsterdam.nl/en/discover-palace/new-town-hall-amsterdam/",
+              "label": "Koninklijk Paleis Amsterdam · Town Hall"
+            }
+          ]
+        },
+        {
+          "year": 1850,
+          "title": {
+            "ru": "Где взять ведро воды?",
+            "en": "Where can you fill a bucket?"
+          },
+          "summary": {
+            "ru": "Воды в городе хватает, но далеко не вся годится для питья. В середине XIX века амстердамская семья смотрит на дождевые тучи иначе: от них зависит, чем завтра наполнить кувшин.",
+            "en": "Water is everywhere, but much of it is unfit to drink. In mid-century Amsterdam a family has a special reason to watch the rain clouds: tomorrow’s jug of water may depend on them."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Из-за загрязнения каналов в город на судах доставляли воду из района реки Вехт. Бедным семьям часто оставалось полагаться на дождевую воду.",
+                "en": "Canal pollution led the city to bring water by boat from the Vecht region. Poor households often had to rely on rainwater."
+              },
+              "url": "https://www.amsterdam.nl/nieuws/achtergrond/veilig-drinkwater/",
+              "label": "Gemeente Amsterdam · Drinkwater"
+            },
+            {
+              "text": {
+                "ru": "Под улицами хранили запасы пресной воды на зиму. Доступ к резервуарам закрывали каменными плитами или железными люками.",
+                "en": "Cisterns beneath the streets held fresh water for winter. Stone slabs or iron hatches covered the access shafts."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/waterkelders",
+              "label": "Stadsarchief Amsterdam · Waterkelders"
+            },
+            {
+              "text": {
+                "ru": "Продажа воды из прибрежных дюн у Харлемских ворот начнётся только в декабре 1853 года.",
+                "en": "Sales of water from the coastal dunes at the Haarlemmerpoort would not begin until December 1853."
+              },
+              "url": "https://www.waternet.nl/service-en-contact/drinkwater/geschiedenis-van-ons-drinkwater/",
+              "label": "Waternet · Drinkwater"
+            }
+          ],
+          "place": {
+            "ru": "Каналы и подземные резервуары",
+            "en": "Canals and underground cisterns"
+          },
+          "daily": {
+            "ru": "Утром женщина проверяет, сколько воды осталось в бочке. На день должно хватить. По дороге к рынку она проходит мимо неприметного люка, под которым хранится городской запас на зиму.",
+            "en": "A woman checks her rain barrel in the morning. There should be enough for the day. Walking to market, she passes an inconspicuous hatch above the city’s winter water reserve."
+          },
+          "artQuery": "Amsterdam water boats fresh water Vecht canals 19th century Haarlem gate",
+          "sources": [
+            {
+              "url": "https://www.amsterdam.nl/nieuws/achtergrond/veilig-drinkwater/",
+              "label": "Gemeente Amsterdam · Drinkwater"
+            },
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/waterkelders",
+              "label": "Stadsarchief Amsterdam · Waterkelders"
+            },
+            {
+              "url": "https://www.waternet.nl/service-en-contact/drinkwater/geschiedenis-van-ons-drinkwater/",
+              "label": "Waternet · Drinkwater"
+            }
+          ]
+        },
+        {
+          "year": 1900,
+          "title": {
+            "ru": "Посмотреть на огни трамвая",
+            "en": "Come and see the tram lights"
+          },
+          "summary": {
+            "ru": "На улицах ещё слышен стук копыт, но возле Лейдсеплейн уже ждут вагон без лошадей. Повод выйти из дома есть даже у тех, кому никуда не нужно ехать: посмотреть, как светятся его окна.",
+            "en": "Hooves still sound in the streets, but people near Leidseplein are waiting for a tram without horses. Even those with nowhere to go have a reason to come outside: to see its windows light up."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "В начале 1900 года город взял управление трамвайной компанией в свои руки. В том же году на линию вышел первый электрический вагон.",
+                "en": "The municipality took over the tram company at the start of 1900. Its first electric tram ran that same year."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/paardentram",
+              "label": "Stadsarchief Amsterdam · Paardentram"
+            },
+            {
+              "text": {
+                "ru": "Первый электрический маршрут связал Лейдсеплейн с Зауткетсграхт. Конка не исчезла сразу: часть лошадей распродавали ещё несколько лет спустя.",
+                "en": "The first electric route linked Leidseplein with Zoutkeetsgracht. Horse trams did not vanish at once: some horses were auctioned years later."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/paardenveiling",
+              "label": "Stadsarchief Amsterdam · Paardenveiling"
+            }
+          ],
+          "place": {
+            "ru": "От Лейдсеплейн до Зауткетсграхт",
+            "en": "Leidseplein to Zoutkeetsgracht"
+          },
+          "daily": {
+            "ru": "Отец ведёт дочь к остановке. Пока идут пешком, она считает лошадей. Вечером возвращаются той же дорогой, но девочка уже спрашивает, сколько ламп нужно на один вагон.",
+            "en": "A father walks his daughter to the stop. On the way she counts horses. They take the same route home that evening, but now she wants to know how many lamps a single tramcar needs."
+          },
+          "artQuery": "Amsterdam elektrische tram Leidseplein 1900 paardentram",
+          "events": [
+            {
+              "scope": "city",
+              "text": {
+                "ru": "Вечером 14 августа горожане вышли полюбоваться освещением нового вагона.",
+                "en": "On the evening of 14 August residents came out to admire the lights of the new tramcar."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/paardentram",
+              "label": "Stadsarchief Amsterdam · Paardentram"
+            }
+          ],
+          "sources": [
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/paardentram",
+              "label": "Stadsarchief Amsterdam · Paardentram"
+            },
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/paardenveiling",
+              "label": "Stadsarchief Amsterdam · Paardenveiling"
+            }
+          ]
+        },
+        {
+          "year": 1945,
+          "title": {
+            "ru": "Листок из универмага",
+            "en": "A sheet from a department store"
+          },
+          "summary": {
+            "ru": "В последние месяцы немецкой оккупации в Амстердаме не хватает еды и топлива. Один из документов голодной зимы сохранился в архиве универмага: размноженный на бумаге список блюд из луковиц тюльпана.",
+            "en": "Amsterdam is short of food and fuel in the last months of German occupation. One record of the Hunger Winter survives in a department store archive: a duplicated sheet listing dishes made from tulip bulbs."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "Зима 1944–1945 годов на западе Нидерландов запомнилась одновременной нехваткой продовольствия и тепла.",
+                "en": "The winter of 1944–45 in the western Netherlands brought severe shortages of both food and heat."
+              },
+              "url": "https://www.annefrank.org/en/timeline/91/hunger-winter-hunger-and-cold-in-the-netherlands/",
+              "label": "Anne Frank House · Hunger Winter"
+            },
+            {
+              "text": {
+                "ru": "Когда поставки в Амстердам почти прекратились, магазины опустели, а общественные кухни стали жизненно необходимы.",
+                "en": "As supplies to Amsterdam dwindled, shops emptied and soup kitchens became essential."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/1940-1945-amsterdam-during-war",
+              "label": "Stadsarchief Amsterdam · 1940–1945"
+            },
+            {
+              "text": {
+                "ru": "Универмаг Де Бейенкорф раздавал сотрудникам листки с рецептами на основе тюльпановых луковиц. Это свидетельство нужды, а не обычное меню города.",
+                "en": "De Bijenkorf distributed sheets of tulip-bulb recipes to staff. They document extreme hardship, not an ordinary Amsterdam menu."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/stamppot-tulpenbol",
+              "label": "Stadsarchief Amsterdam · De Bijenkorf"
+            }
+          ],
+          "place": {
+            "ru": "Площадь Дам, универмаг Де Бейенкорф",
+            "en": "Dam Square, De Bijenkorf"
+          },
+          "daily": {
+            "ru": "Сотрудница универмага складывает листок и уносит домой. Родные проверяют оставшиеся запасы. Прежде чем решать, что будет на столе, приходится выяснить, хватит ли топлива для плиты.",
+            "en": "A department store employee folds the sheet and takes it home. Her family checks what is left in the cupboard. Before deciding what to put on the table, they need to work out how much fuel remains for the stove."
+          },
+          "artQuery": "Amsterdam Hongerwinter 1945 civilians streets soup kitchen",
+          "sources": [
+            {
+              "url": "https://www.annefrank.org/en/timeline/91/hunger-winter-hunger-and-cold-in-the-netherlands/",
+              "label": "Anne Frank House · Hunger Winter"
+            },
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/1940-1945-amsterdam-during-war",
+              "label": "Stadsarchief Amsterdam · 1940–1945"
+            },
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/stamppot-tulpenbol",
+              "label": "Stadsarchief Amsterdam · De Bijenkorf"
+            }
+          ]
+        },
+        {
+          "year": 1970,
+          "title": {
+            "ru": "Ночь на площади Дам",
+            "en": "A night on Dam Square"
+          },
+          "summary": {
+            "ru": "Молодые путешественники приезжают с гитарами, кистями и спальными мешками. Площадь Дам становится местом ночлега. Начинается спор: кто решает, для чего можно использовать общее пространство?",
+            "en": "Young travellers arrive with guitars, paintbrushes and sleeping bags. Dam Square becomes a place to spend the night. A debate begins: who gets to decide what a public space is for?"
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "С конца 1960-х годов в Амстердам приезжала молодёжь из разных стран. На площади Дам и в Вонделпарке рисовали и играли музыку.",
+                "en": "From the late 1960s young people came to Amsterdam from many countries. They painted and played music in Dam Square and Vondelpark."
+              },
+              "url": "https://onderzoek.amsterdam.nl/artikel/van-magisch-centrum-tot-gedoogbeleid",
+              "label": "Amsterdam Onderzoek en Statistiek"
+            },
+            {
+              "text": {
+                "ru": "Летом 1970 года ночёвки на Дам стали массовыми. Когда компанию вытеснили с площади, многие переместились в Вонделпарк.",
+                "en": "Sleeping on Dam Square became popular in the summer of 1970. When the group was driven off the square, many moved to Vondelpark."
+              },
+              "url": "https://www.amsterdam.nl/stadsarchief/slapen-het-vondelpark",
+              "label": "Stadsarchief Amsterdam · Vondelpark"
+            }
+          ],
+          "place": {
+            "ru": "Площадь Дам и Вонделпарк",
+            "en": "Dam Square and Vondelpark"
+          },
+          "daily": {
+            "ru": "Путешественник зарисовывает площадь, пока сосед подбирает мелодию. Когда пора искать ночлег, он сворачивает рисунок и привязывает его к рюкзаку. Новые знакомые показывают дорогу к парку.",
+            "en": "A traveller sketches the square while a neighbour picks out a tune. When it is time to find a place to sleep, he rolls up the drawing and ties it to his pack. New friends show him the way to the park."
+          },
+          "artQuery": "Amsterdam Dam hippies Damslapers 1970 Vondelpark",
+          "sources": [
+            {
+              "url": "https://onderzoek.amsterdam.nl/artikel/van-magisch-centrum-tot-gedoogbeleid",
+              "label": "Amsterdam Onderzoek en Statistiek"
+            },
+            {
+              "url": "https://www.amsterdam.nl/stadsarchief/slapen-het-vondelpark",
+              "label": "Stadsarchief Amsterdam · Vondelpark"
+            }
+          ]
+        },
+        {
+          "year": 2000,
+          "title": {
+            "ru": "Канальный дом в старом порту",
+            "en": "A canal house in the old docks"
+          },
+          "summary": {
+            "ru": "В старых доках на востоке Амстердама выстраиваются ряды невысоких домов. Фасады почти не повторяются. Знакомый силуэт дома у канала здесь заново придумали для портового берега.",
+            "en": "Rows of low houses line the old eastern docks of Amsterdam. Few façades look alike. The familiar canal house has been reimagined for a working waterfront turned residential."
+          },
+          "facts": [
+            {
+              "text": {
+                "ru": "С 1993 по 2000 год бюро West 8 руководило превращением двух старых портовых территорий в жилой район примерно на 2 500 жилищ.",
+                "en": "Between 1993 and 2000 West 8 led the transformation of two former dock areas into a neighbourhood of about 2,500 homes."
+              },
+              "url": "https://www.west8.com/projects/borneo-sporenburg/",
+              "label": "West 8 · Borneo-Sporenburg"
+            },
+            {
+              "text": {
+                "ru": "План сочетал плотную малоэтажную застройку с разнообразными фасадами. При устройстве общественных пространств главным ориентиром служила вода.",
+                "en": "The plan combined dense low-rise housing with varied façades. Water was the organising feature of the public spaces."
+              },
+              "url": "https://arcam.nl/architectuur-gids/bruggen-borneo-sporenburg/",
+              "label": "Arcam · Borneo-Sporenburg"
+            }
+          ],
+          "place": {
+            "ru": "Борнео и Споренбюрг",
+            "en": "Borneo and Sporenburg"
+          },
+          "daily": {
+            "ru": "Женщина объясняет курьеру, как узнать её дом по окнам. Вечером, гуляя вдоль воды, она проверяет описание. Среди многих соседних фасадов с похожими пропорциями нужный всё-таки легко узнать.",
+            "en": "A resident tells a courier how to recognise her house by its windows. On an evening walk along the water she tests her directions. Among neighbouring façades of similar proportions, hers still stands out."
+          },
+          "artQuery": "Borneo Sporenburg Amsterdam Scheepstimmermanstraat waterfront 2000",
+          "sources": [
+            {
+              "url": "https://www.west8.com/projects/borneo-sporenburg/",
+              "label": "West 8 · Borneo-Sporenburg"
+            },
+            {
+              "url": "https://arcam.nl/architectuur-gids/bruggen-borneo-sporenburg/",
+              "label": "Arcam · Borneo-Sporenburg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
